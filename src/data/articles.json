@@ -7563,52 +7563,5 @@
       "azure",
       "dotnet-ecosystem"
     ]
-  },
-  {
-    "id": "843d1bd91e5b59cd7a3f4786806dc85cfda85e39cbfbe92d88164bdff3bda790",
-    "title": "[Launched] Generally Available: Large OS Disk Encryption for Azure Confidential VM migrations",
-    "url": "https://azure.microsoft.com/updates?id=578850",
-    "source": "azure-updates",
-    "publishedAt": "2026-10-29T21:19:52+00:00",
-    "summary": "Large OS Disk Encryption (LOSDE) is now generally available for Azure Confidential VM migration scenarios. Organizations can move larger, production-scale workloads into confidential computing with the OS disk fully protected, instead of being held back b",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "f584236ac1a6e512439b9fba083f94057afaf299c5332a14135f14b5d574302a",
-    "title": "[Launched] Generally Available: HTTP DDoS ruleset for Azure Front Door Premium WAF",
-    "url": "https://azure.microsoft.com/updates?id=578681",
-    "source": "azure-updates",
-    "publishedAt": "2026-10-29T17:09:49+00:00",
-    "summary": "Announcing the general availability of the HTTP DDoS ruleset for Azure Web Application Firewall (WAF) on Azure Front Door Premium. HTTP-layer DDoS attacks remain a leading cause of application downtime, and static controls such as IP filters and fixed rat",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "0644b13f3cb92c4a0024d460a56a844b67547f9e795fdc7a27903febbe3e87f7",
-    "title": "[Launched] Generally Available: Azure MCP Server 3.0",
-    "url": "https://azure.microsoft.com/updates?id=578662",
-    "source": "azure-updates",
-    "publishedAt": "2026-10-29T17:04:58+00:00",
-    "summary": "Azure MCP Server 3.0 is now generally available, expanding how AI agents and developer tools interact with Azure through the open Model Context Protocol (MCP).This release introduces new and expanded capabilities:Infrastructure as code: Azure Terraform to",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "devops-iac"
-    ]
-  },
-  {
-    "id": "9a0356b4ea7116d2bd2f504ffbb0f1869b08f5b9c3620298a7052d3f71410bb8",
-    "title": "Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance",
-    "url": "https://azure.microsoft.com/en-us/blog/azure-cloud-hsm-hardware-audit-logging-verifiable-audit-trails-for-security-and-compliance/",
-    "source": "azure-blog",
-    "publishedAt": "2026-10-29T16:00:00+00:00",
-    "summary": "Security, compliance, and operations teams can use this hardware-originated evidence for monitoring, compliance reporting, and forensic investigations. The post Azure Cloud HSM Hardware Audit Logging: Verifiable audit trails for security and compliance appeared first on Microsoft Azure Blog .",
-    "categories": [
-      "azure",
-      "security-identity"
-    ]
   }
 ]

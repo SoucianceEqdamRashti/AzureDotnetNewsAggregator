@@ -1,8 +1,6 @@
 {
-  "lastSuccessfulIngestion": "2026-11-30T01:10:02.8701811+00:00",
-  "articleCount": 612,
-  "successfulSources": 27,
-  "failedSources": [
-    "agent-framework"
-  ]
+  "lastSuccessfulIngestion": "2026-11-30T19:59:52.9183+00:00",
+  "articleCount": 623,
+  "successfulSources": 28,
+  "failedSources": []
 }

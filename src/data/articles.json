@@ -1,5 +1,171 @@
 [
   {
+    "id": "465ce2dd0948b90e6da9ca6832d2baa164e1cfbfa0633e356f3953592ba6a17e",
+    "title": "Token seller proposes encrypting your AI prompts so nobody can read them",
+    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448",
+    "source": "register",
+    "publishedAt": "2026-11-30T19:28:00+00:00",
+    "summary": "New York Token Exchange champions confidential computing to protect sensitive business data",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "a165d6d2148b6b44a6db1e9957c8db5a26c1ff5b3b79cd323b7815735213e393",
+    "title": "Siri AI will start regurgitating news articles from major publishers",
+    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439",
+    "source": "register",
+    "publishedAt": "2026-11-30T18:31:48+00:00",
+    "summary": "What 2024 AI headline summary disaster?",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "75e689c90696d2aea6cd7fdb144f803b1c600f50cdece0a3817d711e0264e25d",
+    "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+    "url": "https://azure.microsoft.com/updates?id=582307",
+    "source": "azure-updates",
+    "publishedAt": "2026-11-30T17:41:29+00:00",
+    "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "38e7f0747aa5534c86ffa55726a7a6f78662a68f8233782af88032039c652f73",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-30T17:30:00+00:00",
+    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "4f461b9672bd49749cbce58effdea917ffe11504ffa94df05c0d7eb08a1b2d9d",
+    "title": "US tells network operator RETN to pack its bags",
+    "url": "https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402",
+    "source": "register",
+    "publishedAt": "2026-11-30T17:00:00+00:00",
+    "summary": "UK-headquartered firm must end covered services by January 1 over undisclosed security concerns",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "7c01f4467a86de8f00a20d5be45cae58b22cc6823eaf18d624df51cc26e66e02",
+    "title": "New ransomware recovery guidance for Azure Cosmos DB",
+    "url": "https://devblogs.microsoft.com/cosmosdb/new-ransomware-recovery-guidance-for-azure-cosmos-db/",
+    "source": "cosmosdb",
+    "publishedAt": "2026-11-30T16:13:37+00:00",
+    "summary": "Practical guidance for preparing for a cyberattack and recovering a trusted environment. New ransomware recovery guidance for Azure Cosmos DB is now available on Microsoft Learn. It walks through preparing your accounts, responding to unauthorized access, selecting a clean recovery point, and restoring data. It also covers the checks needed before applications reconnect and the [\u2026] The post New ransomware recovery guidance for Azure Cosmos DB appeared first on Azure Cosmos DB Blog .",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "57fee625c27b147ed5fdcd40a9ed03f4ded46fb2759a8639c66a892616e1f6a1",
+    "title": "Build for What\u2019s Next: A New Compatibility Model for Visual Studio Extensions",
+    "url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
+    "source": "visualstudio",
+    "publishedAt": "2026-11-30T16:00:00+00:00",
+    "summary": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio installs the right one automatically, so you can adopt new APIs without leaving earlier versions behind. The post Build for What\u2019s Next: A New Compatibility Model for Visual Studio Extensions appeared first on Visual Studio Blog .",
+    "categories": [
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "dd4f35e3c7e9d2fd1d8ee2e2c5086327f23e279b8e2ca8a1a4d91fcba45cb56a",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-30T16:00:00+00:00",
+    "summary": "More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
+    "categories": [
+      "devops-iac",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "6275252d14ee9c9108f2c0a10ee9636fde966ab48a6f9bcd013e6c0ebd1aa1c0",
+    "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
+    "url": "https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
+    "source": "register",
+    "publishedAt": "2026-11-30T15:30:00+00:00",
+    "summary": "Generative apps\u0027 share grew fivefold on one network over 18 months, with uploads accounting for 30%",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "8d9b7a45523594d2375dfc2d15839d6cdd4116da75fb08eac402d1801fad726f",
+    "title": "Microsoft keeps Agent Framework offline after malware mess",
+    "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+    "source": "register",
+    "publishedAt": "2026-11-30T14:45:00+00:00",
+    "summary": "Credential-stealing PyPI releases trigger cleanup warnings, but there\u0027s still no timetable for restoring repo access",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "6bfafff7d8e583b3c8fb28c60562f840d0de044bb865011568f960e432b15442",
+    "title": "Norway\u0027s biggest universities resist an identity crisis made in America",
+    "url": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
+    "source": "register",
+    "publishedAt": "2026-11-30T14:23:43+00:00",
+    "summary": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "10a4fd8ac2ac7e6724891b8db81f86bc2a11c198957bc6e3e464ebe8c4ed4e92",
+    "title": "Image processing in .NET without native dependencies",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-11-30T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, process, and draw images in .NET, with code written entirely in C#. In one sentence: more than 20 image formats, including the AVIF and HEIC photos of phones and JPEG XL, more than 60 processing operations, drawing, text in any script, and color management, in a single package with no\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "938a92f074d5417284af887d82ca9b133a7427fd73ffc6fe7fb96bde5deefbfa",
+    "title": "Your server wasn\u2019t slow, it was waiting. We fixed it with this paper",
+    "url": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
+    "source": "azure-sql",
+    "publishedAt": "2026-11-30T11:47:37+00:00",
+    "summary": "Under the Hood: The Research Behind Microsoft SQL, part 4 This is a really interesting type of engineering paper. No new architecture, no new theory. Just a team looking hard at a bottleneck everyone had accepted for twenty years, and removing it. The bottleneck was a single byte. Yes, really. Concurrent Updates to Pages with [\u2026] The post Your server wasn\u2019t slow, it was waiting. We fixed it with this paper appeared first on Azure SQL Dev Corner .",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "1b66191a4861c84666e6709073969386d2750dbeaf50e74f1ad5ed5b0fea9cec",
+    "title": "Jensen\u0027s 11-day vacation woke people up to the fragility of the AI industry",
+    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+    "source": "register",
+    "publishedAt": "2026-11-30T10:15:00+00:00",
+    "summary": "And don\u0027t get us started about the nightmare this is going to be for Silicon Valley HR departments",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "5e2510ff7137a94893115ec5d38c3f80727184b9a5ab38aa44a158ac46b491ed",
     "title": "Defending against ARTEX with Microsoft Perception",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
@@ -7314,46 +7480,6 @@
     "source": "azure-sdk-net",
     "publishedAt": "2026-11-02T01:50:06+00:00",
     "summary": "## 1.6.0 (2026-10-29) ### Features Added - Upgraded api-version to 2026-10-01. - Added support for creating a rule set together with its rules in batch mode via \u0060FrontDoorRuleSetData.IsBatchMode\u0060 and \u0060FrontDoorRuleSetData.Rules\u0060. - Added server TLS group configuration via \u0060AfdServerTlsGroupPolicy\u0060 and \u0060AfdServerTlsGroup\u0060. - Added \u0060CertificateNameCheckValidationMode\u0060 and \u0060CustomCertificateSubjects\u0060 to Front Door origins. - Added \u0060TokenDestinationHeader\u0060 to \u0060OriginAuthenticationProperties\u0060. ### Breaking Changes - Removed preview-only features introduced in 1.6.0-beta.1 (api-version 2025-09-01-preview) that are not part of the stable api-version 2026-10-01, including key groups, web agents, profile agents, deployment versions, and embedded WAF policies.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "d50d2b70c26623224fd82d02ffc039ce8b874c3866b13c4d2c48954527857ddb",
-    "title": "Azure.AI.Projects_3.0.0-beta.6",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects_3.0.0-beta.6",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-10-31T02:15:01+00:00",
-    "summary": "## 3.0.0-beta.6 (2026-10-30) ### Features Added - Added opt-in Voice Agent realtime tracing for connections, sessions, responses, tool milestones, audio usage, cancellation, and errors using the existing Foundry GenAI tracing settings. Added correlated, payload-free realtime diagnostic logs. - Included first-text/audio latency, reported audio formats and sample rates, session audio totals, consistent session lifecycle events, and bounded opt-in transcript/tool message content in Voice Agent telemetry. - Added the \u0060MaxSamples\u0060 property to \u0060SimulationSeedDataGenerationJobConfiguration\u0060. ### Breaking Changes - \u0060SimulationSeedDataGenerationJobConfiguration\u0060 now requires a \u0060maxSamples\u0060 constructor argument. Replace parameterless construction with \u0060new SimulationSeedDataGenerationJobConfiguration(maxSamples)\u0060. - Added an optional \u0060maxSamples\u0060 parameter to \u0060AzureAIProjectsModelFactory.SimulationSeedDataGenerationJobConfiguration\u0060, changing its binary signature. Recompile code that uses this f",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "5a6049d6c4b10a0a92fb5b032263e9deb94b454729d14e88218eeb8ee023e8de",
-    "title": "Azure.AI.Extensions.OpenAI_3.0.0-beta.6",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Extensions.OpenAI_3.0.0-beta.6",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-10-31T02:10:04+00:00",
-    "summary": "## 3.0.0-beta.6 (2026-10-30) ### Features Added - Exposed the constructors of \u0060GitHubCopilotToolsetPreview\u0060, \u0060GitHubCopilotToolsetDefaultConfig\u0060 \u0060GitHubCopilotToolsetConfig\u0060, \u0060MicrosoftCopilotToolsetPreview\u0060, \u0060MicrosoftCopilotToolsetDefaultConfig\u0060 and \u0060MicrosoftCopilotToolsetConfig\u0060. ### Breaking Changes - \u0060BrowserAutomationPreviewTool\u0060 is deprecated and hidden from IntelliSense. Please use \u0060BrowserAutomationTool\u0060 instead. - Removed the \u0060type\u0060 parameter from response-item methods on \u0060ExtensionsOpenAIModelFactory\u0060. Each factory now uses the discriminator value for its concrete response-item type. ### Sample Updates - Added sample for Hosted Agent identity isolation.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "d487bf059e0d862a0fbd495535346bb35174a5efa2567e562d86acf0817315e5",
-    "title": "Azure.AI.Projects.Agents_3.0.0-beta.6",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects.Agents_3.0.0-beta.6",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-10-31T02:06:49+00:00",
-    "summary": "## 3.0.0-beta.6 (2026-10-30) ### Features Added - Added experimental Voice Agent post-call delivery to Event Grid connections and routines. - Added experimental Voice Agent soundscapes for telephony ambience and event cues. - Added Azure Speech streaming transcription and headset/personal noise suppression modes. - Added \u0060ProjectsAgentProtocol.VoiceConversationEngine\u0060 for hosted voice conversation engines. - Enriched existing Foundry GenAI agent-creation traces with privacy-safe Voice Agent metadata and bounded instruction content under the existing opt-in setting. Other Voice Agent REST operations retain their existing SDK diagnostics. ### Breaking Changes - Added the \u0060postCall\u0060 parameter before \u0060store\u0060 in \u0060ProjectsAgentsModelFactory.VoiceAgentDefinition\u0060, affecting positional arguments. - Added the \u0060soundscape\u0060 parameter before \u0060outputModalities\u0060 in \u0060ProjectsAgentsModelFactory.VoiceAgentDefinition\u0060, affecting positional arguments. - \u0060VoiceAgentAvatarVideoCrop.BottomRight\u0060 and \u0060VoiceA",
     "categories": [
       "ai-agents",
       "azure",

@@ -1,5 +1,16 @@
 [
   {
+    "id": "5e2510ff7137a94893115ec5d38c3f80727184b9a5ab38aa44a158ac46b491ed",
+    "title": "Defending against ARTEX with Microsoft Perception",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+    "source": "security",
+    "publishedAt": "2026-11-29T18:15:41+00:00",
+    "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
     "id": "02bd962bea984fa6535ae3b7055cecbd8139a833a92076e6d228709e4efa8ce4",
     "title": "I Gave Claude Code Its Own VPS and Locked It in a Sandbox",
     "url": "https://milanjovanovic.tech/blog/claude-code-sandbox-vps",
@@ -7347,107 +7358,6 @@
       "ai-agents",
       "azure",
       "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "6183373fc616114b315d82a121080b585aa2b978f1ca3d4bb9151d7b9b2d6e58",
-    "title": "I Turned Off CI for Pull Requests. Here\u0027s Why",
-    "url": "https://milanjovanovic.tech/blog/i-turned-off-ci-for-pull-requests",
-    "source": "milan",
-    "publishedAt": "2026-10-31T00:00:00+00:00",
-    "summary": "My pull requests haven\u0027t run GitHub Actions since June. The build and tests run on my machine, and a signoff commit status posted by Basecamp\u0027s gh-signoff\u2026",
-    "categories": [
-      "devops-iac",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "14b2aa70d380cd6e896060ae08185b58b7c0edb08e67a2f7febe9742e34debe6",
-    "title": "python-1.24.0",
-    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.24.0",
-    "source": "agent-framework",
-    "publishedAt": "2026-10-30T21:52:13+00:00",
-    "summary": "## [1.24.0] - 2026-10-30 \u003E [!WARNING] \u003E **Redis context index migration:** The beta \u0060RedisContextProvider\u0060 now preserves exact scope identity and rejects the legacy raw-scope index schema. Delete the old context index and its context hashes, let the provider create a new index, and re-ingest the context data. \u0060overwrite_index=True\u0060 does not migrate incompatible indexes. \u003E [!IMPORTANT] \u003E **Python support:** Python 3.11 or later is now the supported baseline, subject to package-specific upper limits. Python 3.10 installation remains permitted by \u0060Requires-Python\u0060 in this release, but compatibility is not guaranteed. The next release will also remove Python 3.10 installation eligibility from \u0060Requires-Python\u0060. Upgrade to Python 3.11 or later as soon as possible. ### Added - **agent-framework-core**: Add an explicit default approval mode for local MCP tools and prompts outside the per-tool approval lists, and warn when \u0060never_require_approval\u0060 leaves the default implicit while preserving t",
-    "categories": [
-      "ai-agents",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "8041bb1801b377567e84cb0fddd69fd6c7e60aa54170762c3aa06b793672e81a",
-    "title": "Everything released in October 2026 for Azure Developer CLI",
-    "url": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-october-2026/",
-    "source": "azure-sdk",
-    "publishedAt": "2026-10-30T19:02:14+00:00",
-    "summary": "The October recap for the Azure Developer CLI (\u0060azd\u0060). Preview service deployments before making changes, deploy to Container Apps express, remove stored environment values, and use extension-defined infrastructure providers in generated pipelines. Extension APIs gain stable contracts, and provisioning validation, cancellation, and upgrade recovery improve. The post Everything released in October 2026 for Azure Developer CLI appeared first on Azure SDK Blog .",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "a7bfb1892c3d42dbcb4e2ea6b19e6720c137cdbd77e1cc2b1f6767ffe7c41a7d",
-    "title": "dotnet-1.27.0",
-    "url": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.27.0",
-    "source": "agent-framework",
-    "publishedAt": "2026-10-30T18:55:48+00:00",
-    "summary": "## [1.27.0] - 2026-10-30 ### Added * skills: Add a .NET consumer skill for building with Agent Framework ([#9651](https://github.com/microsoft/agent-framework/pull/9651) by @westey-m). * .NET, CI: Add a script to bump the .NET release version ([#9894](https://github.com/microsoft/agent-framework/pull/9894) by @baywet). ### Changed * .NET, AgentServer: [BREAKING] Update AgentServer dependencies ([#9721](https://github.com/microsoft/agent-framework/pull/9721) by @rogerbarreto). **Migration:** In Foundry hosted applications, replace \u0060builder.Services.AddFoundryResponses(...)\u0060 with \u0060builder.AddFoundryResponses(...)\u0060 so response and task storage use the same configuration-bound identity and endpoint. The \u0060IServiceCollection\u0060 overload remains supported for local or non-hosted use. If you pin SDK dependencies directly, align \u0060Azure.AI.Projects\u0060 and \u0060Azure.AI.Extensions.OpenAI\u0060 to \u00603.0.0-beta.5\u0060, and \u0060Azure.AI.AgentServer.Core\u0060, \u0060Azure.AI.AgentServer.Invocations\u0060, and \u0060Azure.AI.AgentServer.Res",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "8d09080ac34466f2ecbf9ff180968cb27e05d85b9f3edb48e1de0a3c7218666c",
-    "title": "Azure.ResourceManager.DeviceProvisioningServices_1.4.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DeviceProvisioningServices_1.4.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-10-30T18:12:25+00:00",
-    "summary": "## 1.4.0 (2026-11-01) ### Features Added - Updated to support API version \u00602026-11-01\u0060. - Added support for Device Registry namespaces linked to a Device Provisioning Service.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "abc70dd12b075155ada7fbbc45fe3828d8367a4e497e51f978322cd39cd1b642",
-    "title": "Azure.Security.Attestation_2.0.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Security.Attestation_2.0.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-10-30T17:51:29+00:00",
-    "summary": "## 2.0.0 (2026-10-30) ### Features Added - Updated the client library to target the \u00602025-06-01\u0060 Azure Attestation service API version. - Added \u0060AttestationClientOptions.ServiceVersion.V2025_06_01\u0060, which is now the default service version. \u0060V2020_10_01\u0060 remains available for callers that need to continue targeting the previous service API version. - Added the \u0060AttestationType.AzureGuest\u0060, \u0060AttestationType.SevSnpVm\u0060, and \u0060AttestationType.TdxVm\u0060 values. \u0060TdxVm\u0060 requires service version \u0060V2025_06_01\u0060. - Added \u0060AttestationClient.AttestTdxVm\u0060 and \u0060AttestationClient.AttestSevSnpVm\u0060 (and their async counterparts) to attest Intel TDX and AMD SEV-SNP confidential virtual machines. \u0060AttestTdxVm\u0060 requires service version \u0060V2025_06_01\u0060; \u0060AttestationClient.CanAttestTdxVm\u0060 indicates whether the client supports it. - Added \u0060AttestationRequest.Nonce\u0060, which the service returns in the \u0060nonce\u0060 claim of the attestation token. - Added \u0060AttestationResult.AdditionalClaims\u0060, which exposes the token\u0027s claims",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "3df329c9c3c86a259a81b3f8fdc578986648192005cd3d21585ee96a73568701",
-    "title": "[In preview] Public Preview: Support database-level managed identity (including FIC) in Create Database Scoped Credential T-SQL",
-    "url": "https://azure.microsoft.com/updates?id=577491",
-    "source": "azure-updates",
-    "publishedAt": "2026-10-30T17:16:27+00:00",
-    "summary": "With database-level managed identity in Azure SQL Database, you can use a user-assigned managed identity for each database to query files in Azure Blob Storage and Azure Data Lake Storage Gen2 through external tables and OPENROWSET. You can authenticate t",
-    "categories": [
-      "azure",
-      "ef-data",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "41fe981445614a638e6d62afc5a4a41fc8ddc4bbe75578b9ad0c7d40c7a6e563",
-    "title": "Is Azure SQL Database Hyperscale \u201Cdistributed SQL\u201D?",
-    "url": "https://devblogs.microsoft.com/azure-sql/is-azure-sql-database-hyperscale-distributed-sql/",
-    "source": "azure-sql",
-    "publishedAt": "2026-10-30T16:52:56+00:00",
-    "summary": "In my last post, I broke down the Socrates paper, the research that became Azure SQL Database Hyperscale. Writing it made me want to tackle a question I think trips a lot of people up when they\u2019re choosing a database: is Azure SQL Database Hyperscale \u201Cdistributed SQL\u201D? It\u2019s a fair question. \u201CDistributed SQL\u201D has become [\u2026] The post Is Azure SQL Database Hyperscale \u201Cdistributed SQL\u201D? appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
     ]
   }
 ]

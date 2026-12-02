@@ -1,5 +1,382 @@
 [
   {
+    "id": "efa9a614e151ba7254f41e0bf3bab09586c59f70f2e9afc800f53935c2c2e0c8",
+    "title": "Azure.ResourceManager.Search_1.4.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Search_1.4.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-01T23:57:42+00:00",
+    "summary": "## 1.4.0 (2026-11-01) ### Features Added - Upgraded the default API version to \u00602026-11-01\u0060. Compared with the previous GA SDK release (\u00601.3.0\u0060, API version \u00602025-05-01\u0060), this release includes the following capabilities introduced in the \u00601.4.0\u0060 previews: - Create serverless search services with \u0060SearchServiceSkuName.Serverless\u0060. - Configure knowledge-retrieval billing through \u0060SearchServiceData.KnowledgeRetrieval\u0060 and \u0060SearchServicePatch.KnowledgeRetrieval\u0060, using \u0060SearchKnowledgeRetrieval.Free\u0060 or \u0060SearchKnowledgeRetrieval.Standard\u0060. - Read stopped services and future service statuses through \u0060ServiceStatus\u0060 on \u0060SearchServiceData\u0060 and \u0060SearchServicePatch\u0060, using the extensible \u0060SearchServiceState\u0060 type. The legacy \u0060Status\u0060 properties retain the existing \u0060SearchServiceStatus\u0060 enum and return \u0060null\u0060 for statuses it cannot represent. ### Bugs Fixed - Fixed the legacy \u0060SkuName\u0060 getters on \u0060SearchServiceData\u0060 and \u0060SearchServicePatch\u0060 to return \u0060null\u0060 instead of throwing for Serverless an",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "6ce36aa5ca425ee06e581414d47abc10aeed7948219b4d2ea22d280a5919089a",
+    "title": "OpenAI\u0027s latest models compromised a network simulation without human help or a built-in flaw",
+    "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+    "source": "register",
+    "publishedAt": "2026-12-01T23:38:28+00:00",
+    "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "6e34c53e954ceae55f78bc01c4bdf26ddb8025adc1c87e3970877bf792923ab6",
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "source": "security",
+    "publishedAt": "2026-12-01T22:34:57+00:00",
+    "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "958169e0089f1d502b45e9f1688f121db6d2140b1823f5527de721d97c90a2e4",
+    "title": "Azure SDK Release (November 2026)",
+    "url": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
+    "source": "azure-sdk",
+    "publishedAt": "2026-12-01T21:55:37+00:00",
+    "summary": "November\u0027s Azure SDK highlights include AKS identity binding, workload identity improvements, and new voice and hosted agent capabilities in AI Projects. The post Azure SDK Release (November 2026) appeared first on Azure SDK Blog .",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "7ac410666a78bd0d90465d8806c5829dae4a79d09554c6a6beb3b59887bf9d41",
+    "title": "CrowdGPT invites everyone to pitch in GPU cycles for its AI barn-raising project",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783",
+    "source": "register",
+    "publishedAt": "2026-12-01T20:17:55+00:00",
+    "summary": "Why rely on dedicated GPU clusters when volunteers have a whole bunch of home computers?",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "c776b7e687ee7823030e04450f4a83c2db59d2245273960d14cd2ff298c1eaaf",
+    "title": "CISA warns of \u0027numerous\u0027 AI attacks on US government, critical infrastructure systems",
+    "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+    "source": "register",
+    "publishedAt": "2026-12-01T19:15:38+00:00",
+    "summary": "Uncle Sam\u0027s alert follows similar disclosures from the UK and Canada",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "8b8e68522c19dd96021c35817431305b25ec5b829130dbf98d6e530f1a4e770e",
+    "title": "Faced with AI agent quack-up, AWS embraces Duck",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+    "source": "register",
+    "publishedAt": "2026-12-01T18:03:35+00:00",
+    "summary": "Cloud biz picks DuckDB as its universal analytics SQL engine",
+    "categories": [
+      "ai-agents",
+      "ef-data",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "832e1784a7f8e737e2c0b1d23272dc24c1f64b97d8598abb3df890031fe38b59",
+    "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+    "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+    "source": "dotnet-blog",
+    "publishedAt": "2026-12-01T18:00:00+00:00",
+    "summary": "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model. The post Build a .NET decision agent with Microsoft Agent Framework and Foundry appeared first on .NET Blog .",
+    "categories": [
+      "ai-agents",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "17d2cbd634d0f16fcbeaefd1846c13020c13a5a3d6323a78cca589c9409ec24d",
+    "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+    "url": "https://azure.microsoft.com/updates?id=582081",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-01T17:26:20+00:00",
+    "summary": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "801123337cfcf754f912dc28f02be3b2ea2a1a2995c28d2145f7f520965e61cb",
+    "title": "Canada joins UK, European Commission, \u0027fesses up to being pwned by AI-enabled attackers",
+    "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+    "source": "register",
+    "publishedAt": "2026-12-01T17:23:00+00:00",
+    "summary": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "6a9727a79b9def328dc72f38dada46f2e2d7f103022ebb13331b2e905cc66599",
+    "title": "Microsoft named a Leader in the first-ever Gartner\u00AE Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+    "source": "security",
+    "publishedAt": "2026-12-01T17:00:00+00:00",
+    "summary": "\u200BWe\u2019re honored that Microsoft has been named a Leader in the inaugural Gartner\u00AE Magic Quadrant\u2122 for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner\u00AE Magic Quadrant\u2122 for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
+    "id": "13eaa21799a21ea584e87b7db4ff8ff488d0c94d676c7529a37f23ff465294be",
+    "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+    "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+    "source": "agent-framework-blog",
+    "publishedAt": "2026-12-01T16:49:06+00:00",
+    "summary": "Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Dashboard observability. The post Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework appeared first on Microsoft Agent Framework .",
+    "categories": [
+      "ai-agents",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "e4af292bd0361bce7ccac7291d204ef07a31523f5cb749ae869c0bf8a1e05930",
+    "title": "AWS presents a new way to rein in rogue agents",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+    "source": "register",
+    "publishedAt": "2026-12-01T16:30:00+00:00",
+    "summary": "\u0027Greenlight\u0027 uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "c47771dfbfbd249ed71b93d2e6ee0f1aaff4f2af213286530591eb0d125de2de",
+    "title": "HPE gives private AI agents tighter reins and a spending limit",
+    "url": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
+    "source": "register",
+    "publishedAt": "2026-12-01T15:45:00+00:00",
+    "summary": "Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "33fbc09284c18ae93da9d1d10ceb564545199134a60b0a6cff1c4b1915b0ee24",
+    "title": "Raspberry Pi moves to daily OS images in the name of security",
+    "url": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+    "source": "register",
+    "publishedAt": "2026-12-01T14:02:00+00:00",
+    "summary": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "49ac5b4561489332b4041824846ee2a4bf645615c7c5733565aa6c1d7acc3cbb",
+    "title": "UK prime minister urges global safeguards against losing control of AI",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631",
+    "source": "register",
+    "publishedAt": "2026-12-01T13:14:00+00:00",
+    "summary": "Security institute warns automated research could outpace oversight following attack on welfare systems",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "da5f6d6e6e7d2e0509ce86754712bed3041ff64447ce676132739cf317d3fe63",
+    "title": "Reading, converting, and resizing images",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-resizing-images.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-01T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, and process images in many formats, such as PNG, JPEG, JPEG XL, WebP, GIF, AVIF, HEIC, and TIFF, with code written entirely in C#. The overview of the package showed what it can do, with a few samples. This post goes into the details. Images come from many places: the HEIC photos of a\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "a29a50d749e5f8e6f94734da819fe3d44de9c5c0d8bf6c336ef019a73f6ab421",
+    "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+    "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+    "source": "register",
+    "publishedAt": "2026-12-01T11:00:00+00:00",
+    "summary": "Government orders three security reviews but offers no timeline for restoring online services",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "2b630edc778b04789675950dfa20d600089fa462d1d2e5d9c9c5441defb3cf36",
+    "title": "AI won\u0027t kill open source. It\u0027ll just work the maintainers into the ground",
+    "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+    "source": "register",
+    "publishedAt": "2026-12-01T10:15:00+00:00",
+    "summary": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "c8e37795b089344a58db76936634930e3dfc9abec1be693d874a202ef97705ce",
+    "title": "AWS gives itself kick in the PaaS by adding agents for easier deployments",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
+    "source": "register",
+    "publishedAt": "2026-12-01T05:51:17+00:00",
+    "summary": "Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "782fd4d1d92bae8063c1908d6fb364ec085f2e5a763514d36c944b3158845c05",
+    "title": "Phew! AI hasn\u2019t broken encryption and thrown the world into chaos",
+    "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+    "source": "register",
+    "publishedAt": "2026-12-01T04:19:46+00:00",
+    "summary": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST\u2019s post-quantum standards",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "3d457a058c90cbe444b029af59b5bd1c443c42bb6fe9f7264b713ff144a13605",
+    "title": "Enterprise Live Migrations is now generally available",
+    "url": "https://devblogs.microsoft.com/devops/elm/",
+    "source": "devops",
+    "publishedAt": "2026-12-01T02:01:57+00:00",
+    "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We\u2019re excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we\u2019ve encouraged customers to move their repositories from Azure Repos to GitHub to take advantage of the latest AI-powered and agentic development [\u2026] The post Enterprise Live Migrations is now generally available appeared first on Azure DevOps Blog .",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "177a6845ac822d606ccafefb02574623e6edd81ece06b73d62bb41ca25c609b9",
+    "title": "Azure.Search.Documents_12.2.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.2.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-01T01:18:35+00:00",
+    "summary": "## 12.2.0-beta.1 (2026-11-20) ### Features Added - Added support for \u00602026-11-01-preview\u0060, now the default service version. Older supported GA service versions remain available. - Added graph queries with typed results, diagnostics, statistics, explain plans, and provenance, along with graph knowledge source extraction, grounding, and retrieval models. Graph retrieval options use \u0060KnowledgeSourceGraphParams\u0060, \u0060KnowledgeSourceGraphProvenanceParams\u0060, and \u0060KnowledgeSourceGraphHydrateDocumentsParams\u0060. - Added topic-graph vector search profiles and discriminated \u0060NoneVectorQueryTopicGraph\u0060, \u0060DiverseVectorQueryTopicGraph\u0060, and \u0060BalancedVectorQueryTopicGraph\u0060 query options. - Added facet-based filter-hint \u0060AutoConfiguration\u0060, knowledge source enrichment caching, and the \u0060Gpt6Astra\u0060, \u0060Gpt6Sol\u0060, \u0060Gpt6Luna\u0060, and \u0060Gpt61Sol\u0060 model names. - Added random scoring profiles with optional query-time seeds and agentic search options. - Restored preview indexer cache, query, and knowledge retrieval capabi",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "bfa13762078173a4588f6c3b9c2379ce3cd3e72ac91c911eaafeedaa321b79c7",
+    "title": "Everything released in November 2026 for Azure Developer CLI",
+    "url": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/",
+    "source": "azure-sdk",
+    "publishedAt": "2026-12-01T00:44:52+00:00",
+    "summary": "The November recap for the Azure Developer CLI (\u0060azd\u0060) . The Microsoft Foundry extension is generally available, and a new Azure Logic Apps Standard extension (preview) packages Logic Apps projects. Extension authors can use infrastructure layers and stable deployment-hook messages. \u0060azd update\u0060 adds support for machine-wide Windows installations, and fixes improve command output, workflow directories, and cancellation. The post Everything released in November 2026 for Azure Developer CLI appeared first on Azure SDK Blog .",
+    "categories": [
+      "ai-agents",
+      "azure"
+    ]
+  },
+  {
+    "id": "9038df1db5503dc0a0af75f1ee233c1fb46c46a45f4058c2576bef87ddf2b8b2",
+    "title": "Optimizing AI Infrastructure for Token Economics",
+    "url": "https://intelligence.theregister.com/paper/view/21392",
+    "source": "register",
+    "publishedAt": "2026-12-01T00:00:00+00:00",
+    "summary": "This Analyst Brief shows how tech leaders can use token economics to evaluate AI infrastructure design choices and costs for optimal cost performance.",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "70e28e4e922e8e46ec6626a2521ea5e9e7dd76c98efb521f30e6d9ddc5ade8cc",
+    "title": "[In preview] Public Preview: PITR Immutability",
+    "url": "https://azure.microsoft.com/updates?id=582185",
+    "source": "azure-updates",
+    "publishedAt": "2026-11-30T22:16:45+00:00",
+    "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "515cd2c0743e989e087fa0e02a174909714535d7b467bb52bc698747d55844d2",
+    "title": "ARTEX may be dangerous, but it\u0027s also dumb enough to hack itself",
+    "url": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+    "source": "register",
+    "publishedAt": "2026-11-30T21:28:18+00:00",
+    "summary": "AI-powered pentesting tool can\u0027t tell its 127.0.0.1 from a hole in the ground",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "d9fddb31f3d3f86f2ebbacb7a4ac7028687cac1a7275974c9ff2eaca76cbd712",
+    "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+    "url": "https://azure.microsoft.com/updates?id=582195",
+    "source": "azure-updates",
+    "publishedAt": "2026-11-30T21:03:47+00:00",
+    "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "f23c43054290f8f5e9173b19d415035c572855aa2ee4c4717d10bf095a5dc59f",
+    "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
+    "url": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+    "source": "register",
+    "publishedAt": "2026-11-30T20:32:07+00:00",
+    "summary": "Suspected banking malware masquerades as a security product, too",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "032534792d06e5c5ef5e257bf0e4047a410b3d3d7c8fe50895aaee9d520d52ac",
+    "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 \u2013 Azure Database for MySQL",
+    "url": "https://azure.microsoft.com/updates?id=582067",
+    "source": "azure-updates",
+    "publishedAt": "2026-11-30T19:59:11+00:00",
+    "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "099bb6f7adffe1a8b24d13b5d1383d7300e666f0b84c854507de856909014275",
+    "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
+    "url": "https://azure.microsoft.com/updates?id=582247",
+    "source": "azure-updates",
+    "publishedAt": "2026-11-30T19:57:41+00:00",
+    "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
     "id": "465ce2dd0948b90e6da9ca6832d2baa164e1cfbfa0633e356f3953592ba6a17e",
     "title": "Token seller proposes encrypting your AI prompts so nobody can read them",
     "url": "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448",
@@ -47,6 +424,18 @@
     ]
   },
   {
+    "id": "b972b6e5c46914ab28ab54035aacf0e89412232439c6da02803a36586bba6ade",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-30T17:30:00+00:00",
+    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
     "id": "4f461b9672bd49749cbce58effdea917ffe11504ffa94df05c0d7eb08a1b2d9d",
     "title": "US tells network operator RETN to pack its bags",
     "url": "https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402",
@@ -79,6 +468,18 @@
     "summary": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio installs the right one automatically, so you can adopt new APIs without leaving earlier versions behind. The post Build for What\u2019s Next: A New Compatibility Model for Visual Studio Extensions appeared first on Visual Studio Blog .",
     "categories": [
       "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "bf01440d21fc771b4055f1a0fd8302829469fa485c2ecf201fcc58564d1bc184",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-30T16:00:00+00:00",
+    "summary": "More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
+    "categories": [
+      "devops-iac",
+      "security-identity"
     ]
   },
   {
@@ -478,7 +879,7 @@
     "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/",
     "source": "agent-framework-blog",
     "publishedAt": "2026-11-25T20:14:50+00:00",
-    "summary": "We apologize for the disruption caused by the Microsoft Agent Framework repository\u2019s temporary unavailability. This is a necessary precaution. We\u2019re working to restore access as soon as possible, but don\u2019t yet have a confirmed timeline. The repository will remain unavailable until we can confidently determine it is safe to re-enable. On November 17, 2026, two [\u2026] The post Microsoft Agent Framework repository update appeared first on Microsoft Agent Framework .",
+    "summary": "Updated: the agent-framework repo was made public again on 11/30/2027 We apologize for the disruption caused by the Microsoft Agent Framework repository\u2019s temporary unavailability, this was a necessary precaution until we could confidently determine it was safe to re-enable. The repository is available again, while issues and PRs remain disabled. On November 17, 2026, two [\u2026] The post Microsoft Agent Framework repository update appeared first on Microsoft Agent Framework .",
     "categories": [
       "ai-agents"
     ]
@@ -555,9 +956,33 @@
     ]
   },
   {
+    "id": "f1cc6317a0ededabaea2c7d78d4baae293a3bee143e45cd1a10fdd4aa28ad8d0",
+    "title": "Art of play in the age of AI",
+    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-25T16:00:00+00:00",
+    "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here\u2019s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
     "id": "7d5c43e3274406d0b1265bd5696df3bfdff4f6c60ae1e02b29450a61dda2fc85",
     "title": "How to choose the next safe step in application modernization",
     "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-25T15:00:00+00:00",
+    "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "9c60ae96c5680390aa1a7e0f6e92b9a355aa8aec4bbd32600fde9a4f43a63aaf",
+    "title": "How to choose the next safe step in application modernization",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
     "source": "github-blog",
     "publishedAt": "2026-11-25T15:00:00+00:00",
     "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
@@ -4404,6 +4829,18 @@
     ]
   },
   {
+    "id": "52d4e662171d57b4a5c17ca2944cb03be79b6a5facdf30aea8dd1c6b9e32221c",
+    "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
+    "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-17T18:29:29+00:00",
+    "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don\u2019t need more AI bug reports. They need fixes. appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
     "id": "de1a299348ffc0d191225c36f3c98a632a022f2e99ad0da441f9bcc81c677f5a",
     "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
     "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
@@ -4419,6 +4856,18 @@
     "id": "2f1c65ad4b7ec3807ad9f4188ed0d31a2e24e9786dd649dc751d393905fa8607",
     "title": "Building the Agent Host Protocol for sessions that continue across devices",
     "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-17T18:20:40+00:00",
+    "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "f3840fb54b544918c46970b0cb3f7165fdf052e56920644537b81ebc8626d661",
+    "title": "Building the Agent Host Protocol for sessions that continue across devices",
+    "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
     "source": "github-blog",
     "publishedAt": "2026-11-17T18:20:40+00:00",
     "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
@@ -4994,6 +5443,18 @@
     "id": "8bc9138e516754eb547890fcfbd82c60d3b441587d1cb1c254daf0fc8f619093",
     "title": "Build once, run on any agent: A practical guide to agent skills",
     "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+    "source": "github-blog",
+    "publishedAt": "2026-11-12T22:54:52+00:00",
+    "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "c3441c4662617c173404795117899e7e080f46b7a278b352800fbebf24f6d167",
+    "title": "Build once, run on any agent: A practical guide to agent skills",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
     "source": "github-blog",
     "publishedAt": "2026-11-12T22:54:52+00:00",
     "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog .",
@@ -7467,19 +7928,6 @@
     "source": "azure-sdk-net",
     "publishedAt": "2026-11-02T07:00:33+00:00",
     "summary": "## 1.0.3-beta.7020321 (2026-10-30) ### Features Added - Added \u0060WidgetAnalyticsClientSettings\u0060 to support creating a \u0060WidgetAnalyticsClient\u0060 from \u0060IConfiguration\u0060, including configuration-based credential resolution and dependency injection registration.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "46a031ba4a7959646cf1f59768964061dec006969944be4df58ce9c249fff464",
-    "title": "Azure.ResourceManager.Cdn_1.6.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Cdn_1.6.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-02T01:50:06+00:00",
-    "summary": "## 1.6.0 (2026-10-29) ### Features Added - Upgraded api-version to 2026-10-01. - Added support for creating a rule set together with its rules in batch mode via \u0060FrontDoorRuleSetData.IsBatchMode\u0060 and \u0060FrontDoorRuleSetData.Rules\u0060. - Added server TLS group configuration via \u0060AfdServerTlsGroupPolicy\u0060 and \u0060AfdServerTlsGroup\u0060. - Added \u0060CertificateNameCheckValidationMode\u0060 and \u0060CustomCertificateSubjects\u0060 to Front Door origins. - Added \u0060TokenDestinationHeader\u0060 to \u0060OriginAuthenticationProperties\u0060. ### Breaking Changes - Removed preview-only features introduced in 1.6.0-beta.1 (api-version 2025-09-01-preview) that are not part of the stable api-version 2026-10-01, including key groups, web agents, profile agents, deployment versions, and embedded WAF policies.",
     "categories": [
       "ai-agents",
       "azure",

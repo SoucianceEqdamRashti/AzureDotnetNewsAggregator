@@ -1,5 +1,223 @@
 [
   {
+    "id": "a8dbaafe96bbd9af67c0934fd6285af7b25e4079743f9698c820f987e17f2aa8",
+    "title": "Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-03T05:55:09+00:00",
+    "summary": "## 1.1.0 (2026-12-03) ### Breaking Changes - \u0060AddSocketToRoom\u0060 now rejects room names, namespaces, and socket IDs containing \u0060U\u002BFFFD\u0060 or unpaired UTF-16 surrogates to prevent ambiguous group membership. This also rejects intentionally supplied \u0060U\u002BFFFD\u0060 characters. Sending to and removing members from existing rooms are unchanged. ### Bugs Fixed - Fixed OData filter operator precedence when sending to multiple rooms with \u0060ExceptRooms\u0060. - Fixed Socket.IO trigger routing to match namespaces using case-sensitive ordinal comparisons. Namespaces that differ only by case now require separate trigger bindings.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "4d70aec64432452f54733bfeecf7b4b9cd8dd73b0d10cc237d43234ce9e14efb",
+    "title": "Azure.ResourceManager.Batch_1.8.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Batch_1.8.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-03T05:33:11+00:00",
+    "summary": "## 1.8.0 (2026-12-01) ### Features Added - Updated the default Batch management API version to \u00602026-10-01\u0060, which adds Instance Mix, hardware settings, and zone placement and resiliency policies for pools. - Added \u0060UpdateSettings\u0060 and \u0060UpdateSettingsAsync\u0060 methods accepting \u0060BatchAccountPoolPatch\u0060 for updating pools. The existing \u0060Update\u0060 and \u0060UpdateAsync\u0060 methods accepting \u0060BatchAccountPoolData\u0060 remain supported without ambiguous \u0060null\u0060 calls. ### Breaking Changes - The default service API version \u00602026-10-01\u0060 no longer supports \u0060TaskAuthenticationToken\u0060 authentication. \u0060BatchAuthenticationMode.TaskAuthenticationToken\u0060 remains available for compatibility with older API versions. Use \u0060BatchAuthenticationMode.Aad\u0060 or \u0060BatchAuthenticationMode.SharedKey\u0060 when configuring authentication with the default API version.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "fcc9a862347f20c52a95994ec555d10e309f134b246457e0941c1cad915dfb91",
+    "title": "Azure.ResourceManager.NetApp_1.21.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.21.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-03T04:48:25+00:00",
+    "summary": "## 1.21.0-beta.1 (2026-11-30) ### Features Added - Upgraded the default service API version from \u00602026-09-01\u0060 to \u00602026-09-15-preview\u0060. - Added \u0060NetAppApplicationType.Custom\u0060 for custom volume groups containing 2 to 12 data volumes, retaining the service wire value \u0060\u0022CUSTOM\u0022\u0060. - Added \u0060WorkloadApplicationType\u0060 properties of type \u0060NetAppVolumeWorkloadApplicationType\u0060 to \u0060NetAppVolumeData\u0060 and \u0060NetAppVolumeGroupVolume\u0060 for identifying volume workloads. ### Bugs Fixed - Fixed \u0060LargeVolumeType\u0060 and \u0060Language\u0060 request serialization and response deserialization on volume and volume-group models.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "8a69cf54bbb2748ede7ef3e8602b7ebdc0c05d3f3e4ce7b64753226761275088",
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+    "source": "security",
+    "publishedAt": "2026-12-03T02:34:26+00:00",
+    "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
+    "id": "461d65b2e380b9f58d9f27d9eddf23133535d7eeb9ad74dabd58cabd3aedfaa3",
+    "title": "Azure.Compute.Batch_1.1.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Compute.Batch_1.1.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-03T02:10:09+00:00",
+    "summary": "## 1.1.0 (2026-12-02) ### Features Added - Added support for service API version \u00602026-10-01\u0060. - Added mixed-VM pool configuration through \u0060VirtualMachineSkuProfile\u0060 and the \u0060VmSkuProfile\u0060 property on pool models. - Added hardware customization, zone placement, and resiliency settings to \u0060VirtualMachineConfiguration\u0060. - Exposed the new placement policy model as \u0060ZonePlacement\u0060. - Added \u0060BatchNode.PublicIPAddress\u0060 and \u0060BatchNode.PublicIPv6Address\u0060. - Added \u0060ContainerRegistryReference.RegistryServer\u0060 for registry host names while retaining the legacy \u0060RegistryServerUri\u0060 property. - Added \u0060BatchClientOptions.Audience\u0060 to support Microsoft Entra authentication in Azure Government, Azure China, and custom clouds while retaining Azure Public Cloud as the default. ### Bugs Fixed - Preserved positional argument ordering in \u0060ComputeBatchModelFactory.BatchNode\u0060, \u0060BatchPool\u0060, \u0060BatchPoolCreateOptions\u0060, and \u0060BatchPoolUpdateOptions\u0060 by appending new optional parameters and retaining the original bin",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "c4bdc1242c250abe1c047e5ed8fdba0a7eaa32f27dfea42dc1fab89af642cc8c",
+    "title": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+    "source": "register",
+    "publishedAt": "2026-12-03T00:35:26+00:00",
+    "summary": "Helped by a custom model based on Qwen3.5-4B, maybe quit a frontier model, too",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "50d6adc9979c1d694194443ef378931a02b16989f1a437b8191d0d5c826d8759",
+    "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+    "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+    "source": "register",
+    "publishedAt": "2026-12-02T21:59:00+00:00",
+    "summary": "AI-assisted cryptanalysis adds another reason to worry",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "8fda749adedde957ed29b5482ec692297a69590d60f937f4dbf562c219161f57",
+    "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP\u0027s servers",
+    "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+    "source": "register",
+    "publishedAt": "2026-12-02T21:28:00+00:00",
+    "summary": "And seven other orgs likely fell victim to similar attacks, too",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "2a1a0fa0e8c758fd5fdcbe65f45ea8a4576aa898f70a9e5979621e6f7dca9c65",
+    "title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
+    "url": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
+    "source": "register",
+    "publishedAt": "2026-12-02T21:00:00+00:00",
+    "summary": "Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "fdadd402128de37aa98fa8d670dc3c7ee7bd1a2f11be460a9b23b77e0211c449",
+    "title": "Italy fines security firm \u20AC2M for watching the watchmen",
+    "url": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
+    "source": "register",
+    "publishedAt": "2026-12-02T19:30:00+00:00",
+    "summary": "Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn\u0027t undo past breaches",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "a631707a165c217812c3f655b2b02439c830b7276f1bf9dd3f5ea07a3418651c",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-02T18:30:34+00:00",
+    "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "93c245ba4ba3e3fe3566ff7919f48b319693592528f1bde238a997c0b5f9f507",
+    "title": "Scientists enlisted gamers to help uncover gut disease links in poop data",
+    "url": "https://www.theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038",
+    "source": "register",
+    "publishedAt": "2026-12-02T17:34:45+00:00",
+    "summary": "Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "752f599c69b71433366fc2006b041562634635e728236656db077877cb75d90e",
+    "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
+    "url": "https://azure.microsoft.com/updates?id=582395",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-02T17:19:07+00:00",
+    "summary": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region. Instead of reserving dedicated bandw",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "4d2c98b58ffc735156fcbdd6c26f17e8cfa7235a5461f6676e5859b69c99e0fe",
+    "title": "Customize Visual Studio with our latest settings updates!",
+    "url": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
+    "source": "visualstudio",
+    "publishedAt": "2026-12-02T13:00:40+00:00",
+    "summary": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we\u2019ve continued building on it, and we\u2019re excited to share some of the biggest customization updates yet. Fonts \u0026 Colors is the first big [\u2026] The post Customize Visual Studio with our latest settings updates! appeared first on Visual Studio Blog .",
+    "categories": [
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "5509991b583483c1877086a9f9379b2d68706c790e52d3104203a066ddd3817e",
+    "title": "Drawing shapes and text on images",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-02T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.Framework.Imaging and Meziantou.Framework.Fonts. These packages, under MIT license, allow you to draw shapes, paths, gradients, and text on images, to read font files and shape text in any script, and to convert colors between ICC profiles. The overview of Meziantou.Framework.Imaging showed what the package can do, and the previous post covered loading, converting,\u2026",
+    "categories": [
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "9b4f62c062648e9446556a8bf923864afa16d1539882fce1d1c69867afb6188f",
+    "title": "Azure.Communication.PhoneNumbers_1.6.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Communication.PhoneNumbers_1.6.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-02T11:12:37+00:00",
+    "summary": "## 1.6.0-beta.1 (2026-12-01) ### Bugs Fixed - Validate the destination of token-authenticated requests against the configured endpoint before authentication.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "4b81effc16c6237937a7b8d6af3d6b1b5bd78f9fb584d2d779c8c6b85804c1e6",
+    "title": "Oxford University Press crowns \u0027slopaganda\u0027 its 2026 Word of the Year",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/02/oxford-university-press-crowns-slopaganda-its-2026-word-of-the-year/5313688",
+    "source": "register",
+    "publishedAt": "2026-12-02T09:31:00+00:00",
+    "summary": "AI-generated propaganda joins brain rot and rage bait in the linguistic hall of shame",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "00eddeed7291c9d77ed3f17f9b6cafa0039bfab5e9b499c5f28c3f7b9f865f06",
+    "title": "Mariner Release Notes",
+    "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+    "source": "msrc",
+    "publishedAt": "2026-12-02T00:00:00+00:00",
+    "summary": "Microsoft security bulletin 2026-Dec.",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
     "id": "efa9a614e151ba7254f41e0bf3bab09586c59f70f2e9afc800f53935c2c2e0c8",
     "title": "Azure.ResourceManager.Search_1.4.0",
     "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Search_1.4.0",
@@ -7647,291 +7865,6 @@
     "summary": "In this post I look at how the different \u0060LazyThreadSafetyMode\u0060 values work with \u0060Lazy \u0060, and how exceptions are handled for each mode",
     "categories": [
       "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "5fc024a94af0ed8881e8592df308437e7cba36708e3201a7226ba950f66e37d2",
-    "title": "Azure.Provisioning.SelfHelp_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Provisioning.SelfHelp_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T08:35:15+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-02) ### Features Added - Initial release of Azure.Provisioning.SelfHelp.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "8670516958e8fc93f197a0bb6cf465c430020ac38f07c7b15f775fb8d3b68628",
-    "title": "Azure.Provisioning.ServiceGroups_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Provisioning.ServiceGroups_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T08:34:11+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-02) ### Features Added - Initial beta release of Azure.Provisioning.ServiceGroups.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "fa072463a055bcc0494fde7419e7a3dace9ea0d533182270e618482aeb50f7e9",
-    "title": "Azure.Provisioning.Relationships_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Provisioning.Relationships_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T07:47:59+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-02) ### Features Added - Initial release of Azure.Provisioning.Relationships.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "303c2fd2f343bd4576c1bff34fce5e14d5c37e0b2cf6708f998130f3d658c13b",
-    "title": "Azure.ResourceManager.Compute_1.19.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Compute_1.19.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T07:47:37+00:00",
-    "summary": "## 1.19.0 (2026-10-30) ### Features Added - Added \u0060FlexPreferredVmSize\u0060 to \u0060VirtualMachineData\u0060 and \u0060VirtualMachinePatch\u0060 to support FlexProfile preferred VM sizes. - Added \u0060PrivateIPAddressPrefixLength\u0060 to \u0060VirtualMachineNetworkInterfaceIPConfiguration\u0060, \u0060VirtualMachineScaleSetIPConfiguration\u0060 and \u0060VirtualMachineScaleSetUpdateIPConfiguration\u0060. ### Bugs Fixed - Fixed \u0060CapacityReservationGroupResource\u0060 delete operations to poll the long-running operation until completion.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "f06c630fc7ffa93ade198184b458f8fbc6c5d104d426977c61728c301d2797e3",
-    "title": "Azure.Provisioning.Compute_1.0.0-beta.3",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Provisioning.Compute_1.0.0-beta.3",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T07:47:08+00:00",
-    "summary": "## 1.0.0-beta.3 (2026-10-30) ### Features Added - Upgraded the Compute API version to \u00602026-04-01\u0060 and the ComputeGallery API version to \u00602026-03-03\u0060, aligning with \u0060Azure.ResourceManager.Compute\u0060. - Added \u0060VirtualMachineDiagnosticRunCommand\u0060 and \u0060VirtualMachineScaleSetVMDiagnosticRunCommand\u0060 resources. - Added \u0060VirtualMachine.FlexPreferredVmSize\u0060 for configuring FlexProfile preferred VM sizes. - Added \u0060PrivateIPAddressPrefixLength\u0060 to \u0060VirtualMachineNetworkInterfaceIPConfiguration\u0060 and \u0060VirtualMachineScaleSetIPConfiguration\u0060. - Added support for gallery image metadata and data disk security profiles, capacity reservation state and utilization details, and secrets provisioning settings. ### Breaking Changes - Replaced \u0060VirtualMachine.CapacityReservationGroupId\u0060 and \u0060VirtualMachineScaleSetVmProfile.CapacityReservationGroupId\u0060 with \u0060CapacityReservation.CapacityReservationGroupId\u0060. - Replaced \u0060VirtualMachineScaleSetVmProfile.HardwareVmSizeProperties\u0060 with \u0060HardwareProfile.VmSizeProperties",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "3be6851fafad30d81618383715e4a5852cec22ed1a0d959b7bc696a1c3cc455e",
-    "title": "Azure.ResourceManager.DataProtectionBackup_1.10.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DataProtectionBackup_1.10.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T07:46:52+00:00",
-    "summary": "## 1.10.0-beta.1 (2026-10-30) ### Features Added - Upgraded the API version to \u00602026-07-01\u0060. - Added vault and recovery point immutability configuration support. - Added PostgreSQL Flexible Server backup solution settings.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "f07b86f0a75d0262406bfcdca128291b91f69a3078d5dc2aac896b698d2f1886",
-    "title": "Azure.ResourceManager.Relationships_1.0.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Relationships_1.0.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T07:46:09+00:00",
-    "summary": "## 1.0.0 (2026-10-19) This is the first stable release of the Relationships management client library. ### Features Added - Updated the service API version to \u00602026-08-01\u0060. - Added APIs for listing \u0060Contains\u0060 relationships at resource group and subscription scopes. - Added resource and collection APIs for managing \u0060DependencyOf\u0060 relationships scoped to a service group. - Added pageable enumeration for \u0060DependencyOf\u0060 and service group member relationship collections. ### Breaking Changes - Corrected the source and target semantics of \u0060ServiceGroupMemberRelationshipProperties\u0060. The constructor now accepts \u0060sourceId\u0060, \u0060SourceId\u0060 is settable, \u0060TargetId\u0060 is read-only, and \u0060SourceTenant\u0060 replaces \u0060TargetTenant\u0060. ### Bugs Fixed - Fixed relationship collection paging to handle relative continuation tokens and propagate cancellation tokens during async enumeration. - Fixed \u0060Contains\u0060 relationship operations to honor configured API version overrides.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "ef94cb28e0f31d2f73707f4225daa38cc0485befb4e29ff8aced947ae0417a40",
-    "title": "Azure.ResourceManager.NetApp_1.20.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.20.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T06:47:00+00:00",
-    "summary": "## 1.20.0-beta.1 (2026-10-30) ### Features Added - Upgraded api-version to \u00602026-08-15-preview\u0060. - Added \u0060ExternalClusterResource\u0060 and \u0060ExternalSvmResource\u0060, together with their collections and models, for external NetApp ONTAP clusters and storage virtual machines. - Added \u0060ClusterPeerResource\u0060 and \u0060SvmPeerResource\u0060, together with their collections and models, for cluster and storage virtual machine peering. - Added \u0060ExternalCacheResource\u0060 and \u0060ExternalCacheConnectionResource\u0060, together with their collections and models, for external caches and cache connections between external and Azure NetApp Files volumes. - Added \u0060GeoNamespaceOriginVolume\u0060 to \u0060NetAppVolumeData\u0060, \u0060NetAppVolumePatch\u0060, and \u0060NetAppVolumeGroupVolume\u0060, with the \u0060OriginVolume\u0060 enum for geographic namespace origin settings. - Added asynchronous directory deletion settings through \u0060AsyncDirectoryDelete\u0060 and \u0060AsyncDirectoryDeleteStatus\u0060 on volume and volume-group models. - Added SMB opportunistic locking settings through \u0060",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "c9c93834bca03072c85d5724376b908280a4799bbb04d9ac8fa74ddf460a3864",
-    "title": "Microsoft.Azure.WebJobs.Extensions.SignalRService_2.3.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.SignalRService_2.3.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-03T04:49:26+00:00",
-    "summary": "## 2.3.0 (2026-11-02) ### Other Changes - Updated \u0060MessagePack\u0060 to 2.5.307 and \u0060Microsoft.Azure.SignalR.Serverless.Protocols\u0060 to 1.11.1 to address GHSA-qhrr-8q5h-9q3h, including the protocol assembly\u0027s embedded MessagePack reader.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "c2c7b014228817a3b85f8d8e883f85d69fdef8251ff6f740554c69071b689f0b",
-    "title": "The Platform Behind the Next AI Breakthrough",
-    "url": "https://www.wired.com/sponsored/story/the-platform-behind-the-next-ai-breakthrough/",
-    "source": "azure-blog",
-    "publishedAt": "2026-11-02T20:52:22+00:00",
-    "summary": "The next frontier of AI is coming into focus as agents take on longer, more strategic work. The post The Platform Behind the Next AI Breakthrough appeared first on Microsoft Azure Blog .",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "0f0f674550119a1eacc2c31e16896d6d65806a0fdfa91ec65bd2b388a7ac3a70",
-    "title": "[In preview] Public Preview: On-prem NAS share discovery and assessment are now available using Azure Migrate",
-    "url": "https://azure.microsoft.com/updates?id=577975",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-02T19:37:11+00:00",
-    "summary": "Azure Migrate now supports discovery and assessment for network-attached storage, allowing customers and partners to plan migrations of Dell PowerScale (OneFS) and NetApp ONTAP storage to Azure. The Azure Migrate appliance connects directly to your NAS cl",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "486d044daea71dccf24b6b93384e1b8660b27c31531c0cd494762452dcdeba46",
-    "title": "Retirement: OT security in Microsoft Defender for IoT",
-    "url": "https://azure.microsoft.com/updates?id=576255",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-02T19:22:28+00:00",
-    "summary": "This is the formal notice that Microsoft plans to deprecate the operational technology (OT) security component of Microsoft Defender for IoT. The service will be fully deprecated in October 2029, following a three-year transition period.This change applie",
-    "categories": [
-      "azure",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "6b1e579669dd1ac9397c35e7d7e3c251fccee80b804b5319b06a35795371c670",
-    "title": "[Launched] Generally Available: Change from virtual network integration to a private endpoint capable network configuration in Azure Database for PostgreSQL flexible server",
-    "url": "https://azure.microsoft.com/updates?id=574541",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-02T19:20:33+00:00",
-    "summary": "You now have greater flexibility in network design for Azure Database for PostgreSQL Flexible Server workloads. Now you can change existing VNet-integrated servers from delegated-subnet networking to a private endpoint-capable configuration, enabling secu",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "0da9435c6f2d296cd17b15fc2902f047db601f4cca430b0f657a96f3113d1796",
-    "title": "Retirement: Azure Fluid Relay",
-    "url": "https://azure.microsoft.com/updates?id=570498",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-02T19:01:41+00:00",
-    "summary": "On June 2, 2027, we will retire Azure Fluid Relay. After this date, Azure Fluid Relay will reach end of availability, and workloads that continue to depend on the service may experience disruption.The Fluid Framework remains available as an open-source fr",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "635b0cd5081eac8f6338f7c54dd2e983f575c0da2b17e37c888cd3f697d8eda5",
-    "title": "[Launched] Generally Available: Azure Storage Actions adds automatic task updates, execution controls, and case-sensitive matching",
-    "url": "https://azure.microsoft.com/updates?id=578628",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-02T18:34:01+00:00",
-    "summary": "Azure Storage Actions is introducing three enhancements to simplify task management and give you more control over automated data operations across Azure Blob and Data Lake Storage:Automatic propagation of task definition updates: When you update a storag",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "e8e51af56df2464173420347975a3c4f21d94189fa1d4785bcc9c64f98e10831",
-    "title": "[Launched] Generally Available: Restart databases in Azure SQL DB via the Azure portal",
-    "url": "https://azure.microsoft.com/updates?id=577992",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-02T18:02:48+00:00",
-    "summary": "You can now restart or fail over databases directly from the Azure portal, including single databases, Hyperscale databases, and databases in elastic pools, without writing scripts against the Rest API or contacting support. Learn more.",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "8f9b7affe3627feb77d7fecfdccc5243bcc2b1b21977a8b54b0a27507e0eb36f",
-    "title": "[Launched] Generally Available: Geo-Replication on partitioned namespaces for Azure Service Bus Premium",
-    "url": "https://azure.microsoft.com/updates?id=579021",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-02T18:00:51+00:00",
-    "summary": "Geo-Replication on partitioned namespaces for Azure Service Bus Premium is now generally available. You can now combine the throughput benefits of partitioning with the reliability of replicating your messages and metadata to a secondary Azure region. Par",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "aa6dee3cf5cf503d997e5005e197f609a1075988f4a4976e2d568dfee9bef152",
-    "title": "[Launched] Generally Available: Azure Site Recovery for Azure Local",
-    "url": "https://azure.microsoft.com/updates?id=579111",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-02T17:49:48+00:00",
-    "summary": "Azure Site Recovery support for Azure Local is now generally available, making enterprise-grade disaster recovery simpler, accessible, easier to setup and secure than ever before. Customers can protect supported Windows and Linux virtual machines by repli",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "22adc5b0d3b281f1d0fa7ea2c3ee89d8ab2bc5ff146c4a18af9d6f15a55a3ba8",
-    "title": "Thieves pilfer environment variables from Trigger AI workflow tool",
-    "url": "https://www.theregister.com/security/2026/11/02/thieves-pilfer-environment-variables-from-trigger-ai-workflow-tool/5306998",
-    "source": "register",
-    "publishedAt": "2026-11-02T16:44:30+00:00",
-    "summary": "So, who\u0027s ready to clear the dust out of that server closet and move things back on-prem?",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "7e39e6e82ebb6ec499caae7f73339e1bd08e47f366efff8b27681ce1454d8114",
-    "title": "My Team Is Growing, How Do I Structure Who Gets Access to What?",
-    "url": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-access-control-growing-teams/",
-    "source": "cosmosdb",
-    "publishedAt": "2026-11-02T12:00:45+00:00",
-    "summary": "Your project started with one or two people. Now developers, operators, analysts, and applications all need access to Azure Cosmos DB. Giving everyone the same permissions might feel efficient, but it makes every identity more powerful than its job requires. As your team grows, organize access around jobs, not people. Separate management access from data [\u2026] The post My Team Is Growing, How Do I Structure Who Gets Access to What? appeared first on Azure Cosmos DB Blog .",
-    "categories": [
-      "azure",
-      "ef-data",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "d6ddc1744a5193665fa470b794ea8ad4e4f6a4da928610e37de78911cd6fd113",
-    "title": "The paper that explains how Microsoft SQL learned to recover without undoing everything first",
-    "url": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-constant-time-recovery/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-02T11:49:03+00:00",
-    "summary": "Under the Hood: The Research Behind Microsoft SQL, part 2 Here\u2019s a scenario that used to be genuinely frightening: you kick off a bulk load of a few hundred million rows in a single transaction. Somewhere in the middle, the server goes down. Not because of your load, just an unlucky reboot. When SQL Server [\u2026] The post The paper that explains how Microsoft SQL learned to recover without undoing everything first appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "65d5e2801d90a642a3e4d10c86ed7af9ba07bb895a8bd64d9e241029318eb2e1",
-    "title": "Azure.Provisioning.StorageActions_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Provisioning.StorageActions_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-02T08:50:49+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-10-27) ### Features Added - Initial release of Azure.Provisioning.StorageActions.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "ca2daa0154ad45a51e3af4a588a0fcf7595e29bff3366fede6a92837875cce11",
-    "title": "Azure.Template_1.0.3-beta.7020321",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7020321",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-02T07:00:33+00:00",
-    "summary": "## 1.0.3-beta.7020321 (2026-10-30) ### Features Added - Added \u0060WidgetAnalyticsClientSettings\u0060 to support creating a \u0060WidgetAnalyticsClient\u0060 from \u0060IConfiguration\u0060, including configuration-based credential resolution and dependency injection registration.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
     ]
   }
 ]

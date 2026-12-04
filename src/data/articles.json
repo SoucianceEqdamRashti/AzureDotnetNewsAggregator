@@ -1,5 +1,230 @@
 [
   {
+    "id": "c2a915c84493bfaf65c812094fe0ad44b52bf1228f06eea86ec571df8fae9b61",
+    "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+    "source": "register",
+    "publishedAt": "2026-12-04T09:30:00+00:00",
+    "summary": "Joins growing list of megacorps including Uber, Walmart, and others learning about tokenomics",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "fb14fd2e87d30db180750dc20bd7b85b1f744a9d839093461a0407662dd73dea",
+    "title": "Australian university and ad agency create a font AI can\u2019t read",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475",
+    "source": "register",
+    "publishedAt": "2026-12-04T00:15:44+00:00",
+    "summary": "Needs a Chrome extension to replace characters with random codes while preserving readabiilty for meatbags",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "f9500ee16b0103ff41e58bc1af2263c13202216f52b3b9d09e035fca70fe09db",
+    "title": "Upgrading encryption is Y2K without a deadline \u2013 but even more painful",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+    "source": "register",
+    "publishedAt": "2026-12-03T22:51:23+00:00",
+    "summary": "No organization can live like this, making AI regulation imperative",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "95034175a3a4146a18d9ac04794286c2ee8956265738b7546fbda8aee5284f3c",
+    "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
+    "url": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
+    "source": "register",
+    "publishedAt": "2026-12-03T21:55:37+00:00",
+    "summary": "Ex-Block VP tells AWS re:Invent why she ditched r\u00E9sum\u00E9s and conventional coding tests",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "cb11f65d8a513b39a066e714813d03f501c4a580c5ef2800a5a3946ed941516d",
+    "title": "CPU collab releases sovereign server for European AI",
+    "url": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
+    "source": "register",
+    "publishedAt": "2026-12-03T20:27:32+00:00",
+    "summary": "Systems powered by French CPUs and Dutch AI accelerators",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "afb33f321b11a6dd0bd81247ab8a2452d715e2ffb204d3f7d0756083c79bf243",
+    "title": "Make your next learning decision count with Pluralsight",
+    "url": "https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/",
+    "source": "visualstudio",
+    "publishedAt": "2026-12-03T20:00:14+00:00",
+    "summary": "Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning investments in the midst of a rapidly changing industry. I heard one thing that particularly stood out while I was there: Prioritizing which skills to improve next can be [\u2026] The post Make your next learning decision count with Pluralsight appeared first on Visual Studio Blog .",
+    "categories": [
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "9e0f1553313f7f9784eeab43e47772c04ff3d963d6e96a726cb32d72f5350f6b",
+    "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+    "url": "https://azure.microsoft.com/updates?id=582734",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-03T19:21:32+00:00",
+    "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "c68cfe4b8b8b67456410bc1dccd348ab44b7755d3b1a441ecdeddb8b34c1fc22",
+    "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+    "url": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
+    "source": "register",
+    "publishedAt": "2026-12-03T18:48:00+00:00",
+    "summary": "Aurora previews add isolated test branches alongside managed replication into Iceberg tables for analytics",
+    "categories": [
+      "ai-agents",
+      "ef-data",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "6f951d7e4a346267077ee3c52dad7dc5270115f56452b27d70e392ba18f2424f",
+    "title": "Give your team a paved path with Aspire configuration sources",
+    "url": "https://devblogs.microsoft.com/aspire/aspire-configuration-sources/",
+    "source": "aspire-blog",
+    "publishedAt": "2026-12-03T18:00:00+00:00",
+    "summary": "Share your team\u0027s templates, integration feeds, and agent skills through a Git-backed configuration source in Aspire 17. Build a paved path that developers can discover, review, and adopt. The post Give your team a paved path with Aspire configuration sources appeared first on Aspire Blog .",
+    "categories": [
+      "ai-agents",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "ec31eee54d9c040fff9023d628da4aa543b5622a103658226fc65dc1f5833589",
+    "title": "For my next party trick, I\u0027ll prove I, Qwen, read minds",
+    "url": "https://www.theregister.com/science/2026/12/03/for-my-next-party-trick-ill-prove-i-qwen-read-minds/5314373",
+    "source": "register",
+    "publishedAt": "2026-12-03T17:51:35+00:00",
+    "summary": "Untrained AI model can pick out thoughts from brainwaves nearly half the time",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "467ed84f9e5c8ac5ef8e6722039ba5caaa222f5e35cafbbb98054e83fe0c70ae",
+    "title": "PC and phone buyers face another two years of memory misery",
+    "url": "https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342",
+    "source": "register",
+    "publishedAt": "2026-12-03T17:05:00+00:00",
+    "summary": "IDC forecasts higher prices through 2027 as AI demand hogs supplies, sending device shipments tumbling",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "1012e352e3fc85db230dba66f9bb94c7816d4eeff4ea1184327f7944302126cd",
+    "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+    "url": "https://azure.microsoft.com/updates?id=582683",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-03T17:00:34+00:00",
+    "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "0f9d2c3719d3ef9309f0e2f3a94dac0e4f7af6506c4d2477ef8b7042ef2c88cc",
+    "title": "What\u2019s new in Microsoft Security: December 2026",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+    "source": "security",
+    "publishedAt": "2026-12-03T17:00:00+00:00",
+    "summary": "This month\u2019s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What\u2019s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
+    "id": "9a25d26c18f4948ea1e161c7f92fd78f8677e4e0b70ef072f8b231a4759577a8",
+    "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+    "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+    "source": "register",
+    "publishedAt": "2026-12-03T16:30:00+00:00",
+    "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "c58f2736d2374ed771f749a6880164df5f17ca4b11e1d2faad8df0b029ec261a",
+    "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
+    "source": "register",
+    "publishedAt": "2026-12-03T16:00:00+00:00",
+    "summary": "PARTNER CONTENT: It turns out boundaries still matter",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "47ba52caa4c5e6ab32792e8a785af95514c4b47f8b304083dd570baec5f69fd6",
+    "title": "Rotating, skewing, and filtering images",
+    "url": "https://www.meziantou.net/rotating-skewing-and-filtering-images.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-03T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore the processing operations of Meziantou.Framework.Imaging. This package, under MIT license, allows you to rotate, skew, filter, and recolor images with code written entirely in C#. An earlier post covered loading, converting, and resizing images. This one is about changing their pixels. Typical use cases are: Straightening a scanned page, or a document photographed at an angle\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "e795bd93a53adac90fb595409ef5822c3360da02f7a0ab1faa17b0dc6efee8ce",
+    "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
+    "url": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
+    "source": "register",
+    "publishedAt": "2026-12-03T11:46:00+00:00",
+    "summary": "Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "5fd539c0e45ee33c3f4f77ad385dda84c69d340ff5623aa9fbe49f1c63c81e2a",
+    "title": "HPE\u2019s X10000 context graph gives AI agents a place to look",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621",
+    "source": "register",
+    "publishedAt": "2026-12-03T09:00:00+00:00",
+    "summary": "PARTNER CONTENT: HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "a974ccbc5377803232bb8b73de5afdb05882a22c4fac4f0679488f4835be919e",
+    "title": "December 2026 Early Security Updates",
+    "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/Dec-2026",
+    "source": "msrc",
+    "publishedAt": "2026-12-03T08:00:00+00:00",
+    "summary": "Microsoft security bulletin Dec-2026.",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
     "id": "a8dbaafe96bbd9af67c0934fd6285af7b25e4079743f9698c820f987e17f2aa8",
     "title": "Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.0",
     "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.0",
@@ -70,6 +295,18 @@
     "source": "register",
     "publishedAt": "2026-12-03T00:35:26+00:00",
     "summary": "Helped by a custom model based on Qwen3.5-4B, maybe quit a frontier model, too",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "283a937ab482568364b724db387209233d5cd16c7630db89341258812beb1c5d",
+    "title": "Where Does AI Belong in Your SOC?",
+    "url": "https://intelligence.theregister.com/paper/view/21415",
+    "source": "register",
+    "publishedAt": "2026-12-03T00:00:00+00:00",
+    "summary": "A mental model for deciding where to implement AI in the threat lifecycle and where humans should remain",
     "categories": [
       "ai-agents",
       "general-technology"
@@ -156,6 +393,18 @@
     "publishedAt": "2026-12-02T17:19:07+00:00",
     "summary": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region. Instead of reserving dedicated bandw",
     "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "4638af57f79fa6e26b7b1ff7cc5360128ce70faa36dd53580a732e69567885a0",
+    "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+    "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+    "source": "azure-blog",
+    "publishedAt": "2026-12-02T17:00:00+00:00",
+    "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog .",
+    "categories": [
+      "ai-agents",
       "azure"
     ]
   },
@@ -1097,7 +1346,7 @@
     "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/",
     "source": "agent-framework-blog",
     "publishedAt": "2026-11-25T20:14:50+00:00",
-    "summary": "Updated: the agent-framework repo was made public again on 11/30/2027 We apologize for the disruption caused by the Microsoft Agent Framework repository\u2019s temporary unavailability, this was a necessary precaution until we could confidently determine it was safe to re-enable. The repository is available again, while issues and PRs remain disabled. On November 17, 2026, two [\u2026] The post Microsoft Agent Framework repository update appeared first on Microsoft Agent Framework .",
+    "summary": "Updated: the agent-framework repo was made public again on 11/30/2026 We apologize for the disruption caused by the Microsoft Agent Framework repository\u2019s temporary unavailability, this was a necessary precaution until we could confidently determine it was safe to re-enable. The repository is available again, while issues and PRs remain disabled. On November 17, 2026, two [\u2026] The post Microsoft Agent Framework repository update appeared first on Microsoft Agent Framework .",
     "categories": [
       "ai-agents"
     ]
@@ -7602,269 +7851,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "3ce413fed72b355796ce1e96dbf6b1127ae65800c3f15cd271b316954691b325",
-    "title": "Azure.ResourceManager.AIInfraOptimization_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AIInfraOptimization_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-04T08:39:42+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-04) This is the initial public preview release of the Azure AI Infrastructure Optimization management client library for .NET. ### Features Added - Adds synchronous and asynchronous \u0060RecommendVmSku\u0060 operations for requesting VM SKU recommendations. - Supports the \u0060Microsoft.AIInfraOptimization\u0060 service API version \u00602026-06-01-preview\u0060. This package is a public preview, so expect incompatible changes in subsequent releases as we improve the product. To provide feedback, submit an issue in the [Azure SDK for .NET GitHub repository](https://github.com/Azure/azure-sdk-for-net/issues).",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "6a8c1c16308a43373472fd3e00ab3576eb3e34378993b8b3554ccfbe2a04360c",
-    "title": "Azure.ResourceManager.SecretsStoreExtension_1.0.0-beta.3",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.SecretsStoreExtension_1.0.0-beta.3",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-04T07:03:51+00:00",
-    "summary": "## 1.0.0-beta.3 (2026-11-03) ### Features Added - Added support for specifying the Azure cloud using the \u0060CloudName\u0060 property on \u0060KeyVaultSecretProviderClassProperties\u0060 and \u0060AzureKeyVaultSecretProviderClassUpdateProperties\u0060.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "5321184e5ce01c44eb9326188f6426def762e37152e0744848e9ce5a3d51f851",
-    "title": "Azure.Provisioning.SecretsStoreExtension_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Provisioning.SecretsStoreExtension_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-04T07:02:16+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-02) ### Features Added - Initial release of the Azure.Provisioning.SecretsStoreExtension library.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "9712ad8604185e1355cad21b20a02ca3b44fdec659c2b46878c763b07ba34254",
-    "title": "Azure.Provisioning.ResourceConnector_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Provisioning.ResourceConnector_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-04T06:04:22+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-02) ### Features Added - Initial beta release of Azure.Provisioning.ResourceConnector.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "5d75479b3ef017f19fddbed86cd2e2ebd9e155aaa48115795e5ef46353464e40",
-    "title": "AMD on track to overtake Intel as biggest x86 outfit",
-    "url": "https://www.theregister.com/systems/2026/11/04/amd-on-track-to-overtake-intel-as-biggest-x86-outfit/5307448",
-    "source": "register",
-    "publishedAt": "2026-11-04T04:24:06+00:00",
-    "summary": "CEO says supply chain can cope with surging datacenter and AI demand",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "eea573d8e4141f32fb132f6d094c9d7f527964fd5e20a8633dfc9bafb4e61df3",
-    "title": "Azure.Provisioning.Qumulo_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Provisioning.Qumulo_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-04T01:56:30+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-02) ### Features Added - Initial beta release of Azure.Provisioning.Qumulo.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "4d82d65cef708729f5ee23657265ed98efc6353847b1712afc970fe578fb19c8",
-    "title": "My Favorite Undocumented Feature in SQL MCP Server",
-    "url": "https://devblogs.microsoft.com/azure-sql/sql-mcp-server-hidden-feature-default-configuration/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-03T21:29:25+00:00",
-    "summary": "Deploy Microsoft\u0027s SQL MCP Server in minutes without a configuration file. Learn how DAB_CONNSTRING enables fast deployment using Docker, Azure Container Apps, ACI, or AKS. The post My Favorite Undocumented Feature in SQL MCP Server appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "2ea2ff786b88e83cce36788d55b95e568db463bb1b718e8cad4a6fe623549fd1",
-    "title": "[In preview] Public Preview: JWT validation for Application Gateway for Containers",
-    "url": "https://azure.microsoft.com/updates?id=576382",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-03T21:17:08+00:00",
-    "summary": "Application Gateway for Containers now supports centralized JSON Web Token validation through the AuthPolicy custom resource. Teams can validate a token signature, issuer, lifetime, and configured audience by using signing keys retrieved from a trusted HT",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "7d227979595ce2699f56a637a31acd607e4ecd23aa1e4f19ee3114739c04244e",
-    "title": "[In preview] Public Preview: MCP gateway for Application Gateway for Containers",
-    "url": "https://azure.microsoft.com/updates?id=576388",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-03T21:16:36+00:00",
-    "summary": "Application Gateway for Containers now supports Model Context Protocol routing through the new MCPRoute custom resource. Platform teams can publish MCP servers behind a stable hostname and path while centralizing TLS, JWT validation, Web Application Firew",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "32b17af220793a99b4891e7a03df60da3af1dfcfeaf6e1b29fa4eec35c921e3d",
-    "title": "[In preview] Public Preview: Private ingress for Application Gateway for Containers",
-    "url": "https://azure.microsoft.com/updates?id=576393",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-03T21:15:46+00:00",
-    "summary": "Application Gateway for Containers now supports private frontends that are reachable only through approved Azure Private Link private endpoints. This enables organizations to keep internal applications, shared services, and cross-cluster traffic on privat",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "2006421bbadf2648506fc1e118f0367949f8f4b8e5d3b601df11d980d2d88911",
-    "title": "[In preview] Public Preview: Advanced capacity insights are now available in Azure Storage Discovery",
-    "url": "https://azure.microsoft.com/updates?id=578655",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-03T20:20:29+00:00",
-    "summary": "Advanced capacity insights are now available for preview in Azure Storage Discovery. Storage Discovery now provides greater visibility into storage usage through insights such as access patterns, data age, storage tiers, object size distribution, retentio",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "d952ab6d652f8f98f294da085d8d13acf748ea9d0621920ddaa7eccf52b995ae",
-    "title": "British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/03/british-fintech-revolut-slashes-ai-coding-costs-10x-by-cutting-out-claude-and-going-self-hosted/5307345",
-    "source": "register",
-    "publishedAt": "2026-11-03T20:07:29+00:00",
-    "summary": "Turns out cheap tokens get engineers doing things that save time, like debugging and tackling Jira tickets",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "5e7187afa2ffb43ba4916b5829bc4b66fdf66fcb170c2b5a36ad7843d1a888bb",
-    "title": "AI policy wonks declare \u0027sovereign agents\u0027 a threat to civilization",
-    "url": "https://www.theregister.com/security/2026/11/03/ai-policy-wonks-declare-sovereign-agents-a-threat-to-civilization/5307354",
-    "source": "register",
-    "publishedAt": "2026-11-03T19:33:01+00:00",
-    "summary": "These are AI agents that operate outside of human control and \u0027pursue open-ended, evolving survival\u0027",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "992c0b427c23c6d582059c5e8d2df5c5bcffa30f89c92672ff21b5f5b592ba78",
-    "title": "Delivering Skills in NuGet packages",
-    "url": "https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/",
-    "source": "dotnet-blog",
-    "publishedAt": "2026-11-03T19:00:14+00:00",
-    "summary": "Agent skills can be delivered in NuGet packages as a way to deliver up-to-date library documentation to models. The post Delivering Skills in NuGet packages appeared first on .NET Blog .",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "bd2c6388b7ae9ab988fee1e3ac194638a73cac6bbaa0f239a5b49943aaec9dc9",
-    "title": "[In preview] Public Preview: Extend immutability for PITR backups for Azure SQL Database and Azure SQL Managed Instance",
-    "url": "https://azure.microsoft.com/updates?id=579305",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-03T18:36:12+00:00",
-    "summary": "With this enhancement, you have the ability to lock your retention to the configured PITR retention, beyond the default 7 days of immutable backups that are already available. This is especially useful for financial customers who typically have 35 days of",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "66ec9c8ff1652b5aa53f1077ddf42ec1f155eac646e3fa97d71a331ef53b593f",
-    "title": "[Launched] Generally Available: Enhanced Azure Site Recovery support for VMSS Flex",
-    "url": "https://azure.microsoft.com/updates?id=578926",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-03T18:32:01+00:00",
-    "summary": "Azure Site Recovery now offers an enhanced disaster recovery experience for virtual machines in Virtual Machine Scale Sets with flexible orchestration. The update improves target configuration and end-to-end recovery workflows, including failover, reprote",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "c8fc1c5e5c5afda051eebc8ef2d34eef3d38b15c948fc40f4c973a73a693a120",
-    "title": "Get Ready for .NET Conf 2026!",
-    "url": "https://devblogs.microsoft.com/dotnet/get-ready-for-dotnet-conf-2026/",
-    "source": "dotnet-blog",
-    "publishedAt": "2026-11-03T17:30:00+00:00",
-    "summary": ".NET Conf is one week away! Join us November 10-13 for the launch of .NET 11, two days of Microsoft sessions, and two days of Community Days. The post Get Ready for .NET Conf 2026! appeared first on .NET Blog .",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "d37aff856efb69293dbc1a079d7c90015b59a213ae2c11a2a9767b0e049ea5dd",
-    "title": "Go beyond the basics: Explore specialized Azure plugins for your AI agent",
-    "url": "https://devblogs.microsoft.com/azure-sdk/explore-specialized-azure-plugins-for-your-ai-agent/",
-    "source": "azure-sdk",
-    "publishedAt": "2026-11-03T16:00:22+00:00",
-    "summary": "Explore six specialized Azure plugins for AKS operations, cost management, Advisor recommendations, Kusto graph analysis, Azure Local, and Foundry IQ, with example prompts and installation commands. The post Go beyond the basics: Explore specialized Azure plugins for your AI agent appeared first on Azure SDK Blog .",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "0606910cd1f479ad50e24a162f1315ea6fe95c344fda889f889d443ce846378e",
-    "title": "ChatGPT runs on Azure Cosmos DB. Prove you can build what\u2019s next.",
-    "url": "https://devblogs.microsoft.com/cosmosdb/chatgpt-runs-on-azure-cosmos-db-prove-you-can-build-whats-next/",
-    "source": "cosmosdb",
-    "publishedAt": "2026-11-03T14:59:50+00:00",
-    "summary": "Take the newly AI-focused DP-420 exam free at Microsoft Ignite\u2014or take the certification exam today and save 50% through Data Days. OpenAI\u2019s storage platform uses Azure Cosmos DB to help serve products used by more than one billion people each week. If you want to build AI applications at that kind of scale, the newly [\u2026] The post ChatGPT runs on Azure Cosmos DB. Prove you can build what\u2019s next. appeared first on Azure Cosmos DB Blog .",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "23904f61f58f48067fcf9f2c53a8aa45c97555db7e6194010a90fc3a09e17813",
-    "title": "Britain on notice: AI-powered ransomware attacks to arrive by 2028",
-    "url": "https://www.theregister.com/security/2026/11/03/britain-on-notice-ai-powered-ransomware-attacks-to-arrive-by-2028/5307200",
-    "source": "register",
-    "publishedAt": "2026-11-03T12:39:25+00:00",
-    "summary": "Cyber agency warns critical infrastructure is a likely target as chief urges bosses to stop doing \u0027tech on the cheap\u0027",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "c771d092fb28a8ae8c349741e9ed709479498232cfd154fbb24328be48c6b03d",
-    "title": "Migrating to runtime async",
-    "url": "https://www.meziantou.net/migrating-to-runtime-async.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-03T12:00:00+00:00",
-    "summary": "This is the last post of the series proper, with one bonus post to follow. The previous two posts showed what runtime async does to the IL and to the numbers. This one is about the code you already have. The short version: almost nothing changes, and that is the point. The longer version is worth reading before you turn it on in anything that matters. What does not change Every behaviour this series\u2026",
-    "categories": [
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "d28baeaa8f3a00114273572922cdb5a0e413f34cf03c5f0839d8e1c09d4a6b34",
-    "title": "Understanding Lazy thread safety modes",
-    "url": "https://andrewlock.net/understanding-lazy-thread-safety-modes/",
-    "source": "andrewlock",
-    "publishedAt": "2026-11-03T10:00:00+00:00",
-    "summary": "In this post I look at how the different \u0060LazyThreadSafetyMode\u0060 values work with \u0060Lazy \u0060, and how exceptions are handled for each mode",
-    "categories": [
-      "dotnet-ecosystem"
     ]
   }
 ]

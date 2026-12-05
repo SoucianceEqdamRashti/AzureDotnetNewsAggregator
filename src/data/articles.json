@@ -1,5 +1,17 @@
 [
   {
+    "id": "358a043aa851e727c6507682616dcc310df1e8ee55827600719f7c3df802eeb4",
+    "title": "MPs probe the price of Britain\u0027s AI infrastructure ambitions",
+    "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+    "source": "register",
+    "publishedAt": "2026-12-05T09:24:00+00:00",
+    "summary": "Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "868c703fc8e6a47ff9ec512e00acbfed66f36493c47b3ebb475e9fd00e7c9799",
     "title": "How to Tell If Two Modules Should Be One",
     "url": "https://milanjovanovic.tech/blog/where-to-draw-module-boundaries",
@@ -7649,116 +7661,6 @@
     "categories": [
       "ai-agents",
       "security-identity"
-    ]
-  },
-  {
-    "id": "fd007c3aeb0ce2e161e634c52a9d19f9db117ed29ddbba90d2f867d5d9e2a287",
-    "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
-    "url": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
-    "source": "azure-blog",
-    "publishedAt": "2026-11-05T16:00:00+00:00",
-    "summary": "Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results demonstrating faster simulation, verification, and static timing analysis, along with the benefits of scalable cloud infrastructure for silicon design and development. The post Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200 appeared first on Microsoft Azure Blog .",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "ecfa187e3686ac9937135a6b95edd05457635b074cfb57f8045d860d2c20330a",
-    "title": "October 2026 Node.js vulnerabilities: Azure DevOps security guidance",
-    "url": "https://devblogs.microsoft.com/devops/october-2026-node-js-vulnerabilities-azure-devops-security-guidance/",
-    "source": "devops",
-    "publishedAt": "2026-11-05T15:39:16+00:00",
-    "summary": "On October 21, 2026, the Node.js project released fixes for 10 vulnerabilities. These include flaws in DNS resolution and TLS certificate validation, along with a Brotli decompression bug that can corrupt memory and potentially allow code execution when an application processes attacker-controlled data. The fixes shipped in 22.23.4, 24.22.1 and 26.12.1, with different affected branches [\u2026] The post October 2026 Node.js vulnerabilities: Azure DevOps security guidance appeared first on Azure DevOps Blog .",
-    "categories": [
-      "azure",
-      "devops-iac",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "9feb0dc69439ecb1e8820d35e736c2e57a96c294cf66c0dd56645d6ff7d6f1fc",
-    "title": "Memory makers mint megabucks while buyers beg for mercy",
-    "url": "https://www.theregister.com/systems/2026/11/05/memory-makers-mint-megabucks-while-buyers-beg-for-mercy/5307846",
-    "source": "register",
-    "publishedAt": "2026-11-05T15:07:34+00:00",
-    "summary": "DRAM revenue jumps 369 percent as AI demand keeps supplies tight and prices climbing",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "325ee78cf209aa479c8383e5575e74451dfd227a04c5c386f7d627227f1ac17d",
-    "title": "Bring Agentic Coding On-Device with Foundry Local",
-    "url": "https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b/",
-    "source": "foundry",
-    "publishedAt": "2026-11-05T14:00:38+00:00",
-    "summary": "Foundry Local brings agentic coding directly to developer hardware. The post Bring Agentic Coding On-Device with Foundry Local appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents"
-    ]
-  },
-  {
-    "id": "0bac145440efbf21c545871fef04d3870aefe60a6e4f76696633d654d29ea22b",
-    "title": "What\u2019s new in Microsoft Foundry | October 2026",
-    "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-october-2026/",
-    "source": "foundry",
-    "publishedAt": "2026-11-05T11:40:48+00:00",
-    "summary": "Plan your Microsoft Ignite November 17-20 viewing, then explore October\u0027s Copilot harness preview, GA browser automation and hosted-agent resilience, Decisions API, and SDK updates with chapter-linked Handoff demos. The post What\u2019s new in Microsoft Foundry | October 2026 appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents"
-    ]
-  },
-  {
-    "id": "bbe5c2edaee5f0619b970ba002bce051c7f477636baf6d13d3fb2ccbdbd7205e",
-    "title": "Azure.AI.AgentServer.Activity_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.AgentServer.Activity_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-05T09:39:19+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-04) ### Features Added - Initial release of \u0060Azure.AI.AgentServer.Activity\u0060 \u2014 a .NET library for hosting a Microsoft 365 Agents SDK \u0060AgentApplication\u0060 as an Azure AI Foundry hosted agent that speaks the **activity protocol** (\u0060POST /activity/messages\u0060). - \u0060ActivityServer.Run(...)\u0060 one-liner startup that wires Kestrel, health probes, OpenTelemetry, and the activity endpoint, with overloads for the way your agent is constructed: - \u0060Run ()\u0060 \u2014 host an \u0060AgentApplication\u0060 subclass by type. - \u0060Run(app =\u003E ...)\u0060 \u2014 register handlers inline on the built \u0060AgentApplication\u0060 (no agent class). - \u0060Run(agentApp)\u0060 \u2014 host a pre-built \u0060AgentApplication\u0060 instance. - \u0060Run(Func )\u0060 \u2014 factory registration with access to DI. - \u0060Run(RequestDelegate)\u0060 \u2014 own the raw request pipeline (the Microsoft 365 Agents SDK is not initialized). - Composition on the shared Core host builder via \u0060AgentHostBuilder.AddActivity ()\u0060, \u0060AddActivity(agentApp)\u0060, and \u0060AddActivity(Func )\u0060. - Self-hosting on your ",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "43e7e3b784e9f86163c0ec1e9bc89b9fb277c04253c9a65aa559f178dd03c6cf",
-    "title": "Azure.AI.AgentServer.Core_1.0.0-beta.31",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.AgentServer.Core_1.0.0-beta.31",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-05T09:24:53+00:00",
-    "summary": "## 1.0.0-beta.31 (2026-11-04) ### Features Added - Added the \u0060microsoft.foundry = \u0022True\u0022\u0060 string attribute to all collected spans and log records. The default telemetry processors override conflicting marker values without changing \u0060gen_ai.provider.name\u0060. - Added protocol-scoped task access for composed hosts and per-task activation checks, stamping the owning protocol on new task records so a disabled protocol cannot start or recover its tasks merely because another protocol enabled the shared runtime. Legacy unmarked application tasks require the explicit Core switch for recovery; existing Invocations chains continue under that opt-in. The new public protocol-scoping helpers and per-task activation option are experimental (\u0060AAAS003\u0060). ### Bugs Fixed - Prevented a stale steering nudge from canceling a promoted turn after its pending-input queue has drained. Pending-input publication now follows the same turn as the cancellation signal.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "39444920c6baef944418483a55441ef6da35f688a37e5341c9f8646d2fe46941",
-    "title": "Azure.ResourceManager.ComputeFleet_1.1.0-beta.4",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ComputeFleet_1.1.0-beta.4",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-05T07:38:54+00:00",
-    "summary": "## 1.1.0-beta.4 (2026-11-03) ### Breaking Changes - Removed the \u0060ZoneAllocationPolicy\u0060 property from \u0060ComputeFleetProperties\u0060 and the corresponding \u0060zoneAllocationPolicy\u0060 parameter from \u0060ArmComputeFleetModelFactory.ComputeFleetProperties\u0060. - Removed \u0060ComputeFleetZoneAllocationPolicy\u0060, \u0060ComputeFleetZoneDistributionStrategy\u0060, and \u0060ZonePreference\u0060, along with the \u0060ArmComputeFleetModelFactory.ComputeFleetZoneAllocationPolicy\u0060 and \u0060ArmComputeFleetModelFactory.ZonePreference\u0060 methods.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "2e331836a641baff84bdefd9eeb4ddc549b01f77eb69d70dea30b416bc03e98f",
-    "title": "System.ClientModel_1.17.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/System.ClientModel_1.17.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-05T04:01:08+00:00",
-    "summary": "## 1.17.0 (2026-11-04) ### Features Added - Added \u0060ClientPipeline.Send\u0060 and \u0060SendAsync\u0060 overloads accepting a \u0060CancellationToken\u0060 to override cancellation for a send while preserving applied request options. ### Bugs Fixed - Fixed invalid JSON when \u0060JsonPatch\u0060 replaces string-like values inside stored JSON objects or arrays.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
     ]
   }
 ]

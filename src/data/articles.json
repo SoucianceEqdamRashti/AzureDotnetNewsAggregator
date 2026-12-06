@@ -1,5 +1,30 @@
 [
   {
+    "id": "65bb40006da92a6d4552c5bbc2a396c315bd502a4ec79e7cfa7ed9da163aed2f",
+    "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+    "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+    "source": "register",
+    "publishedAt": "2026-12-06T11:45:00+00:00",
+    "summary": "Genera development resumes while AI-assisted emulators give vintage Symbolics software another life",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "8da6e20cbf134f95022cef7895d393c568bc465b0e7c7922b8d73f735d897fc8",
+    "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+    "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+    "source": "infoq-cloud",
+    "publishedAt": "2026-12-06T05:30:00+00:00",
+    "summary": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date. By Steef-Jan Wiggers",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "general-technology"
+    ]
+  },
+  {
     "id": "358a043aa851e727c6507682616dcc310df1e8ee55827600719f7c3df802eeb4",
     "title": "MPs probe the price of Britain\u0027s AI infrastructure ambitions",
     "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
@@ -7284,132 +7309,6 @@
     "source": "register",
     "publishedAt": "2026-11-06T18:36:42+00:00",
     "summary": "Technical debt shoveled aside to make large-scale AI training more resilient",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "d8369d27ebe2a7af536dc28af970716ba298d5be932eaa952007b11830ec144c",
-    "title": "DoJ\u0027s \u0027Super Intelligence Task Force\u0027 up and running",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/06/dojs-super-intelligence-task-force-up-and-running/5308074",
-    "source": "register",
-    "publishedAt": "2026-11-06T15:15:00+00:00",
-    "summary": "Organization responsible for countering anyone who wishes to scupper the US\u0027s ambition for AI supremacy",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "f4f933d740ba18fb4cee020828261378625cf8924db59adedcff49dfc0648782",
-    "title": "Azure.ResourceManager.Sql_1.5.0-beta.2",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Sql_1.5.0-beta.2",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-06T14:37:54+00:00",
-    "summary": "## 1.5.0-beta.2 (2026-11-06) ### Features Added - Upgraded api-version to 2026-08-01-preview.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "8b485a0c71362e4dd50e85114aadac8e5888265c2e35493253eb3a37b20d685e",
-    "title": "Azure.ResourceManager.NetworkSecurity_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetworkSecurity_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-06T14:31:37+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-10) ### Features Added - Initial release of the Azure Network Security management client library, supporting NeuroShield resources, protected resources, findings, mitigations, and summaries.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "f918c85d53b408b094c73a2293876a0619076facc23977c687e39ac3aa78c048",
-    "title": "DigiCert admits 16-month security lapse exposed customer information",
-    "url": "https://www.theregister.com/security/2026/11/06/digicert-admits-16-month-security-lapse-exposed-customer-information/5308097",
-    "source": "register",
-    "publishedAt": "2026-11-06T13:15:00+00:00",
-    "summary": "Botched server move left the door open, and DigiCert took months to notice someone had wandered in",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "b752338b6df8a623a2e5d8370933c98600b8ae77968457319557a2a3a5b9d31f",
-    "title": "Bank of England pours cold water on AI productivity boom",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/06/bank-of-england-pours-cold-water-on-ai-productivity-boom/5308059",
-    "source": "register",
-    "publishedAt": "2026-11-06T11:43:00+00:00",
-    "summary": "Turns out throwing billions at GPUs doesn\u0027t automatically mean everyone gets more done",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "62edf17370512d9cc977675e67822b469ea4da24b1419bd3ddace17b75e71d0c",
-    "title": "UK ministers seek powers to investigate when AI agents are let off the leash",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/06/uk-ministers-seek-powers-to-investigate-when-ai-agents-are-let-off-the-leash/5307889",
-    "source": "register",
-    "publishedAt": "2026-11-06T11:00:00+00:00",
-    "summary": "Cyber Security and Resilience Bill could pave way for searches, seizures, and inspections when operators lose control of automated systems",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "39fb6e1838d308e8fb3c536eedb9b65b1af8f382d9497c38aa9e6292cde1e8c4",
-    "title": "Britain\u0027s tech ambitions depend on minerals made in China, MPs warn",
-    "url": "https://www.theregister.com/public-sector/2026/11/06/britains-tech-ambitions-depend-on-minerals-made-in-china-mps-warn/5307779",
-    "source": "register",
-    "publishedAt": "2026-11-06T09:30:00+00:00",
-    "summary": "Committee can\u0027t confidently tick off any of government\u0027s ten supply security tests, with alternatives a decade away",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "152681b25af27f40573c1d41467d1ed06a89fc2579196e640e306c6985723598",
-    "title": "Azure.ResourceManager.RecoveryServicesBackup_1.6.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.RecoveryServicesBackup_1.6.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-06T07:59:35+00:00",
-    "summary": "## 1.6.0 (2026-11-06) ### Features Added - Upgraded the service API version to \u00602026-11-01\u0060.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "53d8ad9cb00fa66b3937cc0ce4f7561b21c997c224181b92ef6eb7943f970e71",
-    "title": "AI agents are a \u0027bane\u0027 for some website operators, says Cloudflare",
-    "url": "https://www.theregister.com/networks/2026/11/06/ai-agents-are-a-bane-for-some-website-operators-says-cloudflare/5308022",
-    "source": "register",
-    "publishedAt": "2026-11-06T04:25:14+00:00",
-    "summary": "CEO says sovereigns probably exploited PHP2SHELL ages ago, and suggests containers are dead",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "eb0276930226e12650aa1bf5a2ef6eb1b5cfad0c50bb22fdd7eb2f2401526b9e",
-    "title": "Threat actor targets Indian fintechs on weekends when defenders aren\u2019t watching",
-    "url": "https://www.theregister.com/security/2026/11/06/threat-actor-targets-indian-fintechs-on-weekends-when-defenders-arent-watching/5308000",
-    "source": "register",
-    "publishedAt": "2026-11-06T01:17:40+00:00",
-    "summary": "CERT-IN warns of \u2018significant escalation\u2019 in AI-powered attacks, some after victims tried to improve defences",
     "categories": [
       "ai-agents",
       "general-technology"

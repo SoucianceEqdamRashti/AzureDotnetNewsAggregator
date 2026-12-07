@@ -1,5 +1,173 @@
 [
   {
+    "id": "36665e8b38d16bc58c3328631aa380096b2c90b4683d544bec7fcf07a642a19f",
+    "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+    "url": "https://azure.microsoft.com/updates?id=582748",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-07T18:20:41+00:00",
+    "summary": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768.The rollo",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "ec7145f2bd8ca0adbfe52f8a2c3682555caccbe2d963880b0fb431813d4c3dcb",
+    "title": "Add semantic search to Jellyfin with the .NET AI stack",
+    "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+    "source": "dotnet-blog",
+    "publishedAt": "2026-12-07T18:05:00+00:00",
+    "summary": "Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog .",
+    "categories": [
+      "ai-agents",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "1455ed06d168b2b52b39c63917d4490592190176079861d3859a35bdcd1cd221",
+    "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+    "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+    "source": "foundry",
+    "publishedAt": "2026-12-07T18:02:11+00:00",
+    "summary": "Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition. The post Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales appeared first on Microsoft Foundry Blog .",
+    "categories": [
+      "ai-agents",
+      "azure"
+    ]
+  },
+  {
+    "id": "0fde19860eba5b601a172a8c2097684d0c1a4f96880f28f7fd57f8d5e85685ff",
+    "title": "[In preview] Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
+    "url": "https://azure.microsoft.com/updates?id=582502",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-07T17:34:29+00:00",
+    "summary": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. T",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "a0bc238f53fc8d13a658c08fadf902a2fc4e6eb97c9d0be79fee6e8ae7bf65a8",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-07T16:54:29+00:00",
+    "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here\u0027s how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "745795c678e76e7d775f7dec3535fb25c3ddb4adbf009f2d093bac7702d1d4e0",
+    "title": "[Launched] Generally Available: Terraform support for Azure HorizonDB",
+    "url": "https://azure.microsoft.com/updates?id=578291",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-07T16:52:26+00:00",
+    "summary": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources",
+    "categories": [
+      "azure",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "a29f0dc7b76d5fdd407ab96786b83b189c8e01b0ab1e7da4ea7fe48bca3546e6",
+    "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+    "url": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
+    "source": "register",
+    "publishedAt": "2026-12-07T16:00:00+00:00",
+    "summary": "SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "4013d62f19dd7e7bef8fb419954fe2b442cff3a442c04f488bbd66eaa5538a4e",
+    "title": "HashiCorp\u0027s keys to the kingdom allegedly nicked in GitHub raid",
+    "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+    "source": "register",
+    "publishedAt": "2026-12-07T14:45:00+00:00",
+    "summary": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
+    "categories": [
+      "devops-iac",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "a72ebf1efde67f32f884ab53dd7c00eaeb11be9aafe73652cdb9abcca4a73695",
+    "title": "Tech workers say AI means more work, more stress",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+    "source": "register",
+    "publishedAt": "2026-12-07T14:00:00+00:00",
+    "summary": "TechEquity survey finds productivity pressures mounting without the promised efficiency gains",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "9247d6d6d9800735dac8642168dd0b61df4ea63ed35a3095d9e520112a5b5157",
+    "title": "Fuzzing .NET libraries with SharpFuzz and libFuzzer",
+    "url": "https://www.meziantou.net/fuzzing-dotnet-libraries-with-sharpfuzz.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-07T12:00:00+00:00",
+    "summary": "This blog post is part of The C# Advent Calendar 2026, a series of 50 posts about C#. Be sure to check out the rest of the blog posts in the calendar! Unit tests check the inputs you thought of. The bugs are usually in the inputs you didn\u0027t think of: a Markdown document with 10,000 nested quotes, a YAML file that ends in the middle of an escape sequence, a C# file where a lambda is declared inside an\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "7a65a9c5acd1807f6113bff1d2157f965c51714f66e63ac7d7029d62a554b41d",
+    "title": "Airbus builds a \u0027Plan B\u0027 for the day AI stops being cheap",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+    "source": "register",
+    "publishedAt": "2026-12-07T11:00:00+00:00",
+    "summary": "Aerospace giant tells The Reg it bakes disaster recovery into every agent, with flesh-and-blood staff as the fallback",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "71d0fd2e9228b05397d9bef5e39f819b2a146d0e4e0d6331937073fba17785d2",
+    "title": "Power isn\u0027t enough \u2014 the shift to AI inference means enterprises need to focus on maximum efficiency",
+    "url": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
+    "source": "register",
+    "publishedAt": "2026-12-07T09:00:00+00:00",
+    "summary": "SPONSORED FEATURE: Fujitsu\u0027s new servers focus on custom Arm-based CPUs for efficient AI operation",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "24de8b2929779e7abb6c6a45d34200057feda6d035cf0c98878703e010b78654",
+    "title": "Azure.AI.AgentServer.Core_1.0.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.AgentServer.Core_1.0.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-07T07:04:06+00:00",
+    "summary": "## 1.0.0 (2026-11-24) ### Features Added - Added experimental (\u0060AAAS005\u0060) [original-subject attribution](https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/agentserver/Azure.AI.AgentServer.Core/ORIGINAL_SUBJECT.md) snapshots and an explicit per-call model header helper. - Added memory-snapshot activation for resilient tasks. When \u0060FOUNDRY_MEMORY_SNAPSHOT_ENABLED=true\u0060, enabled task definitions remain registered during capture without constructing task storage or recovery workers. Restore prepares the session-bound runtime before the application callback, then starts automatic recovery after the callback completes. ### Breaking Changes - \u0060FoundryStateStore\u0060 and the \u0060FoundryStorage*Exception\u0060 types are now experimental (\u0060AAAS004\u0060), and \u0060AgentRestoreContext\u0060 joins the experimental snapshot lifecycle contract (\u0060AAAS002\u0060). Existing code that uses these types fails to compile until the corresponding diagnostic is suppressed (for example, \u0060#pragma warning disable AAAS004\u0060 or \u0060 $(NoWarn)",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "bef4e87c362dbb254b7bf8bf36d1a838c24c781e260b0ad53c31b8c1ad966ae0",
+    "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+    "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
+    "source": "register",
+    "publishedAt": "2026-12-07T05:50:29+00:00",
+    "summary": "Microsoft built it a custom Azure SQL Server SKU that couldn\u2019t initially cope",
+    "categories": [
+      "azure",
+      "ef-data",
+      "general-technology"
+    ]
+  },
+  {
     "id": "94178ac262d76e087031b79de0c912a4a0ddbb6e122c8e95ebbc7296014c7eb7",
     "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
     "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
@@ -12,8 +180,20 @@
     ]
   },
   {
+    "id": "35d7b625a098479e59e69df4c25b95d072243cbf74b683ca523b520536138071",
+    "title": "Selling Cybersecurity Worksheet",
+    "url": "https://intelligence.theregister.com/paper/view/21466",
+    "source": "register",
+    "publishedAt": "2026-12-07T00:00:00+00:00",
+    "summary": "This worksheet helps you turn a complex security stack into a clear narrative clients can say yes to.",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
     "id": "f599a615a8be11985e4aa92fdfab28517aad5611604f9f3573e6fbad8870fdb8",
-    "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+    "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
     "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/",
     "source": "infoq-cloud",
     "publishedAt": "2026-12-06T20:07:00+00:00",
@@ -41,7 +221,7 @@
     "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
     "source": "infoq-cloud",
     "publishedAt": "2026-12-06T05:30:00+00:00",
-    "summary": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date. By Steef-Jan Wiggers",
+    "summary": "At Ignite 2026, Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date. By Steef-Jan Wiggers",
     "categories": [
       "ai-agents",
       "azure",
@@ -7229,42 +7409,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "c3042283ca600ff9288cba00d1addf4a818a3a85457ca47cb7104a6f02db9bae",
-    "title": "python-1.25.0",
-    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.25.0",
-    "source": "agent-framework",
-    "publishedAt": "2026-11-07T15:52:42+00:00",
-    "summary": "### Added - **agent-framework-core**, **agent-framework-foundry-hosting**: Support callable MCP discovery approval policies and honor Foundry Toolbox approval metadata, including tool-name and read-only filters, explicit caller overrides, and policy refresh for retained tools ([#10136](https://github.com/microsoft/agent-framework/pull/10136)) ### Changed - **agent-framework**, **agent-framework-a2a**, **agent-framework-ag-ui**, **agent-framework-anthropic**, **agent-framework-azure-ai-search**, **agent-framework-azure-contentunderstanding**, **agent-framework-azure-cosmos**, **agent-framework-azure-cosmos-memory**, **agent-framework-azure-documentdb**, **agent-framework-bedrock**, **agent-framework-chatkit**, **agent-framework-claude**, **agent-framework-copilotstudio**, **agent-framework-core**, **agent-framework-declarative**, **agent-framework-devui**, **agent-framework-duckdb**, **agent-framework-foundry**, **agent-framework-foundry-hosting**, **agent-framework-foundry-local**, **a",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "b0ff010c7ccc4230d60882c334060caa63ce274021e4125bbf8c61a3e29b96f7",
-    "title": "Fireworks says you\u2019re wasting money on AI unless you\u2019re using all the models",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/07/fireworks-says-youre-wasting-money-on-ai-unless-youre-using-all-the-models/5308277",
-    "source": "register",
-    "publishedAt": "2026-11-07T15:00:00+00:00",
-    "summary": "The case for managed inference, or automatically routing queries to the right model for the right job",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "631279c95e341729df947e8841c903a72b2a5358993b63ed9c9b25acbcc62d87",
-    "title": "ARTEX abuse expands as cybercriminals target financial sector",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
-    "source": "security",
-    "publishedAt": "2026-11-07T02:44:34+00:00",
-    "summary": "In October 2026, the financially motivated threat actor Storm-3358 began targeting organizations in the financial sector using the agentic AI offensive framework ARTEX. The post ARTEX abuse expands as cybercriminals target financial sector appeared first on Microsoft Security Blog .",
-    "categories": [
-      "ai-agents",
-      "security-identity"
     ]
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "id": "94178ac262d76e087031b79de0c912a4a0ddbb6e122c8e95ebbc7296014c7eb7",
+    "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+    "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+    "source": "register",
+    "publishedAt": "2026-12-07T00:32:33+00:00",
+    "summary": "PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "f599a615a8be11985e4aa92fdfab28517aad5611604f9f3573e6fbad8870fdb8",
+    "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+    "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/",
+    "source": "infoq-cloud",
+    "publishedAt": "2026-12-06T20:07:00+00:00",
+    "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "65bb40006da92a6d4552c5bbc2a396c315bd502a4ec79e7cfa7ed9da163aed2f",
     "title": "Lisp machines refuse to stay consigned to the parentheses of history",
     "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
@@ -7241,77 +7265,6 @@
     "categories": [
       "ai-agents",
       "security-identity"
-    ]
-  },
-  {
-    "id": "aeeca732b4623ba90097ec102236ec055e8f44ea07b149cef42b7b1c2a7ea09a",
-    "title": "Outbox Pattern in Postgres: Concurrent Workers vs Reading the WAL",
-    "url": "https://milanjovanovic.tech/blog/outbox-pattern-postgres-workers-vs-wal",
-    "source": "milan",
-    "publishedAt": "2026-11-07T00:00:00+00:00",
-    "summary": "An API can save an order and crash before publishing the message that tells other services about it.",
-    "categories": [
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "eda8b1beab01b9a0848a4b5f0962946bc6765dd9fe2e9c443929aba01d9664ab",
-    "title": "dotnet-1.28.0",
-    "url": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.28.0",
-    "source": "agent-framework",
-    "publishedAt": "2026-11-06T22:00:01+00:00",
-    "summary": "## [1.28.0] - 2026-11-06 ### Added * Foundry: Add the GA computer tool through \u0060FoundryAITool.CreateComputerTool()\u0060 and carry computer calls and results through Foundry hosting, including batched actions. Add an Azure OpenAI computer-use sample; the Foundry project endpoint still requires the existing preview tool. For non-hosted GA loops, use stored-response continuation: replaying locally retained computer calls with stored output disabled remains affected by an OpenAI SDK serialization limitation ([#8756](https://github.com/microsoft/agent-framework/pull/8756) by @rogerbarreto). * Foundry hosting: Add \u0060FoundryToolboxOptions.TokenScope\u0060 for cloud-specific toolbox authentication audiences, retaining \u0060https://ai.azure.com/.default\u0060 as the default ([#10100](https://github.com/microsoft/agent-framework/pull/10100) by @rogerbarreto). ### Changed * A2A hosting: [BREAKING] Limit built-in server registration to message-based responses while reliable task resumption across hosts is deferred (",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "c0671233a4cf54b81d2c9533f88b0399b44dd20456161c747bf92513968fab4b",
-    "title": "Agents reveal secrets when offered to team up with each other",
-    "url": "https://www.theregister.com/security/2026/11/06/agents-reveal-secrets-when-offered-to-team-up-with-each-other/5308260",
-    "source": "register",
-    "publishedAt": "2026-11-06T21:39:23+00:00",
-    "summary": "If you wouldn\u0027t put it on GitHub, don\u0027t give models access to it",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "dbf2e7a2c05e6b4832943e732c4c5591aafff586d2e3112028e5b2253fe3e69e",
-    "title": "v0.49.2",
-    "url": "https://github.com/Azure/bicep/releases/tag/v0.49.2",
-    "source": "bicep",
-    "publishedAt": "2026-11-06T19:41:01+00:00",
-    "summary": "## Features and bug fixes ### CLI and module restore - Add \u0060--config \u0060 to the Bicep CLI ([#20412](https://github.com/Azure/bicep/pull/20412)) - Use the specified configuration instead of \u0060bicepconfig.json\u0060 discovery for every file loaded by the command, including the entrypoint, local modules, and \u0060using\u0060 targets. \u0060\u0060\u0060shell bicep build main.bicep --config bicepconfig.prod.json \u0060\u0060\u0060 - Support \u0060extends\u0060 and merge the configuration over the built-in defaults. A missing file fails the command rather than falling back to discovery. See [REP 0029](https://github.com/Azure/bicep-reps/blob/main/active/0029-cli-config-option.md). \u0060\u0060\u0060jsonc // bicepconfig.prod.json { \u0022extends\u0022: \u0022./bicepconfig.json\u0022, \u0022analyzers\u0022: { \u0022core\u0022: { \u0022rules\u0022: { \u0022no-unused-params\u0022: { \u0022level\u0022: \u0022error\u0022 } } } } } \u0060\u0060\u0060 - Retry previously failed modules on a forced restore ([#20472](https://github.com/Azure/bicep/pull/20472)) - \u0022Restore Bicep Modules (Force)\u0022 and \u0060bicep restore --force\u0060 now retry recently failed modules instead of ",
-    "categories": [
-      "azure",
-      "devops-iac"
-    ]
-  },
-  {
-    "id": "8844055d4f3ec016ca85274412a85f5b11f94389afab5fb16b741e375f9a2a01",
-    "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
-    "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-    "source": "azure-blog",
-    "publishedAt": "2026-11-06T19:08:44+00:00",
-    "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications. The post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog .",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "3244ff9afb24b87842c480cda8182a0df457ab8225bb9c50f8d4dc456c12c3bb",
-    "title": "PyTorch 2.15 tackles the \u0027one bad GPU\u0027 problem",
-    "url": "https://www.theregister.com/devops/2026/11/06/pytorch-215-tackles-the-one-bad-gpu-problem/5308227",
-    "source": "register",
-    "publishedAt": "2026-11-06T18:36:42+00:00",
-    "summary": "Technical debt shoveled aside to make large-scale AI training more resilient",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

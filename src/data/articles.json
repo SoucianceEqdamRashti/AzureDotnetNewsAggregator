@@ -1,5 +1,273 @@
 [
   {
+    "id": "7c8c53d32ddda2ba45af7a71b1794def73366ec5cb7ee878a0cf8d2ccfd778a4",
+    "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+    "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/",
+    "source": "agent-framework-blog",
+    "publishedAt": "2026-12-08T18:33:05+00:00",
+    "summary": "Microsoft Agent Framework .NET 1.28.0 and Python 1.25.0 change how declarative workflows call HTTP APIs and MCP tools. The .NET 1.29.0 release adds an allowed-host requirement and changes HTTP factory configuration for the .NET MCP handler. If you use these features, update your handler setup when you upgrade. The goal is simple: control which APIs [\u2026] The post Upgrade your declarative workflows for safer, more reliable outbound requests appeared first on Microsoft Agent Framework .",
+    "categories": [
+      "ai-agents",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "12b0b1007fe82d1c1e30b91ff4bf9c31528ef7c7fc318a5c74dfa587d5b6986b",
+    "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+    "url": "https://azure.microsoft.com/updates?id=582662",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-08T18:30:10+00:00",
+    "summary": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
+    "categories": [
+      "ai-agents",
+      "azure"
+    ]
+  },
+  {
+    "id": "2ce61af7ee333c308c5e16303c68713e5f3fe0fe295635b5cee51db461b45105",
+    "title": "SQLite 3.55.0 ends the database\u0027s entirely human-written run",
+    "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+    "source": "register",
+    "publishedAt": "2026-12-08T18:15:00+00:00",
+    "summary": "Creator turns to coding assistants as AI-generated bug reports swamp small team",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "aa16940e5b4f060c83f3257ce0a7522bc251831db33021eb9aece4872992cefd",
+    "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+    "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+    "source": "register",
+    "publishedAt": "2026-12-08T16:46:00+00:00",
+    "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "94dbc40e752840f9051afecb1ec276e1669b74862ea25f2c6692a8f1e2593c89",
+    "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+    "source": "register",
+    "publishedAt": "2026-12-08T16:00:00+00:00",
+    "summary": "Academic researchers say the prevalence of benchmark gag clauses has surged",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "df18ea759701e770a5bb27aab1538123fb3fe5fe9e8a2e2dba52312645c9809b",
+    "title": "python-1.27.0",
+    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+    "source": "agent-framework",
+    "publishedAt": "2026-12-08T15:16:29+00:00",
+    "summary": "### Added - **agent-framework-core**, **agent-framework-hyperlight**, **agent-framework-monty**: Preserve MCP server information-flow labels on generated tool results and retain restrictions across retries, persistence, and replay ([#9879](https://github.com/microsoft/agent-framework/pull/9879)) - **samples**: Add a Freehand-inspired harness example ([#10631](https://github.com/microsoft/agent-framework/pull/10631)) ### Changed - **agent-framework-core**: [BREAKING] Reject absolute, rooted, and drive-prefixed \u0060FileCheckpointStorage\u0060 IDs before path resolution; use relative checkpoint IDs such as \u0060./Round-A\u0060 ([#10479](https://github.com/microsoft/agent-framework/pull/10479)) - **agent-framework-tools**: [BREAKING] Require full paths for configured shells and Docker runtimes, reject relative \u0060PATH\u0060 entries, and rename \u0060confine_workdir\u0060 to \u0060disable_workdir_reset_on_each_call\u0060 ([#10318](https://github.com/microsoft/agent-framework/pull/10318), [#10487](https://github.com/microsoft/agent-fr",
+    "categories": [
+      "ai-agents"
+    ]
+  },
+  {
+    "id": "a193d71ff138ef382f8b70185e8df6e1c92d33893030e25b90d9750ca849977d",
+    "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+    "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+    "source": "foundry",
+    "publishedAt": "2026-12-08T14:34:28+00:00",
+    "summary": "Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent\u0027s own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder. Tested end to end on December 3, 2026. The post Foundry hosted agents: run coding harnesses like OpenCode and Pi appeared first on Microsoft Foundry Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "d631312142096656d4f020a0eeb4acdcb93902e0d871ed703e701f9f3652ab14",
+    "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+    "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+    "source": "register",
+    "publishedAt": "2026-12-08T14:00:00+00:00",
+    "summary": "Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in",
+    "categories": [
+      "azure",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "f1886baf0c384c9107c931996c077736ef1767b058baf3da22cc0056219eaf82",
+    "title": "dotnet-1.29.0",
+    "url": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0",
+    "source": "agent-framework",
+    "publishedAt": "2026-12-08T13:31:11+00:00",
+    "summary": "## [1.29.0] - 2026-12-07 ### Added * **Microsoft.Agents.AI**: Opt in to saving the user message and partial assistant reply when streaming is cancelled. Set \u0060PersistPartialMessagesOnCancellation\u0060 for the agent or override it for one run ([#9790](https://github.com/microsoft/agent-framework/pull/9790) by @marcominerva). * **Microsoft.Agents.AI.Workflows**: Workflow agents expose the originating \u0060executorId\u0060 in response updates\u0027 additional properties ([#7934](https://github.com/microsoft/agent-framework/pull/7934) by @baywet). * **A2A and Foundry samples**: Add a basic A2A agent sample and demonstrate tool search in the Foundry Toolbox MCP sample. The separate Foundry A2A project is scaffolding only; it does not ship a package or implement the protocol ([#10340](https://github.com/microsoft/agent-framework/pull/10340) by @SergeyMenshykh, [#10499](https://github.com/microsoft/agent-framework/pull/10499) by @rogerbarreto, [#10244](https://github.com/microsoft/agent-framework/pull/10244) by",
+    "categories": [
+      "ai-agents"
+    ]
+  },
+  {
+    "id": "24eb41d63692d6e7963dede6234a8a4562b5408f2ce39894bcb5bf821f0e6eb4",
+    "title": "Alpine Linux lets AI-assisted code climb aboard",
+    "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100",
+    "source": "register",
+    "publishedAt": "2026-12-08T12:29:00+00:00",
+    "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "5f6b686674aa98478ffae26db8b0c8a52e3646eca4efd2bca96bedd2b1cab386",
+    "title": "Drawing Mermaid and Graphviz diagrams in .NET",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-drawing-mermaid-and-graphviz-diagrams-in-dotnet.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-08T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.Framework.Diagrams, Meziantou.Framework.Mermaid, and Meziantou.Framework.Graphviz. These packages, under MIT license, allow you to draw diagrams as SVG from .NET: Meziantou.Framework.Diagrams lays out and draws the diagrams, Meziantou.Framework.Mermaid reads and writes the Mermaid text format, and Meziantou.Framework.Graphviz reads and writes the DOT language of\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "55e722e55e0c4981996af6a809758343b2be8f0f6fddbc03775448507d7e8fb7",
+    "title": "A2A Agent for .NET Reaches Release Candidate",
+    "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
+    "source": "agent-framework-blog",
+    "publishedAt": "2026-12-08T11:21:00+00:00",
+    "summary": "You can now connect your .NET applications to remote agents built by other teams, partners, or vendors \u2013 on any framework, in any language \u2013 through an API that is ready to build on. The A2A Agent (Microsoft.Agents.AI.A2A) in Microsoft Agent Framework has reached Release Candidate. The API is feature-complete and we don\u2019t expect significant [\u2026] The post A2A Agent for .NET Reaches Release Candidate appeared first on Microsoft Agent Framework .",
+    "categories": [
+      "ai-agents",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "dc377db89bcfd8d953d6a1d51a6285c459996c1aab6a86af37f5c624829f63c5",
+    "title": "Azure.ResourceManager.Terraform_1.0.0-beta.4",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Terraform_1.0.0-beta.4",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-08T10:27:39+00:00",
+    "summary": "## 1.0.0-beta.4 (2026-12-08) ### Features Added - Updated the default API version for Terraform export operations to \u00602026-09-01-preview\u0060. - Added \u0060AzureExtensionResourceType\u0060 extensible enum (\u0060RoleAssignments\u0060, \u0060Locks\u0060, \u0060DiagnosticSettings\u0060) for specifying extension resource types to export. - Added \u0060CommonExportProperties.ExtensionsToInclude\u0060 (and corresponding \u0060extensionsToInclude\u0060 optional parameters on \u0060ArmTerraformModelFactory.CommonExportProperties\u0060, \u0060ExportQueryTerraform\u0060, \u0060ExportResourceTerraform\u0060, and \u0060ExportResourceGroupTerraform\u0060) to include associated extension resource types in exported Terraform configurations. - Documented \u0060CommonExportProperties.IncludeRoleAssignment\u0060 as deprecated in favor of \u0060ExtensionsToInclude\u0060 with \u0060AzureExtensionResourceType.RoleAssignments\u0060. ### Breaking Changes - Renamed \u0060TerraformOperationStatus.StartOn\u0060 and \u0060TerraformOperationStatus.EndOn\u0060 to \u0060StartsOn\u0060 and \u0060EndsOn\u0060 (and renamed the corresponding \u0060ArmTerraformModelFactory.TerraformOperationSt",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "devops-iac",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "e7a897bd3f6a72a6db63a719770718b840c6206f095be1b84879521eab68df00",
+    "title": "Azure.ResourceManager.Consumption_1.2.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Consumption_1.2.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-08T08:21:51+00:00",
+    "summary": "## 1.2.0-beta.1 (2026-12-08) ### Features Added - Added support for management group scoped reservation recommendations, including management group and tenant identifiers and projected usage details. ### Breaking Changes - Obsoleted \u0060BillingAccountConsumptionResource\u0060, \u0060BillingCustomerConsumptionResource\u0060, \u0060BillingProfileConsumptionResource\u0060, \u0060ManagementGroupBillingPeriodConsumptionResource\u0060, \u0060ReservationConsumptionResource\u0060, \u0060ReservationOrderConsumptionResource\u0060, \u0060SubscriptionBillingPeriodConsumptionResource\u0060, \u0060TenantBillingPeriodConsumptionResource\u0060 as they are no longer supported in the TypeSpec-based SDK. The signatures are preserved for source/binary compatibility, but invoking any of their members now throws \u0060NotSupportedException\u0060. Use the corresponding extension methods on the parent scopes instead. - Obsoleted \u0060ConsumptionCreditSummary\u0060 and \u0060PriceSheetResult\u0060 types. The signatures are preserved for source/binary compatibility, but constructing them or invoking their members no",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "00eddeed7291c9d77ed3f17f9b6cafa0039bfab5e9b499c5f28c3f7b9f865f06",
+    "title": "December 2026 Security Updates",
+    "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
+    "source": "msrc",
+    "publishedAt": "2026-12-08T08:00:00+00:00",
+    "summary": "Microsoft security bulletin 2026-Dec.",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
+    "id": "c16d9ea5645fa5e7c5a35d9e569abdb9807fb3f4fbad3c9ac271ed5f8235c027",
+    "title": "Azure.ResourceManager.EdgeOperator_1.0.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.EdgeOperator_1.0.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-08T07:41:16+00:00",
+    "summary": "## 1.0.0-beta.1 (2026-12-02) ### Features Added - Initial release of the Azure Resource Manager EdgeOperator client library, supporting API version \u00602026-06-01-preview\u0060. - Supports retrieving Azure Local Disconnected Operations system readiness, including category readiness percentages and error details.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "e233953209090622ecb0ca8db3cd9dd442d5fb9b561110623d5cf5a50f1a36b8",
+    "title": "Azure.ResourceManager.MongoCluster_1.3.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.MongoCluster_1.3.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-08T04:17:38+00:00",
+    "summary": "## 1.3.0-beta.1 (2026-12-07) ### Features Added - Upgraded API version to \u00602026-10-15-preview\u0060. - Added model \u0060MongoClusterServiceManagedFailoverMode\u0060 with \u0060Enabled\u0060 and \u0060Disabled\u0060 values. - Added property \u0060ServiceManagedFailoverMode\u0060 to \u0060MongoClusterProperties\u0060 and \u0060MongoClusterUpdateProperties\u0060 to configure service-managed cross-region failover.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "1edf9eeab35d42fdd432b1beca571b20f2237bab49638949234ba8be63d95cc0",
+    "title": "Korea\u2019s national AI datacenter cracked through an insecure Nvidia driver",
+    "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+    "source": "register",
+    "publishedAt": "2026-12-08T01:44:54+00:00",
+    "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "3be0b5a2909a5f5aa6ea6207dbf9c3c424fe212dc23012c7eb8c78828ea97a37",
+    "title": "Azure.ResourceManager.DigitalAssets_1.0.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DigitalAssets_1.0.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-08T01:32:08+00:00",
+    "summary": "## 1.0.0-beta.1 (2026-12-02) ### Features Added This is the first preview release of the Microsoft Azure Digital Assets management client library for .NET, generated from TypeSpec with API version \u00602025-09-01-preview\u0060. - Added \u0060ZkpRollupResource\u0060 and \u0060ZkpRollupCollection\u0060 to manage ZKP rollups. - Added \u0060ZkpRollupPartitionResource\u0060 and \u0060ZkpRollupPartitionCollection\u0060 to manage rollup partitions.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "239ed9af6691c3b01343706cc0ed74e6aa1f6652a878457f5e61646745256e2c",
+    "title": "Now we\u2019re starting to see AI bots fake sign-in credentials after learning from past attacks",
+    "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+    "source": "register",
+    "publishedAt": "2026-12-07T22:38:15+00:00",
+    "summary": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "4f954ded9c2951c1dce0d96368f304b0ad0c2cb4bee6f13d1ad79cc13eeccaac",
+    "title": "AI giants try to solve problem of too many agent standards by creating yet another standards group",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144",
+    "source": "register",
+    "publishedAt": "2026-12-07T21:47:42+00:00",
+    "summary": "Another competing standard? More like the IEEE of agentic AI",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "ec2a059c7508ed0f1b83a3f63ae6e7494ea4135d221e95a4897ec3914607db5b",
+    "title": "Hosted agents on your own AKS cluster, in public preview",
+    "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+    "source": "foundry",
+    "publishedAt": "2026-12-07T21:32:38+00:00",
+    "summary": "Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here\u0027s how it works and how to get started. The post Hosted agents on your own AKS cluster, in public preview appeared first on Microsoft Foundry Blog .",
+    "categories": [
+      "ai-agents",
+      "azure"
+    ]
+  },
+  {
     "id": "36665e8b38d16bc58c3328631aa380096b2c90b4683d544bec7fcf07a642a19f",
     "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
     "url": "https://azure.microsoft.com/updates?id=582748",
@@ -766,17 +1034,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "00eddeed7291c9d77ed3f17f9b6cafa0039bfab5e9b499c5f28c3f7b9f865f06",
-    "title": "Mariner Release Notes",
-    "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
-    "source": "msrc",
-    "publishedAt": "2026-12-02T00:00:00+00:00",
-    "summary": "Microsoft security bulletin 2026-Dec.",
-    "categories": [
-      "security-identity"
     ]
   },
   {

@@ -1,5 +1,288 @@
 [
   {
+    "id": "a8bb76cdcee8d7172e74cf1da7c9c4124fb8d6ac8bce4259047522ecf53aaa07",
+    "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+    "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+    "source": "register",
+    "publishedAt": "2026-12-09T20:52:52+00:00",
+    "summary": "Thanks, AI",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "009a6f3a7f3f28b7f399e2c9dd76e7a180be120333304013f6efa7b2357a5e31",
+    "title": "Aspire skills are now an agent plugin",
+    "url": "https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/",
+    "source": "aspire-blog",
+    "publishedAt": "2026-12-09T20:22:26+00:00",
+    "summary": "In Aspire 17.0, aspire agent init registers an Aspire plugin in your coding agent\u0027s settings instead of copying skill files into your repo. Your agent gets skill updates through its normal plugin updates, and your team can add its own plugins. The post Aspire skills are now an agent plugin appeared first on Aspire Blog .",
+    "categories": [
+      "ai-agents",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "e61d8c2326a3d114652603372aad9f407649bb9b4d7ce5b24ec82195295c18e3",
+    "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+    "url": "https://azure.microsoft.com/updates?id=582477",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-09T18:13:23+00:00",
+    "summary": "We\u2019re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "da3e1a29b2994d145accc1581f2f6b5ab3f4d3b042175bfa2eb65d8a95bdf3e2",
+    "title": "Serve open models with vLLM, .NET, and Aspire",
+    "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+    "source": "dotnet-blog",
+    "publishedAt": "2026-12-09T18:05:00+00:00",
+    "summary": "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs. The post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blog .",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "b2e1ffcbd96a736f3ae1d157f4fb6cabf2e4c9bd0637e2d0aa4e08d977410008",
+    "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+    "source": "register",
+    "publishedAt": "2026-12-09T17:18:49+00:00",
+    "summary": "EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, and a consultancy keen to sell the fix",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "8c408ba7c6bff1671f8d7bafcfbdd51b529aa573c51f6bff92183a4b780cf2f5",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-09T17:01:50+00:00",
+    "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here\u0027s a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+    "categories": [
+      "devops-iac",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "16d0fcb3e1aa19a883f2b383d597fc571ec1453660da1caedf40d2b8ca0bc920",
+    "title": "AI appetite pushes colocation revenue past $20B a quarter",
+    "url": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
+    "source": "register",
+    "publishedAt": "2026-12-09T16:45:00+00:00",
+    "summary": "Hyperscalers account for 42% of market as growth accelerates and wholesale leasing gains ground",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "da77e2d360fb640fed4b03b4fadc8418cdb1a2085bdeb4cd4d9334bb13c893c5",
+    "title": "Scale Across the New Era of AI Networking",
+    "url": "https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742",
+    "source": "register",
+    "publishedAt": "2026-12-09T16:00:00+00:00",
+    "summary": "SPONSORED POST: Data center interconnect has been around for years, so The Register\u2019s Tim Phillips asked Cisco\u2019s Rakesh Chopra what makes Scale-Across any different.",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "6560a7851ce2fbe8cd18506a489e1f68147db36ccead60cfbabf7de655cf12d6",
+    "title": "UK plans new powers to keep suspected hackers on a tight leash",
+    "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+    "source": "register",
+    "publishedAt": "2026-12-09T12:01:23+00:00",
+    "summary": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "3bde71a87237b9fd7ecca042db0ec94c967c2945b7ece72d58cf7522f4a3f41e",
+    "title": "Creating charts as SVG, images, and PDF",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-creating-charts-as-svg-images-and-pdf.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-09T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.Framework.Charts and Meziantou.Framework.VectorGraphics, with the bridge packages Meziantou.Framework.Imaging.VectorGraphics and Meziantou.Framework.Pdf.VectorGraphics. These packages, under MIT license, allow you to create charts, write them as SVG, and render them as images or PDF documents. In a desktop application, a chart is drawn in a window, where the user can\u2026",
+    "categories": [
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "bd71eb7a1f075b79a9d9643723293cef941871861065b39c74f99c6a149e6754",
+    "title": "Azure.ResourceManager.DataProtectionBackup_1.10.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DataProtectionBackup_1.10.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-09T08:31:30+00:00",
+    "summary": "## 1.10.0 (2026-12-01) ### Features Added - Stable release of version \u00601.10.0-beta.1\u0060, targeting API version \u00602026-07-01\u0060. - Added vault and recovery point immutability configuration support. - Added PostgreSQL Flexible Server backup solution settings.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "6ac615b22676d14bcbf9761816d279e6fd17cc8fa54b41d34fa8d64f1364e5f2",
+    "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+    "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+    "source": "register",
+    "publishedAt": "2026-12-09T06:17:35+00:00",
+    "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "adbca60be01bea66fb13e30a970b0f01aefb347917d1f919847a15cd6614c5ad",
+    "title": "Azure.ResourceManager.ContainerRegistry_1.5.0-beta.5",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerRegistry_1.5.0-beta.5",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-09T05:13:27+00:00",
+    "summary": "## 1.5.0-beta.5 (2026-12-08) ### Features Added - Updated API version to \u00602026-10-15-preview\u0060. - Added cache-rule authentication support for AWS Elastic Container Registry and Microsoft Entra federated identity credentials. - Added dedicated authentication update models that support partial updates to cache-rule authentication settings. ### Breaking Changes - Changed \u0060ContainerRegistryCacheRulePatch.AdditionalAuthenticationProperties\u0060 from \u0060ContainerRegistryCacheAuthentication\u0060 to \u0060ContainerRegistryCacheAuthenticationUpdateProperties\u0060. For Google Artifact Registry authentication updates, replace \u0060GoogleArtifactRegistryCacheAuthentication\u0060 with \u0060GoogleArtifactRegistryCacheAuthenticationUpdateProperties\u0060. Continue using the full authentication model for create/read operations. - Updated the corresponding cache-rule patch model-factory signature to use \u0060ContainerRegistryCacheAuthenticationUpdateProperties\u0060. Update affected factory calls to pass an authentication update model.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "1c06ea4688004d6282e68387823378930282be7b981031b38aacb9551cfcd2af",
+    "title": "Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.3",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.3",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-09T04:46:59+00:00",
+    "summary": "## 1.10.3 (2026-12-08) ### Bugs Fixed - Fix trigger routing for hub and event names containing periods.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "5765eb2cec2594b3a00d0831237d9316822e4b4b4547dd8341d268f97dca6d1b",
+    "title": "AI may have become dangerously radioactive, Microsoft president warns",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+    "source": "register",
+    "publishedAt": "2026-12-09T01:55:55+00:00",
+    "summary": "Calls for government to take over research and cloudy rivals to vet users",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "d73a66d40dbd81b77f05a96e6fb7c7694bf9ba56d2539087f93bec0f8ce86ae5",
+    "title": "December patches for Azure DevOps Server",
+    "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+    "source": "devops",
+    "publishedAt": "2026-12-09T01:09:05+00:00",
+    "summary": "We are releasing new patches for our self\u2011hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published servicing timelines. Upgrading to a current release may be required for certain security fixes. The most recent [\u2026] The post December patches for Azure DevOps Server appeared first on Azure DevOps Blog .",
+    "categories": [
+      "azure",
+      "devops-iac",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "a74aa54689facf8d0536e7d4cf590ba2c19810f7d324c94ea9acc059b5cb4969",
+    "title": ".NET 10.0.16",
+    "url": "https://github.com/dotnet/runtime/releases/tag/v10.0.16",
+    "source": "runtime",
+    "publishedAt": "2026-12-08T23:45:18+00:00",
+    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.16) ## What\u0027s Changed * [release/10.0] Update build and packaging Pkcs dependency to 9.0.21 by @ViveliDuCh in https://github.com/dotnet/runtime/pull/136235 * [release/10.0] Update MsQuic to 2.5.12 by @ViveliDuCh in https://github.com/dotnet/runtime/pull/136233 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/runtime/pull/136230 * [release/10.0] [EventPipe] Align EventPipeThreadSamplingRate parsing on CoreCLR and NativeAOT by @mdh1418 in https://github.com/dotnet/runtime/pull/135784 * [release/10.0] Filter leading GC polling frames from EventPipe stacks.- #136077 by @lateralusX in https://github.com/dotnet/runtime/pull/136091 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/runtime/pull/136443 * [release/10.0] Backport AVX compare fix by @tannergooding in https://github.com/dotnet/runtime/pull/136300 * [releas",
+    "categories": [
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "2171b32463da26dde066c44ce636fb7f5aaf4912f2235df5e3f883344d7b216a",
+    "title": ".NET 10.0.16",
+    "url": "https://github.com/dotnet/efcore/releases/tag/v10.0.16",
+    "source": "efcore",
+    "publishedAt": "2026-12-08T23:45:15+00:00",
+    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.16) ## What\u0027s Changed * [release/8.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/39137 * [release/8.0] Update branding to 8.0.33 by @dotnet-release-bot[bot] in https://github.com/dotnet/efcore/pull/39185 * [release/8.0]: Bump Grpc.AspNetCore from 2.83.0 to 2.84.0 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/39125 * [release/8.0] Avoid artifact name collisions on job retries by @wtgodbe in https://github.com/dotnet/efcore/pull/39050 * [release/9.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/39225 * Merging internal commits for release/8.0 by @dotnet-release-bot[bot] in https://github.com/dotnet/efcore/pull/39249 * Merging internal commits for release/9.0 by @dotnet-release-bot[bot] in https://github.com/dotnet/efcore/pull/39250 * [release/10.0] Source code updates from dotnet/dotnet by @dotne",
+    "categories": [
+      "dotnet-csharp",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "04f03a90e77ed282021a535ddfb806e2c7a9e2443c3aeeef6812d86bba58ec00",
+    "title": ".NET 10.0.16",
+    "url": "https://github.com/dotnet/aspnetcore/releases/tag/v10.0.16",
+    "source": "aspnetcore",
+    "publishedAt": "2026-12-08T23:40:40+00:00",
+    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.16) ## What\u0027s Changed * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/70038 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/70082 * [release/10.0] Update Microsoft.Identity.Web to 3.16.0 by @wtgodbe in https://github.com/dotnet/aspnetcore/pull/70104 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/70107 * [release/10.0] (deps): Bump src/submodules/googletest from \u0060b66cffc\u0060 to \u0060a8380b0\u0060 by @dependabot[bot] in https://github.com/dotnet/aspnetcore/pull/70215 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/70264 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore",
+    "categories": [
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "af42653c5dad580ba7f40122f16a4f6abd298836219c52c6249d0d161e7a4af7",
+    "title": ".NET and .NET Framework December 2026 servicing updates",
+    "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+    "source": "dotnet-blog",
+    "publishedAt": "2026-12-08T22:35:06+00:00",
+    "summary": "The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month\u2019s updates, along with resources for .NET Framework servicing. Note: .NET 8 and .NET 9 reached end of support on November 10, 2026, and [\u2026] The post .NET and .NET Framework December 2026 servicing updates appeared first on .NET Blog .",
+    "categories": [
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "ad6460104d1d90805b2d4cecac62ce0d9fa84da16d9314819139c39ddbc39859",
+    "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+    "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+    "source": "register",
+    "publishedAt": "2026-12-08T21:46:25+00:00",
+    "summary": "Record-setting year for Redmond\u0027s security flaws",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "03c2db5bfcdf675f6675edb09b83db617a14f2b693f5b299018862c4760cc017",
+    "title": "Secure your repository in two minutes with gh secure",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-08T20:06:26+00:00",
+    "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+    "categories": [
+      "devops-iac",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "cc4ac10108b54cd524ba4797a4dea38349d7d84be0bf6ed1cc9262c93db9c78d",
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "source": "security",
+    "publishedAt": "2026-12-08T19:31:32+00:00",
+    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
     "id": "7c8c53d32ddda2ba45af7a71b1794def73366ec5cb7ee878a0cf8d2ccfd778a4",
     "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
     "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/",
@@ -110,6 +393,18 @@
     "id": "24eb41d63692d6e7963dede6234a8a4562b5408f2ce39894bcb5bf821f0e6eb4",
     "title": "Alpine Linux lets AI-assisted code climb aboard",
     "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100",
+    "source": "register",
+    "publishedAt": "2026-12-08T12:29:00+00:00",
+    "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "ce49fe169f74b7987cf54cf0eb8221156d346416ec169b5d0e1f942a84c35fbc",
+    "title": "Alpine Linux gives the all clear for AI-assisted code",
+    "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
     "source": "register",
     "publishedAt": "2026-12-08T12:29:00+00:00",
     "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
@@ -7483,189 +7778,6 @@
       "azure",
       "dotnet-csharp",
       "security-identity"
-    ]
-  },
-  {
-    "id": "d719ba69ed956b4d72e9ee140f41562b72ff64d1b45f331f32145fff3cce411f",
-    "title": "FORGE Lab uses agentic tools to identify memory safety issues in Rust",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/09/forge-lab-uses-agentic-tools-to-identify-memory-safety-issues-in-rust/",
-    "source": "security",
-    "publishedAt": "2026-11-09T20:17:31+00:00",
-    "summary": "Microsoft FORGE Lab researchers found memory-safety bugs in Rust\u0027s core and std libraries, including cases where safe Rust code can trigger undefined behavior. Using Hyenas, FORGE\u0027s frontier research version of codename MDASH, the team investigated three patterns of misplaced trust in unsafe code and what they reveal about Rust\u0027s safety guarantees. The post FORGE Lab uses agentic tools to identify memory safety issues in Rust appeared first on Microsoft Security Blog .",
-    "categories": [
-      "ai-agents",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "ddda41b615ba966a39ef274d45c620794d5ea5875a61a8f0146140d78880c383",
-    "title": "When one pass isn\u2019t enough: agentic mode in Azure Content Understanding",
-    "url": "https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/",
-    "source": "foundry",
-    "publishedAt": "2026-11-09T20:04:00+00:00",
-    "summary": "Most document analysis takes one efficient pass. Learn how agentic mode gives AI a document-native harness for the hardest tasks, and when to choose it over standard mode. \u201CSome books are to be tasted, others to be swallowed, and some few to be chewed and digested.\u201D Francis Bacon, \u201COf Studies\u201D, 1625 A.D. Francis Bacon once [\u2026] The post When one pass isn\u2019t enough: agentic mode in Azure Content Understanding appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "856c1bb0661a617c99450e4ae2c313fea2b57deec2d452c0969ddd69f035fe8c",
-    "title": "[In preview] Public Preview: Modernize Arc-enabled Windows Servers with Azure File Sync",
-    "url": "https://azure.microsoft.com/updates?id=579854",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-09T17:20:57+00:00",
-    "summary": "Azure File Sync provides hybrid access or seamless migration of data from Windows Server to Azure Files while preserving the familiar local file server experience for users and applications. Now in preview, users have a guided Azure portal experience to s",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "49f250d2d2b06af2bb8b25f895d1ba148d51f601cc51076979f6c4caccccace1",
-    "title": "Azure.Security.CodeTransparency_1.1.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Security.CodeTransparency_1.1.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-09T15:02:20+00:00",
-    "summary": "## 1.1.0-beta.1 (2026-10-07) ### Bugs Fixed - Fixed \u0060CodeTransparencyClient\u0060 permanently rejecting the service TLS connection after a ledger CCF node certificate is reissued (for example, after a node pod restart). The server certificate validation callback previously captured a single \u0060X509Chain\u0060 with a frozen \u0060VerificationTime\u0060 at client construction, so reissued node certificates whose \u0060NotBefore\u0060 was later than the construction time were rejected as \u0060NotTimeValid\u0060 until the process restarted. Validation now builds a fresh chain per TLS handshake, which also removes the concurrent use of a non-thread-safe shared \u0060X509Chain\u0060.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "7877431f65b702743e2ef566b17e15a22ac463600754af93c7db33288555d6cc",
-    "title": "Microsoft\u0027s Azure Linux gets 470-plus security fixes in one almighty patching session",
-    "url": "https://www.theregister.com/security/2026/11/09/microsofts-azure-linux-gets-470-plus-security-fixes-in-one-almighty-patching-session/5308434",
-    "source": "register",
-    "publishedAt": "2026-11-09T15:02:00+00:00",
-    "summary": "A mountain of CVEs, a certificate cleanup, and yet more work for Microsoft\u0027s patching teams",
-    "categories": [
-      "azure",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "baa4aee90fb081330729b3df41e2219d82f0d7acf77b69a1c1b4a1732f92cc2f",
-    "title": "Who Gives A Crap? Hackers, apparently, after toilet paper maker\u0027s customer data exposed",
-    "url": "https://www.theregister.com/security/2026/11/09/who-gives-a-crap-hackers-apparently-after-toilet-paper-makers-customer-data-exposed/5308419",
-    "source": "register",
-    "publishedAt": "2026-11-09T14:30:00+00:00",
-    "summary": "UK shoppers caught up in third-party security mess, and nobody knows whether the data was flushed away",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "22176b649a82ac2e1dab831fb39573f2d8dc7e8cad5d150b6d1239378c5e57bd",
-    "title": "The AI bubble can wait, but your exit plan can\u0027t",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/09/the-ai-bubble-can-wait-but-your-exit-plan-cant/5308415",
-    "source": "register",
-    "publishedAt": "2026-11-09T14:02:00+00:00",
-    "summary": "Infrastructure spending outruns measurable returns, with supplier finances key to judging when trouble arrives",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "66b6525086e7c8cdf5d91a5029a2db2eba9fda4ee6401c2dece037de07f028a0",
-    "title": "Datacenters, Elon Musk, and AI are all on the chopping block once Congress changes hands in 2027",
-    "url": "https://www.theregister.com/legal/2026/11/09/datacenters-elon-musk-and-ai-are-all-on-the-chopping-block-once-congress-changes-hands-in-2027/5308250",
-    "source": "register",
-    "publishedAt": "2026-11-09T12:14:00+00:00",
-    "summary": "Rage, rage against the dying of the right",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "44976d05af98f5c3e3e6257cb5ac72f6e92bf8a3f3016e0d0ca2577cebf680c9",
-    "title": "Speed up CI builds with Meziantou.DeltaBuild",
-    "url": "https://www.meziantou.net/speed-up-ci-builds-with-meziantou-deltabuild.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-09T12:00:00+00:00",
-    "summary": "In a monorepo, every commit or pull request can trigger a full rebuild and test of all projects even when only one small piece changed. Meziantou.DeltaBuild is a .NET CLI tool that solves this problem by analyzing git changes and the MSBuild dependency graph to produce a filtered solution or build file that contains only the affected projects. It can also help with test sharding by splitting affected test\u2026",
-    "categories": [
-      "dotnet-csharp",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "625745be90af46fc814a478c572dddef131ec05a0f60554482bfb90b37687d68",
-    "title": "AI echo chambers and sanity in tech leadership: Three case studies",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/09/ai-echo-chambers-and-sanity-in-tech-leadership-three-case-studies/5308046",
-    "source": "register",
-    "publishedAt": "2026-11-09T11:59:00+00:00",
-    "summary": "Altman, Torvalds, Yen. One has got his head screwed on. The others could do with some grounding",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "1e841ccfd188fd124d58d1556b7570661dd28452c49dbdaae0d2be059cd9aa07",
-    "title": "How do you run a query against data the database can\u2019t read?",
-    "url": "https://devblogs.microsoft.com/azure-sql/how-do-you-run-a-query-against-data-the-database-cant-read/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-09T11:56:57+00:00",
-    "summary": "Under the Hood: The Research Behind Microsoft SQL, part 3 Encryption at rest solves one threat. It stops someone who walks off with the disk. It does nothing about someone with administrative access to the running server, because the database decrypts data into memory to do anything useful with it. For a lot of workloads [\u2026] The post How do you run a query against data the database can\u2019t read? appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "972fd6d8cf5643ee473048d3f3751fd9bd8f949e77a740531a07ad68d8aa490d",
-    "title": "Podcast: Distributed LLM Inference on Kubernetes with llm-d, Wasm, \u0026 TornadoVM",
-    "url": "https://www.infoq.com/podcasts/distributed-llm-inference-kubernetes/",
-    "source": "infoq-cloud",
-    "publishedAt": "2026-11-09T11:00:00+00:00",
-    "summary": "In this episode, Edoardo Vacchi discusses the evolving landscape of WebAssembly on the backend, running Java workloads on GPUs using TornadoVM, and optimizing distributed AI inference using llm-d and vLLM on Kubernetes. Vacchi explains how llm-d manages cache locality (KV and prefix caches), request routing, and batch inference across Kubernetes clusters to maximize expensive GPU utilization. By Edoardo Vacchi",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "860aeaaa7a7fc5f36ac984d8a67124aa53c8ad61823aa4642546837faee9ccf5",
-    "title": "AI Slop FM radio experiment puts machines on trial, one dodgy tune at a time",
-    "url": "https://www.theregister.com/offbeat/2026/11/09/ai-slop-fm-radio-experiment-puts-machines-on-trial-one-dodgy-tune-at-a-time/5308161",
-    "source": "register",
-    "publishedAt": "2026-11-09T10:15:00+00:00",
-    "summary": "Music fan from Wales lets listeners pit AI-generated songs against human bops \u2013 including toilet operas and HR protest songs",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "d80c1e07e9776239df4a203a957fab344693c9877c9b803ce12016c63ad5d3d1",
-    "title": "Azure.ResourceManager.RedisEnterprise_1.4.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.RedisEnterprise_1.4.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-09T09:56:58+00:00",
-    "summary": "## 1.4.0 (2026-10-30) ### Features Added - Updated the default service API version to stable \u00602026-09-01\u0060. - Added migration workflows for validation, start, retrieval, undo, and migrated-endpoint unlink. - Added migration rollback metadata through \u0060RollbackEligibilityExpiresOn\u0060. - Added \u0060Undo\u0060 and \u0060UndoAsync\u0060 migration operations with optional rollback reasons. - Added migrated-endpoint unlink operations for Azure Cache for Redis and Azure Cache for Redis Enterprise migration workflows. - Added \u0060Unlinking\u0060, \u0060Unlinked\u0060, and \u0060UnlinkFailed\u0060 migration provisioning states. ### Other Changes - The stable \u00601.3.0\u0060 to \u00601.4.0\u0060 upgrade remains API compatible. The following changes apply only when moving from the prerelease \u00601.4.0-beta.2\u0060 package: - Renamed the preview migration \u0060Cancel\u0060 and \u0060CancelAsync\u0060 operations to \u0060Undo\u0060 and \u0060UndoAsync\u0060. The undo operations also accept an optional rollback reason. - Removed the preview-only \u0060AccessString\u0060 and \u0060ProvisioningError\u0060 properties from access policy",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "e811360dc86da18ed11e34ee4ba43d00337239e8c97036fe2a3509c2568b821a",
-    "title": "Linus Torvalds sees signs AI-prompted patch flood has peaked",
-    "url": "https://www.theregister.com/security/2026/11/09/linus-torvalds-sees-signs-ai-prompted-patch-flood-has-peaked/5308345",
-    "source": "register",
-    "publishedAt": "2026-11-09T04:53:08+00:00",
-    "summary": "Fixes are arriving faster than new bug reports for one major Linux project",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

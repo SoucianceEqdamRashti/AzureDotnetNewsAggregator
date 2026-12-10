@@ -1,5 +1,195 @@
 [
   {
+    "id": "21e50d90d7ee5b056a23d90d751897304e30412e0cc9793915f2a930b0bee986",
+    "title": "Update on the May 2026 GitHub security incident",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-10T22:01:44+00:00",
+    "summary": "We have completed our review of this incident. In this post, we\u2019re sharing the root cause, impact, and what we\u2019re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+    "categories": [
+      "devops-iac",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "d643e297380a4d2dc8db0c1fa132092f4624e0d7c8f5a7ffc3cf5e172d104529",
+    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+    "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+    "source": "security",
+    "publishedAt": "2026-12-10T20:37:18+00:00",
+    "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
+    "id": "4e6c550a2d172fb9c372904bac695647d69e9d3ae2c5ba247bee46b7d8e1f8de",
+    "title": "Frontier AI agents keep mum about past indiscretions",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+    "source": "register",
+    "publishedAt": "2026-12-10T16:35:34+00:00",
+    "summary": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "65935a2c7994c08a1d82927d7d6046f1c992bfa5de8ce5f7ee6e2ac6ead8cd5a",
+    "title": "A headless browser written in .NET",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-running-a-browser-engine-in-dotnet.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-10T12:00:00+00:00",
+    "summary": "Loading a web page, running its scripts, or taking a screenshot from .NET usually means installing a browser and driving it from another process. What if the browser was a NuGet package? using var engine = new JavaScriptScriptEngine(); using var context = new BrowsingContext(new BrowsingContextOptions { ScriptEngine = engine, RenderingBackend = new ImagingRenderingBackend(), }); var document = await\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "288caa8aec5035e87f440206c5062768606bebaea7cb028ee916bd1fb8f4b94d",
+    "title": "Azure.ResourceManager.NetworkSecurity_1.0.0-beta.2",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetworkSecurity_1.0.0-beta.2",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-10T11:30:00+00:00",
+    "summary": "## 1.0.0-beta.2 (2026-12-10) ### Features Added - Added support for API version \u00602026-11-03-preview\u0060 and Agent Fabric resources, including members, associations, egress trust bundles, workload enrollment, sandboxes, and network security policies and policy groups. - Agent Fabric trust bundle cache validity is exposed as a \u0060TimeSpan\u0060, preserving the service\u0027s integer-second representation.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "b6221813b9a3dab2adf2f773e4d3bd626971c5ee7f4a93e185f1db331d361081",
+    "title": "Developer gives vintage Sun workstation a reason to boot again",
+    "url": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
+    "source": "register",
+    "publishedAt": "2026-12-10T11:28:00+00:00",
+    "summary": "AI-assisted drivers bring accelerated graphics, easier Debian installation, and a BeOS-inspired desktop",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "69ce335ca9046963a0d45d811664c79237522f096a419594be69b4c521ae4689",
+    "title": "Azure.Security.KeyVault.Administration_4.9.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Security.KeyVault.Administration_4.9.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-10T10:41:37+00:00",
+    "summary": "## 4.9.0 (2026-12-02) ### Features Added - Added support for service version \u00602026-04-01\u0060. - (From 4.9.0-beta.1) Added \u0060KeyVaultEkmClient\u0060 to support External Key Management operations: \u0060GetEkmConnection\u0060, \u0060CreateEkmConnection\u0060, \u0060UpdateEkmConnection\u0060, \u0060DeleteEkmConnection\u0060, \u0060GetEkmCertificate\u0060 and \u0060CheckEkmConnection\u0060 (and their async counterparts). - (From 4.9.0-beta.1) Added the \u0060KeyVaultEkmConnection\u0060, \u0060EkmProxyClientCertificateInfo\u0060 and \u0060EkmProxyInfo\u0060 models supporting the EKM client. ### Breaking Changes \u003E These changes do not impact the API of stable versions such as 4.8.2. Only code written against a 4.9.0 beta version (4.9.0-beta.1 through 4.9.0-beta.5) may be affected. - Removed \u0060KeyVaultAdministrationClientOptions.ServiceVersion.V2026_01_01_Preview\u0060; use \u0060V2026_04_01\u0060 instead. - Removed \u0060KeyVaultAdministrationClientOptions.ServiceVersion.V2026_07_01_Preview\u0060, the default service version in 4.9.0-beta.4 and 4.9.0-beta.5; use \u0060V2026_04_01\u0060 instead. - Removed the \u0060KeyVaultEkmCon",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "f8a9e0f7a1bf33f774766e05a87bec1c340013a9deae8839bc2e8ca73421d0e9",
+    "title": "Azure.Security.KeyVault.Keys_4.11.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Security.KeyVault.Keys_4.11.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-10T10:40:00+00:00",
+    "summary": "## 4.11.0 (2026-12-02) ### Features Added - Added support for service version \u00602026-04-01\u0060. - (From 4.11.0-beta.1) Added the \u0060ExternalKey\u0060 and \u0060CreateExternalKeyOptions\u0060 models, the \u0060KeyProperties.ExternalKey\u0060 property, and the new methods \u0060CreateExternalKey\u0060 and \u0060CreateExternalKeyAsync\u0060 in \u0060KeyClient\u0060 for registering a Key Vault key whose material is held in an external HSM. - (From 4.11.0-beta.3) Added the \u0060SecureWrapKey\u0060 and \u0060SecureUnwrapKey\u0060 methods (and their async counterparts) to \u0060CryptographyClient\u0060 for secure wrap/unwrap operations on Managed HSM keys ([#60933](https://github.com/Azure/azure-sdk-for-net/pull/60933)). - (From 4.11.0-beta.3) Added the \u0060SecureKeyWrapAlgorithm\u0060 type, listing the algorithms supported by the secure wrap/unwrap operations. - (From 4.11.0-beta.3) Added the \u0060SecureWrapResult\u0060 and \u0060SecureUnwrapResult\u0060 model classes wrapping the results of \u0060SecureWrapKey\u0060 and \u0060SecureUnwrapKey\u0060, respectively. - (From 4.11.0-beta.3) Added the \u0060SecureWrapKey\u0060 and \u0060SecureUnw",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "8f6aa6d5bf21c50f6b5382bdb6ac8d7de5a44073173ece920d345be4c6b76080",
+    "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
+    "url": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
+    "source": "register",
+    "publishedAt": "2026-12-10T10:34:00+00:00",
+    "summary": "Industry backs national planning route but says high power costs rule out US-scale AI campuses in Britain",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "8e5a7288074d74e0e11b0562fe6bc452945cbc4a213224f0189dae7d908db7ad",
+    "title": "Azure.Template_1.0.3-beta.7166685",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7166685",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-10T09:53:39+00:00",
+    "summary": "## 1.0.3-beta.7166685 (2026-12-10) ### Features Added - Added \u0060WidgetAnalyticsClientSettings\u0060 to support creating a \u0060WidgetAnalyticsClient\u0060 from \u0060IConfiguration\u0060, including configuration-based credential resolution and dependency injection registration.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "29afa136d444f516b69ee8e033568fc97de8c7cfaa0af354f896779c3e8edc04",
+    "title": "Azure.ResourceManager.HorizonDB_1.0.0-beta.3",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.HorizonDB_1.0.0-beta.3",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-10T08:26:40+00:00",
+    "summary": "## 1.0.0-beta.3 (2026-12-10) ### Features Added - Upgraded Microsoft.HorizonDb from 2026-05-01-preview to 2026-10-01-preview ### Other Changes - Upgraded Azure.Core from 1.62.0 to 1.65.0 The 2026-10-01-preview service contract changes several APIs from beta.2. When migrating: - Replace \u0060HorizonDBReplicaResource\u0060, \u0060HorizonDBReplicaCollection\u0060, and \u0060HorizonDBReplicaData\u0060 with \u0060HorizonDBNodeResource\u0060, \u0060HorizonDBNodeCollection\u0060, and \u0060HorizonDBNodeData\u0060. Use the pool\u0027s \u0060GetHorizonDBNodes()\u0060 accessor instead of \u0060GetHorizonDBReplicas()\u0060. - On \u0060HorizonDBClusterProperties\u0060, replace \u0060Version\u0060 with the extensible \u0060PostgreSqlVersion\u0060 value, \u0060CreateMode\u0060 with \u0060CreationMode\u0060, \u0060PointInTimeUtcOn\u0060 with \u0060PointInTimeOn\u0060, and \u0060SourceClusterResourceId\u0060 with \u0060CreationSourceClusterResourceId\u0060. - Configure compute on the pool using \u0060HorizonDBPoolProperties.ComputeModel\u0060 rather than the cluster\u0027s previous \u0060ComputeModel\u0060 property. Cluster creation and pool creation are separate operations. - Replace cluster \u0060Au",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "627e90820e31e3fcd3bd3ff1bcded680221f144f594f105fa88859a77c43e8dd",
+    "title": "Broadcom thinks AI labs can\u2019t afford to run GPUs, because custom chips are more efficient",
+    "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+    "source": "register",
+    "publishedAt": "2026-12-10T07:29:00+00:00",
+    "summary": "Meanwhile, VMware users aren\u2019t rushing for on-prem AI",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "7394c5235a635616ab79c62cbd53d23d11453a6e7703a838d635b52decceeed1",
+    "title": "Azure.Template_1.0.3-beta.7166041",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7166041",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-10T07:13:40+00:00",
+    "summary": "## 1.0.3-beta.7166041 (2026-12-10) ### Features Added - Added \u0060WidgetAnalyticsClientSettings\u0060 to support creating a \u0060WidgetAnalyticsClient\u0060 from \u0060IConfiguration\u0060, including configuration-based credential resolution and dependency injection registration.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "4e4c5afde3629cd9aab579b571d160910558943799e1d55524178227c04ec6fd",
+    "title": "Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-10T03:20:43+00:00",
+    "summary": "## 1.2.0-beta.1 (2026-12-08) ### Features Added - Upgraded \u0060Components\u0060 API version to \u00602025-01-23-preview\u0060. - Added \u0060ComponentAzureMonitorWorkspaceIngestionMode\u0060 extensible enum (\u0060NotOptedIn\u0060, \u0060Enabled\u0060, \u0060Disabled\u0060). - Added \u0060AzureMonitorWorkspaceResourceId\u0060, \u0060AzureMonitorWorkspaceIngestionMode\u0060, \u0060DataCollectionRuleResourceId\u0060, \u0060OtlpMetricsEndpoint\u0060, \u0060OtlpLogsEndpoint\u0060, and \u0060OtlpTracesEndpoint\u0060 properties to \u0060ApplicationInsightsComponentData\u0060 and corresponding parameters to \u0060ArmApplicationInsightsModelFactory.ApplicationInsightsComponentData\u0060. ### Other Changes - Migrated the code generation to TypeSpec.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "093b57fc833d9fc4350c12f85941f48fe8fc8be1ed2e5ad5223315807a24e62a",
+    "title": "Nvidia blames ransomware gang\u0027s leak on third-party supplier",
+    "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+    "source": "register",
+    "publishedAt": "2026-12-10T00:08:44+00:00",
+    "summary": "The Gentlemen came calling and the AI chipmaker didn\u0027t answer",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "a8bb76cdcee8d7172e74cf1da7c9c4124fb8d6ac8bce4259047522ecf53aaa07",
     "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
     "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
@@ -7239,545 +7429,6 @@
       "ai-agents",
       "azure",
       "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "0b54be28cd7deb8b7cdd2ac51075a6066e0af833293967204fcdda61f60be572",
-    "title": "Detecting sleeper agents hiding in AI model neurons",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/",
-    "source": "security",
-    "publishedAt": "2026-11-10T23:00:00+00:00",
-    "summary": "Microsoft Research has released new threat research detailing how a capable agent model could be turned into a sleeper agent by editing fewer than ten neurons to inject a short payload; Microsoft Research has also found that this threat is detectable by frontier agents, which can identify anomalous weight edits. The post Detecting sleeper agents hiding in AI model neurons appeared first on Microsoft Security Blog .",
-    "categories": [
-      "ai-agents",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "40566ba9ca9f9355dfb22396f5185d8d01b423f5d162cc384e1f66492d8a8c66",
-    "title": "Ring robots ready to patrol paranoids\u2019 pads",
-    "url": "https://www.theregister.com/offbeat/2026/11/10/ring-robots-ready-to-patrol-paranoids-pads/5308932",
-    "source": "register",
-    "publishedAt": "2026-11-10T21:45:45+00:00",
-    "summary": "Amazon calls its home security drone and business patrol bot \u0027proactive protection\u0027",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "f1c855aa4b85adba761aad960a42517244583d645ae576b1d63f7128085d5034",
-    "title": "Aspire 13.6.5",
-    "url": "https://github.com/microsoft/aspire/releases/tag/v13.6.5",
-    "source": "aspire",
-    "publishedAt": "2026-11-10T21:45:33+00:00",
-    "summary": "## What\u0027s New in Aspire 13.6.5 Patch release for Aspire 13.6 with dashboard and CLI security hardening and .NET runtime servicing updates. ### \uD83D\uDC1B Fixes - \uD83D\uDDA5\uFE0F **Dashboard authentication is enforced on missing and unauthorized routes** \u2014 Secured dashboards now check authorization before rendering the main layout for missing routes or denied access. In browser-token mode, unauthenticated users are redirected to login with the original route preserved. Additional authentication checks protect layout, dialog, interaction, and standalone terminal-window initialization; unsecured mode is unchanged. ([#22071](https://github.com/microsoft/aspire/pull/22071), [0b6bfe2](https://github.com/microsoft/aspire/commit/0b6bfe2f538d4eed8a9ae7e11651c09dbbe886b8), @jamesnk) - \uD83D\uDD12 **Container telemetry no longer implicitly exposes the dashboard frontend** \u2014 When the Aspire container tunnel is enabled, automatic dashboard tunneling exposes only the OTLP gRPC and HTTP endpoints. Explicit references to other da",
-    "categories": [
-      "dotnet-csharp",
-      "dotnet-ecosystem",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "f509c1dcbdc30dd917bd23d5cd97de4db8033ff3194650cbf480cfa2bee48466",
-    "title": "To thwart reverse engineering by agents, dev proposes blinding them",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/10/to-thwart-reverse-engineering-by-agents-dev-proposes-blinding-them/5308897",
-    "source": "register",
-    "publishedAt": "2026-11-10T20:35:11+00:00",
-    "summary": "A poke in the AI with a sharp stick",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "a2da64e8e07c847bf2b18d08e19a5b05f50d9d7146ad463388a30668fd0c836f",
-    "title": "[In preview] Public Preview: Distributed accelerator for cloud storage on AKS",
-    "url": "https://azure.microsoft.com/updates?id=578454",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-10T20:08:32+00:00",
-    "summary": "Distributed accelerator for cloud storage (DACS) is now in public preview for AI workloads running on Azure Kubernetes Service (AKS). DACS is a distributed read-through cache that runs within your AKS cluster and uses local NVMe disks across nodes to keep",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "f32387958478ae8a9a1fb5e7a90df21f972970d223b5fc5f20dbe843eedac9cb",
-    "title": "[Launched] Generally Available: Azure Functions support for .NET 11",
-    "url": "https://azure.microsoft.com/updates?id=578773",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-10T20:07:45+00:00",
-    "summary": "Azure Functions support for .NET 11 is now generally available.You can now build Azure Functions apps targeting .NET 11 using the isolated worker model, while continuing to use the Azure Functions programming model and host integration. Your serverless ap",
-    "categories": [
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "ac315bc3c7d288eea9c3860d0ce22d3130fd4be319ba703737191a8bec32d666",
-    "title": "[In preview] Public Preview: Azure Front Door adds native gRPC support",
-    "url": "https://azure.microsoft.com/updates?id=579383",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-10T18:55:53+00:00",
-    "summary": "Announcing the public preview of gRPC support in Azure Front Door. Build and deliver gRPC applications through Azure Front Door Standard and Premium. Now in preview, gRPC support lets you route calls to specific services and methods, distribute traffic ac",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "b823adf275988d9bbb649b9af6450fdf9d168184ac3bb2af7f380d9d66689dab",
-    "title": "[Launched] Generally Available: Azure Front Door edge actions",
-    "url": "https://azure.microsoft.com/updates?id=579310",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-10T18:55:09+00:00",
-    "summary": "Announcing the general availability of Azure Front Door edge actions (serverless compute at the edge). With edge actions, customers can execute lightweight JavaScript functions during Azure Front Door client request/response processing to make real-time d",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "0efffd6006918941584e1405e6064eb12c05d207c53872a804bfc3a3b814d741",
-    "title": "Barracuda\u2019s email security gateways bitten by make-me-root vulns",
-    "url": "https://www.theregister.com/security/2026/11/10/barracudas-email-security-gateways-bitten-by-make-me-root-vulns/5308883",
-    "source": "register",
-    "publishedAt": "2026-11-10T18:51:35+00:00",
-    "summary": "Someone\u0027s fishing for exposed devices",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "9bf2a2ccf699390d8301a0691e868d10cbf591fda9ff7a38c578429ece720cbb",
-    "title": "14-year-old creates tool for AI agents to band together like a team",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/10/14-year-old-creates-tool-for-ai-agents-to-band-together-like-a-team/5308841",
-    "source": "register",
-    "publishedAt": "2026-11-10T18:31:53+00:00",
-    "summary": "Autark can act without constant prompting, but leaves users to enforce their own security boundaries",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "147a6d7de4fd1c129c363eca231241550f800eef3dff0ebdbcf4f49693ff0142",
-    "title": "Public Preview: Azure Route Server dual-stack IPv4/IPv6 support",
-    "url": "https://azure.microsoft.com/updates?id=579746",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-10T18:21:41+00:00",
-    "summary": "Azure Route Server now supports IPv4/IPv6 dual-stack mode in public preview, enabling route exchange for both address families across supported hybrid networking connections. Existing IPv4 connections remain unchanged, so organizations can adopt IPv6 rout",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "25b71b57645395a85e912a074b136883c7eee5e69682abff8c8299e5e2a0150a",
-    "title": "Announcing Visual Studio 2026 LTSC 18.11",
-    "url": "https://devblogs.microsoft.com/visualstudio/announcing-visual-studio-2026-ltsc-1811/",
-    "source": "visualstudio",
-    "publishedAt": "2026-11-10T18:06:36+00:00",
-    "summary": "Today, we are announcing Visual Studio 2026 Long-Term Servicing Channel (LTSC) 18.11 alongside Visual Studio 2026 18.12 on the Stable channel. LTSC 18.11 will receive two years of support, through November 14, 2028, rather than the one year of LTSC support we previously announced. If you are using Visual Studio 2022 for its LTSC benefits [\u2026] The post Announcing Visual Studio 2026 LTSC 18.11 appeared first on Visual Studio Blog .",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "2c15f23ac7aa344ce6cd1173afbcf4c3c28e36855eab12ff0029cdf51586908b",
-    "title": "Git security vulnerabilities announced",
-    "url": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
-    "source": "github-blog",
-    "publishedAt": "2026-11-10T18:00:00+00:00",
-    "summary": "Git is releasing updates addressing six security vulnerabilities affecting clones, reference handling, merges, binary patches, and imports. Here is what users need to know. The post Git security vulnerabilities announced appeared first on The GitHub Blog .",
-    "categories": [
-      "devops-iac",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "a97b231a5b934d7da9ef0bbef7f87e89822f22ef40d7de43f2ebecb1addf4ba2",
-    "title": ".NET 10.0.15",
-    "url": "https://github.com/dotnet/runtime/releases/tag/v10.0.15",
-    "source": "runtime",
-    "publishedAt": "2026-11-10T17:15:38+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.15) ## What\u0027s Changed * [release/10.0] Unify native API availability probes by @akoeplinger in https://github.com/dotnet/runtime/pull/134329 * [release/10.0][browser][mono] Make sure we treat the 4GB ptrs as unsigned by @lewing in https://github.com/dotnet/runtime/pull/131361 * [release/10.0] Ensure type loader templates for interface dispatch cells by @github-actions[bot] in https://github.com/dotnet/runtime/pull/134821 * [release/10.0] Fix NoopLimiter disposal in DefaultPartitionedRateLimiter Heartbeat by @github-actions[bot] in https://github.com/dotnet/runtime/pull/133647 * [release/10.0] Fix NativeAOT EventPipe use-after-free by waiting for active writers by @MichalStrehovsky with @Copilot in https://github.com/dotnet/runtime/pull/134999 * [release/10.0] Allow variable page sizes in codesign output in Microsoft.NET.HostModel.Tests by @github-actions[bot] in https://github.com/dotnet/runtime/pull/134599 * [release/10.0] Fi",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "6cae9c28848b04bd9bfcfc8ab4cd26d7646b461cfe7f3a41aa170f1046bd66e4",
-    "title": ".NET 10.0.15",
-    "url": "https://github.com/dotnet/efcore/releases/tag/v10.0.15",
-    "source": "efcore",
-    "publishedAt": "2026-11-10T17:15:35+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.15) ## What\u0027s Changed * [release/9.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/38980 * [release/9.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/39046 * [release/9.0]: Bump Microsoft.Azure.Cosmos from 3.63.0 to 3.63.1 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/39032 * [release/8.0]: Bump Microsoft.AspNetCore.Identity.EntityFrameworkCore from 8.0.30 to 8.0.31 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/38998 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/39058 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/39071 * [release/10.0]: Bump OpenTelemetry.Exporter.InMemory from 1.18.0 to 1.19.0 by @dependabot[bot] in https://github.co",
-    "categories": [
-      "azure",
-      "dotnet-csharp",
-      "ef-data",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "d1e59db31068e44d5f2d0e8dc62a0bca7cd7749268604af4b2e14e123a0e223b",
-    "title": ".NET 10.0.15",
-    "url": "https://github.com/dotnet/aspnetcore/releases/tag/v10.0.15",
-    "source": "aspnetcore",
-    "publishedAt": "2026-11-10T17:15:30+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.15) ## What\u0027s Changed * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/69430 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/69446 * [release/10.0] (deps): Bump src/submodules/MessagePack-CSharp from \u0060365965f\u0060 to \u0060be938cd\u0060 by @dependabot[bot] in https://github.com/dotnet/aspnetcore/pull/69541 * [release/10.0] (deps): Bump src/submodules/googletest from \u00608eff9e3\u0060 to \u00604267679\u0060 by @dependabot[bot] in https://github.com/dotnet/aspnetcore/pull/69540 * [release/10.0] Update npm dependencies by @wtgodbe in https://github.com/dotnet/aspnetcore/pull/69615 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/69648 * [release/10.0] Quarantine flaky HttpSys delegation test by @wtgodbe in https://github.com/dotnet/aspn",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "fe1ce6317846e6dbaf72470ae1352a5a8809acd3eea23ca1fef9eba025ed7aad",
-    "title": ".NET 9.0.23",
-    "url": "https://github.com/dotnet/runtime/releases/tag/v9.0.23",
-    "source": "runtime",
-    "publishedAt": "2026-11-10T17:12:01+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v9.0.23) ## What\u0027s Changed * [release/9.0-staging] Disable RSA SHA1/384 signature tests on Android by @github-actions[bot] in https://github.com/dotnet/runtime/pull/134096 * [release/9.0-staging] Fix assembly labels on MacOS X64 to be LOCAL_LABEL by @davidwrighton in https://github.com/dotnet/runtime/pull/129535 * [release/9.0-staging] Update dependencies from dotnet/icu by @dotnet-maestro[bot] in https://github.com/dotnet/runtime/pull/133772 * [release/9.0-staging] Avoid publishing additional files from IntermediateArtifacts by @akoeplinger in https://github.com/dotnet/runtime/pull/134404 * [release/9.0-staging] Fix Linux FileSystemWatcher silent stop after unpaired IN_MOVED_FROM by @adamsitnik with @Copilot in https://github.com/dotnet/runtime/pull/134335 * [release/9.0] Update branding to 9.0.22 by @dotnet-release-bot[bot] in https://github.com/dotnet/runtime/pull/135303 * [release/9.0-staging] Fix Duplicate ownership state machi",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "bf4864e642174305b19bbf40f7c6b2b289f129180eaffd11ebf892b0183eba9e",
-    "title": ".NET 9.0.23",
-    "url": "https://github.com/dotnet/efcore/releases/tag/v9.0.23",
-    "source": "efcore",
-    "publishedAt": "2026-11-10T17:11:55+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v9.0.23) ## What\u0027s Changed * [release/8.0]: Bump Microsoft.AspNetCore.Identity.EntityFrameworkCore from 8.0.30 to 8.0.31 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/38998 * [release/9.0] Update branding to 9.0.22 by @dotnet-release-bot[bot] in https://github.com/dotnet/efcore/pull/39184 * [release/9.0]: Bump OpenTelemetry.Exporter.InMemory from 1.18.0 to 1.19.1 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/39134 * [release/9.0]: Bump Microsoft.Azure.Cosmos from 3.63.1 to 3.63.2 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/39133 * [release/9.0]: Bump Grpc.AspNetCore from 2.83.0 to 2.84.0 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/39132 * [release/9.0] Avoid artifact name collisions on job retries by @wtgodbe in https://github.com/dotnet/efcore/pull/39051 * [automated] Merge branch \u0027release/8.0\u0027 =\u003E \u0027release/9.0\u0027 by @github-actions[bot] in https://github.com/dotnet/efcor",
-    "categories": [
-      "azure",
-      "dotnet-csharp",
-      "ef-data",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "1cce43d3676ad8073fd2c97bc5826a1eb651e26ab16f544e7d40ca8b3fa041a1",
-    "title": ".NET 9.0.23",
-    "url": "https://github.com/dotnet/aspnetcore/releases/tag/v9.0.23",
-    "source": "aspnetcore",
-    "publishedAt": "2026-11-10T17:11:52+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v9.0.23) ## What\u0027s Changed * [release/9.0] Update branding to 9.0.22 by @dotnet-release-bot[bot] in https://github.com/dotnet/aspnetcore/pull/69688 * [release/9.0] Update npm dependencies by @wtgodbe in https://github.com/dotnet/aspnetcore/pull/69616 * [release/9.0] Scope WebSocket request-body assertion to in-process hosting by @wtgodbe in https://github.com/dotnet/aspnetcore/pull/69326 * [release/9.0] Update dependencies from dotnet/source-build-assets by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/69638 * [release/9.0] (deps): Bump src/submodules/googletest from \u006036ba75f\u0060 to \u0060bc548fd\u0060 by @dependabot[bot] in https://github.com/dotnet/aspnetcore/pull/69626 * [release/9.0] (deps): Bump src/submodules/MessagePack-CSharp from \u0060365965f\u0060 to \u0060be938cd\u0060 by @dependabot[bot] in https://github.com/dotnet/aspnetcore/pull/69536 * [release/9.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "20068edcb5310f7945f9f0c3b7f176d1100e065c2470d21c41568e2849be406e",
-    "title": ".NET 8.0.34",
-    "url": "https://github.com/dotnet/runtime/releases/tag/v8.0.34",
-    "source": "runtime",
-    "publishedAt": "2026-11-10T17:01:35+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v8.0.34) ## What\u0027s Changed * [release/8.0-staging] Disable RSA SHA1/384 signature tests on Android by @vcsjones with @Copilot in https://github.com/dotnet/runtime/pull/134070 * [release/8.0-staging] Fix assembly labels on MacOS X64 to be LOCAL_LABEL by @davidwrighton in https://github.com/dotnet/runtime/pull/129534 * [release/8.0-staging] Update dependencies from dotnet/xharness by @dotnet-maestro[bot] in https://github.com/dotnet/runtime/pull/134320 * [release/8.0-staging] Avoid publishing additional files from IntermediateArtifacts by @akoeplinger in https://github.com/dotnet/runtime/pull/134405 * [release/8.0] Remove mobile queues from runtime-extra-platforms CI test runs by @rzikm in https://github.com/dotnet/runtime/pull/134046 * [release/8.0-staging] Update dependencies from dotnet/runtime-assets by @dotnet-maestro[bot] in https://github.com/dotnet/runtime/pull/133839 * [release/8.0-staging] Fix flaky TestWindowStyle: check on",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "0a5ffbc71cabecdbd6276f0581b1f2b7cbdc3e186c440a20448d42624b823bb0",
-    "title": ".NET 8.0.34",
-    "url": "https://github.com/dotnet/efcore/releases/tag/v8.0.34",
-    "source": "efcore",
-    "publishedAt": "2026-11-10T17:01:24+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v8.0.34) ## What\u0027s Changed * [release/8.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/39137 * [release/8.0] Update branding to 8.0.33 by @dotnet-release-bot[bot] in https://github.com/dotnet/efcore/pull/39185 * [release/8.0]: Bump Grpc.AspNetCore from 2.83.0 to 2.84.0 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/39125 * [release/8.0] Avoid artifact name collisions on job retries by @wtgodbe in https://github.com/dotnet/efcore/pull/39050 * Merging internal commits for release/8.0 by @dotnet-release-bot[bot] in https://github.com/dotnet/efcore/pull/39249 * [release/8.0] Update branding to 8.0.34 by @dotnet-release-bot[bot] in https://github.com/dotnet/efcore/pull/39341 **Full Changelog**: https://github.com/dotnet/efcore/compare/v8.0.32...v8.0.34",
-    "categories": [
-      "dotnet-csharp",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "d84fd1aa60d0aaa414f3139b2ed908397d50a74a7e561fddceb6e4ca79285161",
-    "title": ".NET 8.0.34",
-    "url": "https://github.com/dotnet/aspnetcore/releases/tag/v8.0.34",
-    "source": "aspnetcore",
-    "publishedAt": "2026-11-10T17:01:21+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v8.0.34) ## What\u0027s Changed * [release/8.0] Update branding to 8.0.33 by @dotnet-release-bot[bot] in https://github.com/dotnet/aspnetcore/pull/69689 * [release/8.0] Update dependencies from dotnet/source-build-assets by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/69639 * [release/8.0] (deps): Bump src/submodules/googletest from \u006036ba75f\u0060 to \u0060bc548fd\u0060 by @dependabot[bot] in https://github.com/dotnet/aspnetcore/pull/69625 * [release/8.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/69623 * [release/8.0] (deps): Bump src/submodules/MessagePack-CSharp from \u0060365965f\u0060 to \u0060be938cd\u0060 by @dependabot[bot] in https://github.com/dotnet/aspnetcore/pull/69538 * [release/8.0] Scope WebSocket request-body assertion to in-process hosting by @wtgodbe in https://github.com/dotnet/aspnetcore/pull/69327 * [release/8.0] Update dependencies from dotnet/source-build-external",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "f50ef9e262aa9c0dfc16b24a982b5589fa7ddde7e4aaf89cb28b5e87eb7eee65",
-    "title": ".NET 10.0.14",
-    "url": "https://github.com/dotnet/runtime/releases/tag/v10.0.14",
-    "source": "runtime",
-    "publishedAt": "2026-11-10T16:51:49+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.14) ## What\u0027s Changed * [release/10.0] Fix InlinedCallFrameMarker bit-0 check on 64-bit platforms in DAC stack walk by @jkotas in https://github.com/dotnet/runtime/pull/131961 * [release/10.0] Fix transition from monomorphic to polymorphic VSD by @AndyAyersMS in https://github.com/dotnet/runtime/pull/132626 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/runtime/pull/132653 * [release/10.0] Fix sporadic AccessViolation in compressed single-file apps on Apple Silicon by @elinor-fung in https://github.com/dotnet/runtime/pull/132710 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/runtime/pull/132790 * [release/10.0] Update dependencies from dotnet/xharness by @dotnet-maestro[bot] in https://github.com/dotnet/runtime/pull/132684 * [release/10.0] Fix internal Helix queue selection by @jozkee in https://github.co",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "2ca9e7ccfb40e8e196973da1eabca4becb8d04a3f62e028c7618e5edb0aa96bc",
-    "title": ".NET 10.0.14",
-    "url": "https://github.com/dotnet/efcore/releases/tag/v10.0.14",
-    "source": "efcore",
-    "publishedAt": "2026-11-10T16:51:45+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.14) ## What\u0027s Changed * [release/9.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/38853 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/38859 * [release/10.0]: Bump SQLitePCLRaw.bundle_e_sqlite3 from 2.1.12 to 2.1.13 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/38867 * [release/10.0]: Bump SQLitePCLRaw.core from 2.1.12 to 2.1.13 by @dependabot[bot] in https://github.com/dotnet/efcore/pull/38868 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/38877 * [release/9.0] Update dependencies from dotnet/arcade by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/38883 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/efcore/pull/38881 * [release/8.",
-    "categories": [
-      "dotnet-csharp",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "0f8f4e36a53aee8a441ef5a572da1819697c8f7fe7507a685a6d6eb2933a161d",
-    "title": ".NET 10.0.14",
-    "url": "https://github.com/dotnet/aspnetcore/releases/tag/v10.0.14",
-    "source": "aspnetcore",
-    "publishedAt": "2026-11-10T16:51:37+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v10.0.14) ## What\u0027s Changed * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/68601 * [release/10.0] Enable CFG for ARM64X ANCM forwarders by @github-actions[bot] in https://github.com/dotnet/aspnetcore/pull/68758 * [release/10.0] Source code updates from dotnet/dotnet by @dotnet-maestro[bot] in https://github.com/dotnet/aspnetcore/pull/68767 * [release/10.0] Fix installer background for bundles by @wtgodbe in https://github.com/dotnet/aspnetcore/pull/68932 * [release/10.0] Extract IsAuthenticated helper method by @Youssef1313 with @Copilot in https://github.com/dotnet/aspnetcore/pull/68656 * [release/10.0] Update OpenApi to 2.12.2 by @Youssef1313 in https://github.com/dotnet/aspnetcore/pull/68836 * [release/10.0] (deps): Bump src/submodules/googletest from \u006049495ea\u0060 to \u006036ba75f\u0060 by @dependabot[bot] in https://github.com/dotnet/aspnetcore/pull/68918 * [releas",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "c026f3a9d210019e1963852915ae763cd524a332900eb5f957c86b032435f73e",
-    "title": ".NET 9.0.22",
-    "url": "https://github.com/dotnet/runtime/releases/tag/v9.0.22",
-    "source": "runtime",
-    "publishedAt": "2026-11-10T16:46:24+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v9.0.22) **Full Changelog**: https://github.com/dotnet/runtime/compare/v9.0.21...v9.0.22",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "7c1903f1761199051b9493dc476627c29c8cc2373eb4183e97379d0c4cdf8a26",
-    "title": ".NET 9.0.22",
-    "url": "https://github.com/dotnet/efcore/releases/tag/v9.0.22",
-    "source": "efcore",
-    "publishedAt": "2026-11-10T16:46:19+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v9.0.22) **Full Changelog**: https://github.com/dotnet/efcore/compare/v9.0.21...v9.0.22",
-    "categories": [
-      "dotnet-csharp",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "95a65c2051bdfa4d5155c3c185fd8ddee444e30c7367f61c122d696e37d6afb1",
-    "title": ".NET 9.0.22",
-    "url": "https://github.com/dotnet/aspnetcore/releases/tag/v9.0.22",
-    "source": "aspnetcore",
-    "publishedAt": "2026-11-10T16:46:14+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v9.0.22) **Full Changelog**: https://github.com/dotnet/aspnetcore/compare/v9.0.21...v9.0.22",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "e436544af7ca034f20e670d5b54dd9d8ae641b3ebab029c158a4b5f2cf10789d",
-    "title": ".NET 8.0.33",
-    "url": "https://github.com/dotnet/runtime/releases/tag/v8.0.33",
-    "source": "runtime",
-    "publishedAt": "2026-11-10T16:37:21+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v8.0.33) **Full Changelog**: https://github.com/dotnet/runtime/compare/v8.0.32...v8.0.33",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "1b74a8169028b9721cceb59b206c4b6fb2f204f9ae575a5c6e747f3c5a52387f",
-    "title": ".NET 8.0.33",
-    "url": "https://github.com/dotnet/efcore/releases/tag/v8.0.33",
-    "source": "efcore",
-    "publishedAt": "2026-11-10T16:36:13+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v8.0.33) **Full Changelog**: https://github.com/dotnet/efcore/compare/v8.0.32...v8.0.33",
-    "categories": [
-      "dotnet-csharp",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "04eafb56bb62fda2fd11d4fdf07a98f998a8e0e30a030ab640f66cbd58be824c",
-    "title": ".NET 8.0.33",
-    "url": "https://github.com/dotnet/aspnetcore/releases/tag/v8.0.33",
-    "source": "aspnetcore",
-    "publishedAt": "2026-11-10T16:36:04+00:00",
-    "summary": "[Release](https://github.com/dotnet/core/releases/tag/v8.0.33) **Full Changelog**: https://github.com/dotnet/aspnetcore/compare/v8.0.32...v8.0.33",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "d04ccd86df73d515e305e040ea4980b7ec63d5644e6d52b914d5310f060d6c71",
-    "title": "Trump taps Palantir security chief to run battered US cyber defense agency",
-    "url": "https://www.theregister.com/security/2026/11/10/trump-taps-palantir-security-chief-to-run-battered-us-cyber-defense-agency/5308763",
-    "source": "register",
-    "publishedAt": "2026-11-10T16:15:00+00:00",
-    "summary": "Michael LoSapio could inherit a depleted workforce and a political headache or two, courtesy of his current employer",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "a1c64da99a43b6d7988178552ebcbec710e4362530b29d19be0bfaded64a51d9",
-    "title": "Announcing .NET 11",
-    "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
-    "source": "dotnet-blog",
-    "publishedAt": "2026-11-10T16:11:00+00:00",
-    "summary": ".NET 11 is here with C# 15, faster developer tools, runtime and library improvements, and new capabilities for web, mobile, desktop, and AI apps. The post Announcing .NET 11 appeared first on .NET Blog .",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "b00969428e9599996fec1c15cdf9576abdaefc332b098308bda066ce62da4a86",
-    "title": ".NET and .NET Framework November 2026 servicing updates",
-    "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-november-2026-servicing-updates/",
-    "source": "dotnet-blog",
-    "publishedAt": "2026-11-10T16:10:00+00:00",
-    "summary": "A recap of the latest servicing updates for .NET and .NET Framework for November 2026. The post .NET and .NET Framework November 2026 servicing updates appeared first on .NET Blog .",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "f3cf8b22bd0fc963892105ccd8de52ac203b9eaf1c054530484a2a14c7eadad1",
-    "title": "Fireworks AI gets burned twice as customer data exposure widens",
-    "url": "https://www.theregister.com/cyber-crime/2026/11/10/fireworks-ai-gets-burned-twice-as-customer-data-exposure-widens/5308722",
-    "source": "register",
-    "publishedAt": "2026-11-10T15:28:00+00:00",
-    "summary": "Inference biz pins latest breach on cloud provider and LLMJacking miscreants",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "3e71fc5dabd4c0acc325b08008242490f84b5990a5195cc39e29f40890fc92b3",
-    "title": "Azure.ResourceManager.CommvaultContentStore_1.0.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CommvaultContentStore_1.0.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-10T14:12:30+00:00",
-    "summary": "## 1.0.0 (2026-11-06) ### Features Added - First stable release of the Azure.ResourceManager.CommvaultContentStore library. - Upgraded the API version to 2026-11-03.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "f436fabb6ae18ecfdd7aa2ebe493ad3d2714841162ee9936f66a2ff74e509878",
-    "title": "Stanford\u0027s century-long AI study admits it\u0027s already out of date",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/10/stanfords-century-long-ai-study-admits-its-already-out-of-date/5308574",
-    "source": "register",
-    "publishedAt": "2026-11-10T14:00:00+00:00",
-    "summary": "Five-year review charts upheaval in work, science, and public life \u2013 with little consensus on who\u0027s in control",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "d1877aa0483bd0a9e5fdf5e7ba876a4fd58702d62a564c0d31060365fd60017b",
-    "title": "Google DeepMind melds humans and AI agents to vet Signal\u0027s secure messaging techniques",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/10/google-deepmind-melds-humans-and-ai-agents-to-vet-signals-secure-messaging-techniques/5308625",
-    "source": "register",
-    "publishedAt": "2026-11-10T12:00:00+00:00",
-    "summary": "Post-quantum handshake and Triple Ratchet get a formal security check",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "254df7820bac6697ae2839800734e2dba6baf639c807bc7bc1522261553f8e10",
-    "title": "Google Cloud Spend Caps Reach General Availability with API and Monthly Resets",
-    "url": "https://www.infoq.com/news/2026/11/google-cloud-spend-caps/",
-    "source": "infoq-cloud",
-    "publishedAt": "2026-11-10T08:39:00+00:00",
-    "summary": "Google Cloud has made spend caps on Cloud Billing Budgets generally available, pausing new usage of a service in a project once a monthly budget is hit, without deleting resources. GA adds an API, estimated live costs, and automatic monthly resets, but caps cover only the Gemini API, the Agent Platform, Cloud Run, and Cloud Run functions, and overages during enforcement delays are still billed. By Steef-Jan Wiggers",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "80871d53c619f415d0da9b8430b5d277d3ef8f15241a81328a9e6203a22e6b89",
-    "title": "Copilot in Visual Studio Just Got a Major Upgrade",
-    "url": "https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/",
-    "source": "visualstudio",
-    "publishedAt": "2026-11-10T08:00:35+00:00",
-    "summary": "Copilot Chat in Visual Studio just got a new engine. Starting with Visual Studio 2026 version 18.12, it runs on the Microsoft Copilot SDK developed by GitHub, the same technology powering GitHub Copilot CLI, the GitHub Copilot app, and VS Code. It\u2019s on by default, and it\u2019s a major upgrade: same models, more tasks solved, [\u2026] The post Copilot in Visual Studio Just Got a Major Upgrade appeared first on Visual Studio Blog .",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "c2ab5362b43dd67c8f537777a65397d220220260769c8993e8afb062c185437d",
-    "title": "November 2026 Security Updates",
-    "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Nov",
-    "source": "msrc",
-    "publishedAt": "2026-11-10T08:00:00+00:00",
-    "summary": "Microsoft security bulletin 2026-Nov.",
-    "categories": [
-      "security-identity"
-    ]
-  },
-  {
-    "id": "3b417f9a0d953178e8c868528fc09be928e9dda25184d9215617940328cf189a",
-    "title": "Azure.Core_1.65.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Core_1.65.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-10T02:05:23+00:00",
-    "summary": "## 1.65.0 (2026-11-09) ### Features Added - Added support for Azure Arc user-assigned managed identities. \u0060ManagedIdentityCredential\u0060 supports selection by client ID, resource ID, or object ID; \u0060DefaultAzureCredential\u0060 supports selection through its client ID and resource ID options. ### Bugs Fixed - Fixed \u0060ManagedIdentityCredential\u0060 truncating federated token files larger than 4096 characters during token exchange. ### Other Changes - Updated \u0060Microsoft.Identity.Client\u0060 and \u0060Microsoft.Identity.Client.Extensions.Msal\u0060 dependencies to version 4.92.0.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "2722040aa5f6f98381bc53c2267c7a46d5b8ff4392b0e67968fdc94151901f80",
-    "title": "Azure.Monitor.OpenTelemetry.Exporter_1.11.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Monitor.OpenTelemetry.Exporter_1.11.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-10T00:38:30+00:00",
-    "summary": "## 1.11.0-beta.1 (2026-11-09) ### Features Added - Added Attach SDK statistics per customer connection string observed in newly exported telemetry for multi-endpoint routing. A configured connection string alone no longer produces Attach in this mode, and offline-storage replays do not create or refresh Attach associations. Single-endpoint Attach is unchanged. - Multi-endpoint routing reads a new \u0060microsoft.ingestion_auth\u0060 attribute. Telemetry marked \u0060\u0022aad\u0022\u0060 is sent and stored separately from instrumentation-key telemetry for the same endpoint, in preparation for Microsoft Entra ID support. - Multi-endpoint routing can now be used with \u0060AzureMonitorExporterOptions.Credential\u0060. Only telemetry marked \u0060\u0022aad\u0022\u0060 is sent with a token, scoped to the audience in the \u0060Azure.Monitor.OpenTelemetry.Exporter.MultiEndpointAadAudience\u0060 AppContext value (public cloud by default). Without a credential, telemetry marked \u0060\u0022aad\u0022\u0060 is dropped. - Added the experimental \u0060Azure.Monitor.OpenTelemetry.Exporter.Ex",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "025fdd17b37370cab5844f570af973855032435e46d477b4490f54544453d853",
-    "title": "Anthropic\u0027s super bug-finding Mythos model is going into Cisco and IBM products",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/10/anthropics-super-bug-finding-mythos-model-is-going-into-cisco-and-ibm-products/5308616",
-    "source": "register",
-    "publishedAt": "2026-11-10T00:00:20+00:00",
-    "summary": "Enterprise security tools will offer its capabilities without handing customers the model itself",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "c5796d2da6478778386476be357c7ba18083c0f9cae846ed9e7533a094486d4d",
-    "title": "Retirement: Support for .NET 8 and .NET 9 on Static Web Apps is ending November 10, 2026",
-    "url": "https://azure.microsoft.com/updates?id=575106",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-09T22:50:01+00:00",
-    "summary": "Support for .NET 8 and .NET 9 will end on November 10, 2026. Please transition your managed Functions APIs to .NET 10 by that date. Your apps will continue to operate, but security updates will no longer be provided and support for .NET 8 and .NET 9 on Az",
-    "categories": [
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
     ]
   }
 ]

@@ -1,5 +1,202 @@
 [
   {
+    "id": "578fdc22c174a62786f732f53967cf45ad5697efbec6c42b8c3b55cdb10daf75",
+    "title": "Vertical Slices Aged Better Than Layered Architecture in the AI Era",
+    "url": "https://milanjovanovic.tech/blog/vertical-slices-vs-layered-architecture-ai-agents",
+    "source": "milan",
+    "publishedAt": "2026-12-12T00:00:00+00:00",
+    "summary": "Vertical Slice Architecture works better with AI coding agents than layered architecture because the code for a feature lives in one file.",
+    "categories": [
+      "ai-agents",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "2db0cc67e94953b6f3d248efabb687c6300471b8ac6e3b96a03c4cf003ad065d",
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "source": "security",
+    "publishedAt": "2026-12-11T21:40:18+00:00",
+    "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+    "categories": [
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "0a2454706f8cfc7357691cdf381ef493bab24fb9421e39fd8653a514e86c5985",
+    "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+    "source": "register",
+    "publishedAt": "2026-12-11T21:14:28+00:00",
+    "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "554cbda8785e4ded43a99eb8e2e1a10adb51c4b1cd21463805d62e3589e6da7d",
+    "title": "Trusted agents need trusted content: what\u2019s new in Azure Document Intelligence and Content Understanding",
+    "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+    "source": "foundry",
+    "publishedAt": "2026-12-11T17:05:24+00:00",
+    "summary": "Trusted agents need trusted content. Azure Document Intelligence and Content Understanding gives your agents and apps a knowledge extraction system that reads every page reliably at scale, follows your schema, traces every value to its source and scores its own confidence. At Microsoft Ignite 2026, we announced a unified product and experience, a new CLI [\u2026] The post Trusted agents need trusted content: what\u2019s new in Azure Document Intelligence and Content Understanding appeared first on Microsoft Foundry Blog .",
+    "categories": [
+      "ai-agents",
+      "azure"
+    ]
+  },
+  {
+    "id": "370ab31be7e81d1b6b11ce811a6c02ba39305cb62cc00995a2706173480e99ed",
+    "title": "ShadowWraith \u0026 FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+    "source": "security",
+    "publishedAt": "2026-12-11T17:00:00+00:00",
+    "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. The post ShadowWraith \u0026 FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal appeared first on Microsoft Security Blog .",
+    "categories": [
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "f669e8d7c5e8cc6e8af99e4143fa7a2249b89893abeb0781334f31245ed20c87",
+    "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+    "source": "register",
+    "publishedAt": "2026-12-11T16:00:00+00:00",
+    "summary": "SPONSORED FEATURE: After AI code generation rates led to downstream bottlenecks in CodeRabbit\u0027s SDLC, it undertook a revamp. It can now release code twenty times faster",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "c2512ab888a719d972746a9e224e7e7569566a5400cca20c3e2242e7fa415f65",
+    "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+    "url": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+    "source": "devops",
+    "publishedAt": "2026-12-11T15:19:49+00:00",
+    "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone outside an allowlist. Global PATs are also being retired and stop working on January 27, 2027. Personal access [\u2026] The post Reduce PAT usage in Azure DevOps: 2026 refresh appeared first on Azure DevOps Blog .",
+    "categories": [
+      "azure",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "0936828268aa19f341f7c13c39ffe31062b3780649cc6af8e71ef5db242d28db",
+    "title": "VIP passports exposed by Swiss cheese border security",
+    "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+    "source": "register",
+    "publishedAt": "2026-12-11T14:01:00+00:00",
+    "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "d41e90a64f6068c82d20e28eb7af6b2dcfb88fe7dbc28f56da2b11b785cfb1dc",
+    "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
+    "url": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+    "source": "register",
+    "publishedAt": "2026-12-11T13:26:00+00:00",
+    "summary": "Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57%",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "a966bb08a5776e1c338ee9a2946b6b7f1d95f6533edf947021671d0b992fb4a4",
+    "title": "Rendering HTML to images and PDF with a headless browser written in .NET",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-11T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.Framework.WebPlatform, Meziantou.Framework.WebPlatform.Imaging, Meziantou.Framework.WebPlatform.PdfRendering, and Meziantou.Framework.WebPlatform.JavaScript. These packages, under MIT license, allow you to load HTML pages in a browser engine written in .NET, compute their layout, take screenshots of the pages and of their elements, print them to PDF, and run their\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "36eb73d255a5cb9e8518edee5b0789584e39c5a1fccdc704bf6a601043872ee4",
+    "title": "AI models often skew searches by guessing, then finding online sources that match their guesses",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+    "source": "register",
+    "publishedAt": "2026-12-11T11:02:00+00:00",
+    "summary": "Anthropic, Google, and OpenAI models all caught \u0027search smuggling\u0027",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "a2be8e42e4009435186d24e85a5c3208d901325e556f776f87979d3db8a423d8",
+    "title": "Azure.ResourceManager.DesktopVirtualization_1.4.0-beta.2",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DesktopVirtualization_1.4.0-beta.2",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-11T08:56:02+00:00",
+    "summary": "## 1.4.0-beta.2 (2026-12-10) ### Features Added - Upgraded API version to \u00602026-09-01-preview\u0060. - Added \u0060ShouldPutShortcutOnDesktop\u0060 to \u0060VirtualApplicationData\u0060 and \u0060VirtualApplicationPatch\u0060 for configuring remote-application desktop shortcuts. - Added \u0060DesktopVirtualizationDiffDiskPlacement.NvmeDisk\u0060 for NVMe ephemeral OS disk placement. - Added continuation-token support to \u0060GetRegistrationTokens\u0060 and \u0060GetSingleSessionHostRegistrationTokens\u0060, including their asynchronous counterparts. ### Other Changes - Replaced the preview \u0060DesktopVirtualizationDiffDiskPlacement.ResourceDisk\u0060 value with \u0060TempDisk\u0060, matching the service\u0027s updated wire value. - Changed the preview \u0060vmPath\u0060 parameter on \u0060SessionHostCollection.GetAll\u0060 and \u0060GetAllAsync\u0060 from \u0060string\u0060 to \u0060ResourceIdentifier\u0060. - Explicitly assigning \u0060null\u0060 to \u0060HostPoolPatch.Identity\u0060, scaling schedule \u0060CreateDelete\u0060, or the capacity properties of \u0060DesktopVirtualizationCreateDeleteProperties\u0060 now serializes JSON null instead of omitting th",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "4e2121255bd20ff904db8d88c5960c45c6c106acbad9885006923e8e48ca6ceb",
+    "title": "Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO_1.1.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-11T06:13:06+00:00",
+    "summary": "## 1.1.1 (2026-12-08) ### Other Changes - Updated \u0060Microsoft.AspNetCore.WebUtilities\u0060 dependency to 2.3.14.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "dfbe6bf2523779b44fc1146fe6312d0da7de88137742ad71f04e40422d412ce3",
+    "title": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second",
+    "url": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
+    "source": "register",
+    "publishedAt": "2026-12-11T05:57:00+00:00",
+    "summary": "Looks good for AI and supercomputers if users can cope with heat and short cable runs",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "e7f58526708ea84bc69434bf7d746a966c8316a48c82e1d690e9438a16dcda5b",
+    "title": "Azure.ResourceManager.Hci.Vm_1.0.0-beta.3",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Hci.Vm_1.0.0-beta.3",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-11T04:42:03+00:00",
+    "summary": "## 1.0.0-beta.3 (2026-12-10) ### Features Added - Upgraded API version to \u00602026-07-01-preview\u0060. - Added snapshot management support via \u0060HciVmSnapshotResource\u0060, \u0060HciVmSnapshotCollection\u0060, \u0060HciVmSnapshotData\u0060, \u0060HciVmSnapshotProperties\u0060 (including \u0060CreatedOn\u0060 and \u0060DiskSizeInBytes\u0060), \u0060HciVmSnapshotPatch\u0060, \u0060HciVmSnapshotStatus\u0060, \u0060HciVmSnapshotProvisioningStatus\u0060, \u0060HciVmDiskCreationSource\u0060, and \u0060HciVmDiskCreateOption\u0060. - Added NAT gateway inbound rule management via \u0060HciVmInboundRuleResource\u0060, \u0060HciVmInboundRuleCollection\u0060, \u0060HciVmInboundRuleData\u0060, \u0060HciVmInboundRuleProperties\u0060, \u0060HciVmInboundRuleProtocol\u0060, \u0060HciVmInboundRuleStatus\u0060, and \u0060HciVmInboundRuleProvisioningStatus\u0060. - Added \u0060PowerOff\u0060 / \u0060PowerOffAsync\u0060 operations to \u0060HciVmInstanceResource\u0060 accepting \u0060HciVmPowerOffContent\u0060 (\u0060ShouldSkipShutdown\u0060). - Added \u0060OperationDetails\u0060 (\u0060HciVmInstanceOperationStepResult\u0060) to \u0060HciVmInstanceStatus\u0060, \u0060CreationData\u0060 (\u0060HciVmDiskCreationSource\u0060) to \u0060HciVmVirtualHardDiskProperties\u0060, \u0060IsEnabled\u0060 to \u0060HciVmIns",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "83d8593b556d03a6bd3971f099f4ef42355e9b561b020a800e07111418db1fa6",
+    "title": "Collect or act: what it really takes to feed LLMs and AI agents from the live web",
+    "url": "https://intelligence.theregister.com/paper/view/21509",
+    "source": "register",
+    "publishedAt": "2026-12-11T00:00:00+00:00",
+    "summary": "AI uses the live web to collect public data for training and retrieval, and to let agents browse websites and complete user tasks.",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "21e50d90d7ee5b056a23d90d751897304e30412e0cc9793915f2a930b0bee986",
     "title": "Update on the May 2026 GitHub security incident",
     "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
@@ -23,6 +220,29 @@
     ]
   },
   {
+    "id": "7166d72024c58fadf6d35d155a6b814d7e8d5334753c99c0b19e6a59e8984954",
+    "title": "Anticipating complexity without overengineering your .NET applications",
+    "url": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
+    "source": "visualstudio",
+    "publishedAt": "2026-12-10T18:30:05+00:00",
+    "summary": "Imagine building a new .NET application that will manage core business operations for a small but growing company. The initial requirements are straightforward enough: manage customer records, generate invoices, and schedule appointments. A few releases later, employees need to filter and edit thousands of customer records. Customers want more detailed reports in multiple formats, and [\u2026] The post Anticipating complexity without overengineering your .NET applications appeared first on Visual Studio Blog .",
+    "categories": [
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "e6a9b1ec2a7f915489a929b1e86dcbd30356d9a7e50adca0d0efbb6e124a443d",
+    "title": "Year in Review: Microsoft SQL updates in 2026",
+    "url": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
+    "source": "azure-sql",
+    "publishedAt": "2026-12-10T17:37:42+00:00",
+    "summary": "That\u2019s a wrap (almost) on 2026! I\u2019m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first every SQLCon, but also because that\u2019s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off at [\u2026] The post Year in Review: Microsoft SQL updates in 2026 appeared first on Azure SQL Dev Corner .",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
     "id": "4e6c550a2d172fb9c372904bac695647d69e9d3ae2c5ba247bee46b7d8e1f8de",
     "title": "Frontier AI agents keep mum about past indiscretions",
     "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
@@ -33,6 +253,17 @@
       "ai-agents",
       "general-technology",
       "security-identity"
+    ]
+  },
+  {
+    "id": "1d301faef8cfdcb92dcbbae81d88e135ba1acefcd1273d12225631ad65592dda",
+    "title": "Freehand: What if the model managed it\u2019s own context?",
+    "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf/",
+    "source": "agent-framework-blog",
+    "publishedAt": "2026-12-10T15:15:07+00:00",
+    "summary": "Most coding agents come with a growing collection of tools, reminders, and workflow rules. Freehand, a project from Microsoft researchers, asks how much of that machinery a capable model actually needs. Its answer is deliberately small: one bash tool, an editable conversation file, and a meter showing time, tokens, and cost. The model decides how [\u2026] The post Freehand: What if the model managed it\u2019s own context? appeared first on Microsoft Agent Framework .",
+    "categories": [
+      "ai-agents"
     ]
   },
   {
@@ -238,6 +469,18 @@
       "azure",
       "dotnet-csharp",
       "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "5f50428864d4f46715a6fae109beed859e0ec2271cf0684987bbd9611568105a",
+    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+    "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+    "source": "azure-blog",
+    "publishedAt": "2026-12-09T18:00:00+00:00",
+    "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog .",
+    "categories": [
+      "ai-agents",
+      "azure"
     ]
   },
   {
@@ -7255,176 +7498,6 @@
     "source": "azure-sdk-net",
     "publishedAt": "2026-11-12T00:26:04+00:00",
     "summary": "## 1.3.0-beta.1 (2026-10-19) ### Features Added - Added support for API version \u00602026-06-01-preview\u0060, including querying Private DNS resource references. - Added \u0060TrafficManagementProfileId\u0060 and read-only \u0060ProvisioningState\u0060 to record data models. ### Other Changes - Migrated the library generation from AutoRest to TypeSpec.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "96a21dd4cce2cc94eacec43133f30ccf44a2930425cd57aaa6dcee581b41b29b",
-    "title": "Resources for the SQL AI Developer",
-    "url": "https://devblogs.microsoft.com/azure-sql/dp-800-sql-ai-certification/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-11T22:48:44+00:00",
-    "summary": "I see three agentic stories shaping SQL\u2019s future. Here\u2019s how DP-800 connects the pieces and helps you build the skills to put SQL\u2019s AI capabilities to work. The post Resources for the SQL AI Developer appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "f3f53ef63df395cce8f6906f3e801613ed14253d92ec190e07e3e21db227112a",
-    "title": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/",
-    "source": "security",
-    "publishedAt": "2026-11-11T19:49:57+00:00",
-    "summary": "Threat actors are deploying GSocket on compromised Linux servers to keep encrypted remote access after the original vulnerability is patched. Learn how to detect, investigate, and remediate this activity. The post The global socket: how threat actors are weaponizing GSocket for stealthy C2 appeared first on Microsoft Security Blog .",
-    "categories": [
-      "security-identity"
-    ]
-  },
-  {
-    "id": "f77a72c61c5a06abc9d595a0c217fc493a744e7db9b6b5a4cd974ee22c751c3e",
-    "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
-    "url": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/",
-    "source": "foundry",
-    "publishedAt": "2026-11-11T18:24:28+00:00",
-    "summary": "Azure Content Understanding now supports the GPT-5.6, GPT-6, and GPT-6.1 model families, giving you more choices for document, text, speech, and video workflows. This adds to the existing set of supported models like the GPT-5 series. To help customers understand how to use this expanded set of options, we\u2019re updating our model recommendations and sharing [\u2026] The post Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "2cd7f46f2ac9c70dab8d6a78882bfcb3f72e373f695402be3403c80485945d96",
-    "title": "[In preview] Public Preview: Rate limit grouping for Azure Front Door Premium WAF",
-    "url": "https://azure.microsoft.com/updates?id=580155",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-11T18:18:27+00:00",
-    "summary": "Announcing the public preview of rate limit grouping for Azure Web Application Firewall (WAF) on Azure Front Door Premium. By default, a rate limit rule counts requests separately for each client IP address. Distributed attacks get around this by spreadin",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "e227c49a149adfd016a52a1e90ed55ebfa196bbbefd32c4c25877cfc7612977a",
-    "title": "Bring Your Own Model is now generally available in Visual Studio",
-    "url": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
-    "source": "visualstudio",
-    "publishedAt": "2026-11-11T17:00:48+00:00",
-    "summary": "Whether your team hosts its own AI models, you have an API key from a model provider, or you want to experiment with a model running on your machine, Bring Your Own Model (BYOM) lets you use those models without leaving Visual Studio. BYOM is now generally available in Visual Studio 18.12. Since the August [\u2026] The post Bring Your Own Model is now generally available in Visual Studio appeared first on Visual Studio Blog .",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "37d27702f36416e0f5785579c7ec0f25f5dc812e3c36b333653624cf78bc9797",
-    "title": "Lessons from 59 Linux Kernel Bug Reports",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/",
-    "source": "security",
-    "publishedAt": "2026-11-11T16:55:00+00:00",
-    "summary": "Microsoft FORGE Lab researchers used codename MDASH to investigate Linux kernel vulnerabilities, resulting in 59 upstream bug reports, 33 assigned CVEs, and 38 merged fixes. The research includes eight demonstrated local root privilege-escalation exploits and examines the challenges of turning AI-generated findings into validated vulnerabilities and upstream fixes. The post Lessons from 59 Linux Kernel Bug Reports appeared first on Microsoft Security Blog .",
-    "categories": [
-      "ai-agents",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "bbcce8b284c7c5adb13c99157328dd1334b91f2764cfb6e8086df8639c66903a",
-    "title": "Shipping giant Maersk probes \u0027IT security incident,\u0027 data theft",
-    "url": "https://www.theregister.com/security/2026/11/11/shipping-giant-maersk-probes-it-security-incident-data-theft/5309096",
-    "source": "register",
-    "publishedAt": "2026-11-11T12:05:34+00:00",
-    "summary": "Says it \u0027strongly\u0027 suspects attack limited to legacy system, and that nothing sensitive is at risk",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "4015af824b0a40dda22702d3ba7f237854bb4d1c1bd364f8df4baeb6409d9825",
-    "title": "What\u2019s new across Microsoft SQL in 2026 so far: the PASS Summit West roundup",
-    "url": "https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-in-2026-so-far-the-pass-summit-west-roundup/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-11T11:48:48+00:00",
-    "summary": "[almost] A year of building on Microsoft SQL \u2013 2026 I\u2019m back with a really long and exhaustive list of updates across Microsoft SQL in 2026. This time I\u2019m tuning in from PASS Summit West, and I actually did this blog as a session with other members from the Microsoft SQL team. I\u2019ll put a [\u2026] The post What\u2019s new across Microsoft SQL in 2026 so far: the PASS Summit West roundup appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "ca248e99183dbbe18820ae852d0da16c8f1460bd9a9d72b595853c579f475c0d",
-    "title": "Google gooses Python AI performance by... removing Python",
-    "url": "https://www.theregister.com/devops/2026/11/11/google-gooses-python-ai-performance-by-removing-python/5308995",
-    "source": "register",
-    "publishedAt": "2026-11-11T11:30:00+00:00",
-    "summary": "Newly open sourced XSE handles six million queries a second across services including Search, Ads, and YouTube Shorts",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "d1093c856246e4097d69a3f961f2aea47fa5604aadaec7eb2460c4ce959d893d",
-    "title": "Azure.ResourceManager.Monitor_1.4.0-beta.6",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Monitor_1.4.0-beta.6",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-11T10:38:57+00:00",
-    "summary": "## 1.4.0-beta.6 (2026-11-10) ### Features Added - Added managed identity support to autoscale settings. - Added tenant action group management and test notification operations. ### Breaking Changes - VM Insights onboarding status JSON now uses generated serialization for the required \u0060resourceId\u0060, \u0060onboardingStatus\u0060, and \u0060dataStatus\u0060 fields instead of the legacy omission and null-tolerant customization. ### Bugs Fixed - Restored generated diagnostic setting operations, model serialization, and model factory support instead of throwing compatibility stubs.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "98cdae1f7442dea17c20417a683385b559e2c73195b6a1bd36ff2fc52f4ae40a",
-    "title": "AMD: Where we\u0027re going we don\u0027t need (as much) DRAM",
-    "url": "https://www.theregister.com/systems/2026/11/11/amd-where-were-going-we-dont-need-as-much-dram/5308953",
-    "source": "register",
-    "publishedAt": "2026-11-11T09:59:00+00:00",
-    "summary": "The House of Zen\u0027s Mext team promises smarter SWAP through the power of, you\u0027ll never guess: AI",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "26c159af1b945c2cb3963ff9b7343493dccb0df6ae19a756adfa5e5d45747841",
-    "title": "OpenAI builds a kill switch for its research models",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/11/openai-builds-a-kill-switch-for-its-research-models/5309006",
-    "source": "register",
-    "publishedAt": "2026-11-11T05:20:56+00:00",
-    "summary": "How much damage can a rogue agent do in 35 seconds? Asking cos that\u2019s how long it might take to shut one down",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "cc701acf5ec3158c32da164269fcd4a2faf2d10056b46e9cce71e26f358e4496",
-    "title": "Australia may make knowingly selling unsafe AI a crime",
-    "url": "https://www.theregister.com/public-sector/2026/11/11/australia-may-make-knowingly-selling-unsafe-ai-a-crime/5308999",
-    "source": "register",
-    "publishedAt": "2026-11-11T02:14:13+00:00",
-    "summary": "New regulator will require modelmakers to test and allow inspection, but not much more",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "e2794719e28f800af5619888d9142da7117db54c5a74c63589ecee4e2239a221",
-    "title": "Azure.Data.AI_1.0.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Data.AI_1.0.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-11T02:11:35+00:00",
-    "summary": "## 1.0.0 (2026-11-10) ### Features Added - First stable release of the Azure.Data.AI client library for semantic reranking. - Supports the generally available service API version \u00602026-10-30\u0060. ### Breaking Changes - Renamed \u0060SemanticRerankingInferenceContent\u0060 to \u0060SemanticRerankingContent\u0060, \u0060SemanticRerankingInferenceResult\u0060 to \u0060SemanticRerankingResult\u0060, and \u0060SemanticRerankingMetaResult\u0060 to \u0060SemanticRerankingMetadata\u0060, including the corresponding model factory methods. - Renamed the result\u0027s \u0060Meta\u0060 property to \u0060Metadata\u0060; the JSON property remains \u0060meta\u0060. - Changed \u0060TargetPaths\u0060 from a settable string to an \u0060IList \u0060 collection with an API contract limit of 100 paths.",
     "categories": [
       "ai-agents",
       "azure",

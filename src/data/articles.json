@@ -1,5 +1,18 @@
 [
   {
+    "id": "970476f87a55998ee016c721de8572c1c4b11e42970c43f49743e703c8ba27a3",
+    "title": "Microsoft has broken its own cloud again \u2013 this Azure storage, and a dozen downstream services",
+    "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-azure-storage-and-a-dozen-downstream-services/5316267",
+    "source": "register",
+    "publishedAt": "2026-12-13T22:22:10+00:00",
+    "summary": "Looks like a bad update is the cause rather than an AI-powered cyberattack",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "general-technology"
+    ]
+  },
+  {
     "id": "a8f80b84465a8b236d363e1b6304a062f6a695a563e6da465d338b8d01e95d08",
     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -7095,125 +7108,6 @@
     "summary": "EF 11 stops joining reference navigations in the collection statements of a split query, and it drops their keys from ORDER BY.",
     "categories": [
       "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "36ece2aa75663d3a92349a94867bdc56bd19f43a7f173b953d54b16f15037d26",
-    "title": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
-    "source": "security",
-    "publishedAt": "2026-11-13T21:31:44+00:00",
-    "summary": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog .",
-    "categories": [
-      "security-identity"
-    ]
-  },
-  {
-    "id": "1779e3b0ec0f17c1d89fd487726ed4b458fb8008e535d64ec7a1ac0b66af1614",
-    "title": "Chinese AI labs are training models on Nvidia\u0027s Blackwell despite export controls, says ex-OpenAI engineer",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/13/chinese-ai-labs-are-training-models-on-nvidias-blackwell-despite-export-controls-says-ex-openai-engineer/5309891",
-    "source": "register",
-    "publishedAt": "2026-11-13T21:16:22+00:00",
-    "summary": "Forensic report finds Blackwell\u0027s fingerprint in DeepSeek, Moonshot AI, MiniMax and Ant Group models",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "9b8800b6b3791c6e9af180e9580ede08b006e65e5e76517ca30c61587fb6cdcf",
-    "title": "This year\u2019s bug count just passed 100K",
-    "url": "https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882",
-    "source": "register",
-    "publishedAt": "2026-11-13T20:52:17+00:00",
-    "summary": "\u2018We don\u2019t have a security problem anymore. We have a data problem now\u2019",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "d7f6a75692323f2013fa80a948121dd62b8d3426caebf80d6e87e11271e70d4b",
-    "title": "Meatbags suck at spotting lying LLMs, so let AI narc on itself",
-    "url": "https://www.theregister.com/offbeat/2026/11/13/meatbags-suck-at-spotting-lying-llms-so-let-ai-narc-on-itself/5309876",
-    "source": "register",
-    "publishedAt": "2026-11-13T20:27:31+00:00",
-    "summary": "What, you didn\u0027t actually want to fact-check it yourself, did you?",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "e092ae5dec1023b2809d9c21f13ef5dc6e5d7a5b4d672ddc338c103db7963418",
-    "title": "Retirement: Azure Data Share will be retired on November 12, 2029",
-    "url": "https://azure.microsoft.com/updates?id=578818",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-13T19:54:45+00:00",
-    "summary": "Azure Data Share will retire on November 12, 2029. Before that date, transition your data sharing workloads to Microsoft Fabric, which offers External data sharing, Cross tenant delegated shortcuts and IQ share or an appropriate data-source-specific shari",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "354c3234708920a06e6a1bde07595a554b780d541cde91709650f72bd4f163a2",
-    "title": "Mozilla leaves Solo website owners to go it alone as hosting shuts down",
-    "url": "https://www.theregister.com/software/2026/11/13/mozilla-leaves-solo-website-owners-to-go-it-alone-as-hosting-shuts-down/5309632",
-    "source": "register",
-    "publishedAt": "2026-11-13T16:59:00+00:00",
-    "summary": "If you have one of these AI-generated homepages, you\u0027d better download and save it quick",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "eea2f0bc6d0e4bcd39d82147cb54e63d2bc062de2f752d272af65d8419704ded",
-    "title": "Most affairs don\u0027t matter except to the people involved. Ex-Nvidia CEO Jensen\u0027s blunder will rock the world",
-    "url": "https://www.theregister.com/columnists/2026/11/13/most-affairs-dont-matter-except-to-the-people-involved-ex-nvidia-ceo-jensens-blunder-will-rock-the-world/5309649",
-    "source": "register",
-    "publishedAt": "2026-11-13T14:45:00+00:00",
-    "summary": "In the aftermath of Jensen Huang\u0027s resignation, not only may the AI bubble pop, but the world economy is in some peril",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "37546013343a593e05632498a930bb636a02e9b827a57436d438c87a666e3f4d",
-    "title": "BOFH: The best way to stop an idea spreading is a controlled burn",
-    "url": "https://www.theregister.com/bofh/2026/11/13/bofh-the-best-way-to-stop-an-idea-spreading-is-a-controlled-burn/5309292",
-    "source": "register",
-    "publishedAt": "2026-11-13T11:45:00+00:00",
-    "summary": "The Boss mentions \u0027AI security,\u0027 triggering an entirely proportionate incident response",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "cc868e3ee4201aef720133a65a0526724e7ed9946314c7585cb53f3f14c63ab7",
-    "title": "python-1.26.0",
-    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0",
-    "source": "agent-framework",
-    "publishedAt": "2026-11-13T08:28:16+00:00",
-    "summary": "### Added - **agent-framework-core**: Expose \u0060loop_return_final_only\u0060 on \u0060create_harness_agent()\u0060 so non-streaming callers can request only the final loop response without changing the existing default or streaming behavior ([#10214](https://github.com/microsoft/agent-framework/pull/10214)) - **agent-framework-core**: Add the optional experimental \u0060SecureAgentConfig.message_labeler\u0060 callback for application-owned classification of context-provider messages ([#9876](https://github.com/microsoft/agent-framework/pull/9876)) - **agent-framework-github-copilot**: Support Pydantic models and JSON Schema mappings through \u0060response_format\u0060, including parsed response values in streaming and non-streaming runs ([#9810](https://github.com/microsoft/agent-framework/pull/9810)) - **samples**: Add task-scoped authority middleware guidance and an executable example ([#10215](https://github.com/microsoft/agent-framework/pull/10215)) ### Changed - **agent-framework-github-copilot**: [BREAKING] Require ",
-    "categories": [
-      "ai-agents"
-    ]
-  },
-  {
-    "id": "5b78bf9803f8fd919df202399f365cea618c2bb85d02c8c4f81a9d0e550eb431",
-    "title": "Azure.AI.Extensions.OpenAI_3.0.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Extensions.OpenAI_3.0.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-13T00:20:39+00:00",
-    "summary": "## 3.0.0 (2026-11-12) ### Breaking Changes - Removed the synchronous \u0060ProjectResponsesClient.CreateResponseStreaming\u0060 overloads. Use \u0060CreateResponseStreamingAsync\u0060 and asynchronous enumeration. - \u0060ProjectResponsesClient.CreateResponseStreamingAsync\u0060 overloads now return \u0060Task \u003E\u0060 instead of \u0060AsyncCollectionResult \u0060. Await stream creation before enumerating updates. - The \u0060ProjectConversationsClient\u0060 constructor now accepts \u0060ConversationClientOptions\u0060 instead of \u0060OpenAIClientOptions\u0060. - \u0060ProjectResponsesClient.GetResponseStreamingAsync\u0060 now yields strongly typed response items. - \u0060ProjectResponsesClient\u0060\u0027s experimental diagnostic changed from \u0060OPENAI001\u0060 to \u0060AAIP002\u0060. ### Other Changes - Updated the \u0060OpenAI\u0060 package dependency to \u00602.15.0\u0060. See the [OpenAI 2.15.0 release notes](https://github.com/openai/openai-dotnet/blob/OpenAI_2.15.0/CHANGELOG.md#2150-2026-11-04) for the upstream breaking changes to experimental APIs, including the async-only streaming methods that \u0060ProjectResponsesClie",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
     ]
   }
 ]

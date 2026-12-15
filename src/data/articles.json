@@ -1,5 +1,226 @@
 [
   {
+    "id": "baa677a865cec7b42c8a2888893013f377571602b9a52c492420f9e6854798dc",
+    "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+    "source": "register",
+    "publishedAt": "2026-12-15T00:02:29+00:00",
+    "summary": "We\u0027ll stream your screen to our AI model and operate your computer for you",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "961eef3106bf4ccfd7d4381fb29f4b785470aba48cb3226f854b7af60ed96852",
+    "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+    "source": "register",
+    "publishedAt": "2026-12-14T22:02:00+00:00",
+    "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "89471437508f09eab846aeccb353d5efbbfcaa24bd3d9584f5a3f41d91659ac1",
+    "title": "Hostile AI agents are like teenage boys \u2013 easily distracted by a video game",
+    "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+    "source": "register",
+    "publishedAt": "2026-12-14T20:36:27+00:00",
+    "summary": "The play\u0027s the thing, wherein we\u0027ll catch the model thinking",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "dbe3e58ab6846be2558ece52d0dd7f86d5b7114c5b20ac252a4aafdd6521b404",
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "source": "security",
+    "publishedAt": "2026-12-14T18:45:07+00:00",
+    "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "4933b5b605dcfa5f043bd40b0c7a48abf78e74f2fe64355214ea0eefe5466e50",
+    "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+    "url": "https://azure.microsoft.com/updates?id=580100",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-14T18:39:50+00:00",
+    "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "4e1577e923db6e0602c7fc6e4574def002e1255d363d46a3f636f4913c133deb",
+    "title": "System.ClientModel_1.17.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/System.ClientModel_1.17.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-14T18:30:17+00:00",
+    "summary": "## 1.17.1 (2026-12-14) ### Other Changes - Upgraded \u0060System.Text.Json\u0060 package dependency to 10.0.16 for security fix ([#65582](https://github.com/Azure/azure-sdk-for-net/pull/65582)).",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "efd3e63efe69892b2623b89ca98e821ffdbd303483bcc09d271ddfd12ae4d870",
+    "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+    "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
+    "source": "register",
+    "publishedAt": "2026-12-14T18:10:00+00:00",
+    "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "b5ca9b4d9e0eb2699d16c8976bc082e9d372a431cdfa4893f966b80f905efa49",
+    "title": "Azure.ResourceManager.ResourceHealth_1.2.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ResourceHealth_1.2.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-14T16:44:45+00:00",
+    "summary": "## 1.2.0-beta.1 (2026-12-14) ### Features Added - Added support for API version \u00602026-07-01\u0060 and Advisor recommendation operation links on Resource Health events. ### Breaking Changes - Some positional-prefix calls to \u0060ArmResourceHealthModelFactory.ResourceHealthEventData\u0060 from version \u00601.1.0\u0060 require named arguments because \u0060advisorRecommendations\u0060 now precedes \u0060eventSource\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "b99adbee54c8afab53e9ffcca3957573327a679f6d1830beeba1319bf84a8038",
+    "title": "There\u2019s a swarm of agents at work in your enterprise \u2014 who they are and what are they doing?",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
+    "source": "register",
+    "publishedAt": "2026-12-14T16:00:00+00:00",
+    "summary": "SPONSORED FEATURE: Agentic AI sprawl is the new threa",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "0c426a0648776f235ec13719fc048839edbb2a30d19debb4ba61e1f5985e6602",
+    "title": "Microsoft\u0027s NemesIIS nightmare deepens as ransomware crews pile in",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+    "source": "register",
+    "publishedAt": "2026-12-14T14:31:00+00:00",
+    "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+    "categories": [
+      "dotnet-csharp",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "9712a237c2528d8cf0a863f62b606cce03544336cb86b7da4a795e157938de20",
+    "title": "Testing ASP.NET Core and Blazor apps in a headless browser written in .NET",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-testing-asp-net-core-and-blazor-apps-in-a-dotnet-b.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-14T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.AspNetCore.Testing. This package, under MIT license, allows you to test Blazor components and ASP.NET Core applications in a browser engine written in .NET: render the pages in memory, click and type like a user, and compare the DOM, the accessibility tree, and screenshots with the expected ones. There are usually two ways to test a web UI in .NET. A component testing\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "fe5c5e3930d6ec3b67c936f3cc0c74c78c872d046c7cc3ffd6ae6032d8aae256",
+    "title": "Travelodge checks in with customers after booking system breach",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+    "source": "register",
+    "publishedAt": "2026-12-14T10:15:00+00:00",
+    "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn \u0027fessed up to security snafu",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "5a4c663087114349fb6a1bb6878b444e5bfbd5c833e5f84fd726b9f447f84111",
+    "title": "Custom AI chips could teach Broadcom\u0027s customers to cut it out",
+    "url": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+    "source": "register",
+    "publishedAt": "2026-12-14T09:31:00+00:00",
+    "summary": "AI does Apple better than Apple does AI",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "dcad627e740f9a4c16b2753d3e720614a38ea0450025235d7bcaca91e1fab3d0",
+    "title": "Azure.ResourceManager.NetApp_1.21.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.21.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-14T07:07:06+00:00",
+    "summary": "## 1.21.0 (2026-12-24) ### Features Added - Upgraded to Microsoft.NetApp API version 2026-10-01.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "1691c8ba316f9a593695b245628214224774e6f6145a77ab85f39fe0c1e2ae45",
+    "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+    "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+    "source": "register",
+    "publishedAt": "2026-12-14T06:29:00+00:00",
+    "summary": "Microsoft\u0027s shabby security and a manager\u2019s outsized ego added up to an irresistible opportunity",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "820626d3de61297c48ccfc4787a39c773a78f131a4e4db22b2573bab451f6188",
+    "title": "Azure.ResourceManager.AppNetwork_1.0.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AppNetwork_1.0.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-14T06:20:54+00:00",
+    "summary": "## 1.0.0 (2026-12-08) ### Features Added - First generally available (GA) release of \u0060Azure.ResourceManager.AppNetwork\u0060. - Updated the default \u0060Microsoft.AppLink\u0060 API version from \u00602026-08-01-preview\u0060 to \u00602026-11-01\u0060. - Added the \u0060ControlPlaneFqdn\u0060 property to \u0060AppLinkConnectivityProfile\u0060 and the corresponding optional \u0060controlPlaneFqdn\u0060 parameter to \u0060ArmAppNetworkModelFactory.AppLinkConnectivityProfile\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "3ff53a9f70a6d72f0ec909e8fd34ebde06b0d7efa7d8ec1ad64d0bea561a5ffa",
+    "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+    "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+    "source": "register",
+    "publishedAt": "2026-12-14T06:12:56+00:00",
+    "summary": "Warns we\u2019re now in \u2018a world where even large, for-profit companies are struggling to compete with tech giants for hardware\u2019",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "4293f371b708f6d108b3a5a53a8214fdf3385ffd3375fcbb05f902bcfb433bea",
+    "title": "Australian supermarket Woolworths using \u2018manual procedures\u2019 to get food into stores after cyberattacks",
+    "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+    "source": "register",
+    "publishedAt": "2026-12-14T01:08:39+00:00",
+    "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "970476f87a55998ee016c721de8572c1c4b11e42970c43f49743e703c8ba27a3",
     "title": "Microsoft has broken its own cloud again \u2013 this Azure storage, and a dozen downstream services",
     "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-azure-storage-and-a-dozen-downstream-services/5316267",
@@ -7084,30 +7305,6 @@
       "ai-agents",
       "azure",
       "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "680b26bf94c533c4c9383022026b3add123718ab49985119241d2cb0811a73ad",
-    "title": "Azure.Data.AI_1.1.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Data.AI_1.1.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-14T02:39:16+00:00",
-    "summary": "## 1.1.0-beta.1 (2026-11-13) ### Features Added - Added multimodal embedding operations for text, queries, and document images, with dense, multi-vector, and combined results. - Added inline and link delivery, output encoding and numeric precision selection, and embedding usage and warnings. - Added flattened \u0060GetEmbeddings\u0060 and \u0060GetEmbeddingsAsync\u0060 methods; callers pass request settings directly rather than creating a request options object. - Added .NET overloads that accept anonymous objects or dictionaries as embedding inputs and return typed results, without requiring \u0060EmbeddingInput\u0060 instances. Omitted input kinds default to text; PascalCase members and SDK content kinds are supported, and unknown or duplicate properties are rejected. - Added generic embedding result and usage models, with specialized multimodal implementations. ### Breaking Changes - The default service API version is now \u00602026-11-01-preview\u0060. Select \u0060InferenceClientOptions.ServiceVersion.V2026_10_30\u0060 explicitly",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "622a2de020d20261e1d1866804ba61a5d65bd35a3905b243efc6696c2128a0bf",
-    "title": "EF 11 Drops a Redundant Join From Split Queries",
-    "url": "https://milanjovanovic.tech/blog/ef-core-11-split-query-redundant-join",
-    "source": "milan",
-    "publishedAt": "2026-11-14T00:00:00+00:00",
-    "summary": "EF 11 stops joining reference navigations in the collection statements of a split query, and it drops their keys from ORDER BY.",
-    "categories": [
-      "dotnet-ecosystem"
     ]
   }
 ]

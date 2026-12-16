@@ -1,5 +1,350 @@
 [
   {
+    "id": "15265a6b13bc40b209a6497194f5fa6514c123ba7c3107d5aac5bdd71fd9e82b",
+    "title": "Azure.ResourceManager.Windows365.ServiceConnector_1.0.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Windows365.ServiceConnector_1.0.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T21:25:12+00:00",
+    "summary": "## 1.0.0-beta.1 (2026-12-11) ### Features Added - Initial preview release of the \u0060Azure.ResourceManager.Windows365.ServiceConnector\u0060 management library targeting API version \u00602026-11-01-preview\u0060 for managing Windows 365 service connector resources.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "f265d5944acabd67cf60709b45f46477fd4724e91e0418ae5ba6335a8193ed9e",
+    "title": "I spy with my little AI",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+    "source": "register",
+    "publishedAt": "2026-12-15T21:08:31+00:00",
+    "summary": "Bots are faster and cheaper than private investigators",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "f32c7b6955490caa4b3e8178fad75523c7843011c00aa8e48f16148ba2cd7d29",
+    "title": "Azure.Core_1.65.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Core_1.65.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T20:17:38+00:00",
+    "summary": "## 1.65.1 (2026-12-15) ### Other Changes - Upgraded \u0060System.Text.Json\u0060 package dependency to 10.0.16 for security fix ([#65582](https://github.com/Azure/azure-sdk-for-net/pull/65582)). - Upgraded \u0060System.ClientModel\u0060 package dependency to 1.17.1.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "7e856d906fa21826972a66112e201185e12546a1448efef4e8821a4f57238e6c",
+    "title": "v0.50.24",
+    "url": "https://github.com/Azure/bicep/releases/tag/v0.50.24",
+    "source": "bicep",
+    "publishedAt": "2026-12-15T20:17:23+00:00",
+    "summary": "## Highlights ### \u0060bicep doc generate\u0060 is now GA (#20631) The \u0060bicep doc generate\u0060 command has graduated from experimental to GA, rendering Markdown documentation for Bicep modules using customizable [Scriban](https://github.com/scriban/scriban) templates. The previous \u0060bicep docs\u0060 command remains as a compatibility alias with a deprecation warning. \u0060\u0060\u0060shell # Generate README.md beside a module bicep doc generate ./main.bicep # Generate documentation for all matched modules bicep doc generate --pattern \u0027./modules/**/main.bicep\u0027 # Render to stdout bicep doc generate ./main.bicep --stdout \u0060\u0060\u0060 See the [documentation guide](https://github.com/Azure/bicep/blob/main/docs/docs-commands.md) for configuration options and custom templates. ### Bicep Playground: Language Server, multi-file tabs, and interactive console (#20648, #20629, #20547) - **Full Bicep Language Server via Monaco LSP** (#20648): The [Bicep Playground](https://azure.github.io/bicep/) now runs the full Bicep language server in",
+    "categories": [
+      "azure",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "910b842252b2a37dd290879309feddbc81ffe2bfdfbb7ebec8c1514451d3a7fb",
+    "title": "python-1.28.0",
+    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0",
+    "source": "agent-framework",
+    "publishedAt": "2026-12-15T19:38:35+00:00",
+    "summary": "### Added - **agent-framework-foundry**, **agent-framework-foundry-hosting-a2a**: Use \u0060FoundryToolbox\u0060 without installing a protocol host. Install the optional A2A package to serve agents and workflows over A2A ([#10759](https://github.com/microsoft/agent-framework/pull/10759)). - **agent-framework-openai**: Preserve native file-search and web-search history for replay with the Responses API ([#10260](https://github.com/microsoft/agent-framework/pull/10260)). Stateless replay now rejects search history that lacks its associated encrypted reasoning instead of silently dropping the call. Preserve \u0060Content.protected_data\u0060, use service-side continuation, or omit the complete reasoning and tool-call group. ### Changed - **agent-framework**, **agent-framework-core**, **agent-framework-foundry-hosting**, **agent-framework-foundry-hosting-responses**, **agent-framework-foundry-hosting-invocations**: [BREAKING] Split the Foundry hosting release candidate into shared infrastructure and protocol-",
+    "categories": [
+      "ai-agents"
+    ]
+  },
+  {
+    "id": "ff54bb598a14b0133036aef9970f1ca1281a75ea6c1cc531e9ca4038a3f5d2eb",
+    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+    "source": "security",
+    "publishedAt": "2026-12-15T19:15:00+00:00",
+    "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "3fc72f70c656e46b28ba202e961df9c0820da00f60af98357d2bc4754358de6a",
+    "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+    "url": "https://azure.microsoft.com/updates?id=583252",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-15T19:03:39+00:00",
+    "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn more.",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "1176cc49b46c76b90b832fcece996733269509e97ac08aed4c29db406b5b5d84",
+    "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+    "source": "register",
+    "publishedAt": "2026-12-15T18:38:00+00:00",
+    "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "239a45312e9c6d090d0466e75c301f983c56812ff4aad88cb45fe8869314f49d",
+    "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+    "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+    "source": "dotnet-blog",
+    "publishedAt": "2026-12-15T18:05:00+00:00",
+    "summary": "Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider. The post Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET appeared first on .NET Blog .",
+    "categories": [
+      "ai-agents",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "95a7c3832aa5729fe63fc0bf772e10bf7758271b4abe1c2da133b0f441527af7",
+    "title": "Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs",
+    "url": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/",
+    "source": "aspire-blog",
+    "publishedAt": "2026-12-15T18:05:00+00:00",
+    "summary": "Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client secrets or hard-coded redirect URIs. The post Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs appeared first on Aspire Blog .",
+    "categories": [
+      "azure",
+      "dotnet-ecosystem",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "319db5feec3109fb7d62e762caff85abf04a2c023a6776648b80dcbd2cc8a6c4",
+    "title": "CI/CD for prompt agents in Microsoft Foundry",
+    "url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+    "source": "foundry",
+    "publishedAt": "2026-12-15T17:00:08+00:00",
+    "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live. The post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "fdd37d46002e62756085e908cd49255fba4ac4b772a948bf1ebf67a4f2d8dfe4",
+    "title": "Windows 11 throws a TPM tantrum after November update",
+    "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
+    "source": "register",
+    "publishedAt": "2026-12-15T16:28:00+00:00",
+    "summary": "Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "adf827a87e20b00c9dcecfc48ed906969cff3396729f4a84afa455f0e6e84232",
+    "title": "AI agents: be prepared to fail",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
+    "source": "register",
+    "publishedAt": "2026-12-15T16:00:00+00:00",
+    "summary": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "e1430ad15c8a9c939c943a2fd7a650cf0bffc59e934d56657d9524441805017a",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-15T16:00:00+00:00",
+    "summary": "In a new analysis with Microsoft\u0027s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "786a994ff2a6c240378badb6218690c70d648d7d0d8f858764af362e70f0be86",
+    "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+    "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+    "source": "register",
+    "publishedAt": "2026-12-15T14:07:00+00:00",
+    "summary": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "6d5cb748d486db4135d51d8101f0cb25178757aade3aecc7eeb8aae535e46e13",
+    "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+    "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+    "source": "register",
+    "publishedAt": "2026-12-15T13:29:00+00:00",
+    "summary": "Zuckercorp faces hefty fines if it keeps competitors locked out",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "d56595f446cf5ad06b3d405c6555332de3e0a9fac5c20e0562a536612000dc03",
+    "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+    "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+    "source": "register",
+    "publishedAt": "2026-12-15T12:45:00+00:00",
+    "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "fd221ce60c8ad6883e434e88b899d3beacd76033d48fa970b671e01445575151",
+    "title": "Sanitizing untrusted HTML",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-sanitizing-untrusted-html.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-15T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.Framework.HtmlSanitizer. This package, under MIT license, allows you to remove the dangerous parts of an HTML fragment you did not write, such as scripts, event handlers, and javascript: URLs, while keeping its formatting. As soon as you show HTML written by someone else in your pages, you are exposed to cross-site scripting (XSS): a \u003Cscript\u003E element or an onerror\u2026",
+    "categories": [
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "d93c4779f9f5bbc40a192dd903ce2e4dfb88345ad31262bd5e5ea81ccbe2e76e",
+    "title": "Azure.ResourceManager.DataProtectionBackup_1.11.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DataProtectionBackup_1.11.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T09:55:39+00:00",
+    "summary": "## 1.11.0-beta.1 (2026-12-14) ### Features Added - Added cross-tenant vault mapping and restore operations for API version \u00602026-08-31-preview\u0060. ### Other Changes - Upgraded the default service API version from \u00602026-07-01\u0060 to \u00602026-08-31-preview\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "7f0f1f8c74f3ada35581182a26d855cf5565b47c8a3c26c76bd16a601ef00380",
+    "title": "Azure.ResourceManager.Confluent_1.3.0-beta.3",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Confluent_1.3.0-beta.3",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T09:50:19+00:00",
+    "summary": "## 1.3.0-beta.3 (2026-12-14) ### Features Added - Upgraded the service API version to \u00602026-10-21-preview\u0060. - Added Confluent monitor resources and tag rules for selecting Azure logs sent to Confluent. ### Bugs Fixed - Restored JSON serialization and deserialization for the backward-compatible \u0060SCClusterRecord\u0060 and \u0060SCEnvironmentRecord\u0060 models. ### Other Changes - Updated preview connector model names from \u00601.3.0-beta.2\u0060 with Confluent-specific names. - Updated preview \u0060ActivateSaaSParameterContent.SaasGuid\u0060 (and its constructor and model factory parameters) from \u0060string\u0060 to \u0060Guid\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "3fca67275340c9623f1d4460fe8f8537b5cf316e5b513c5a3153e8efad1836a1",
+    "title": "AJ Bell admits intruder accessed customer account information",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+    "source": "register",
+    "publishedAt": "2026-12-15T09:28:00+00:00",
+    "summary": "Another British investment platform falls victim to a security breach in less than a week",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "00ee839d91da7a70396d5ba93f810670fab54c252fdcc24ffa206cd25d43a67f",
+    "title": "Azure.ResourceManager.Compute.WorkloadManager_1.0.0-beta.2",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Compute.WorkloadManager_1.0.0-beta.2",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T08:12:33+00:00",
+    "summary": "## 1.0.0-beta.2 (2026-12-10) ### Features Added - Added system-assigned managed identity support to \u0060WorkloadSpaceData\u0060 and \u0060WorkloadSpacePatch\u0060 through \u0060Azure.ResourceManager.Models.ManagedServiceIdentity\u0060. Supported identity types are \u0060ManagedServiceIdentityType.SystemAssigned\u0060 and \u0060ManagedServiceIdentityType.None\u0060 (leave \u0060UserAssignedIdentities\u0060 unset). - Added workload space readiness and aggregate dependency status through \u0060WorkloadSpaceProperties.State\u0060 and \u0060WorkloadSpaceProperties.OperationStatus\u0060, including runtime binding, runtime link, and capability dependency status. - Added runtime readiness (\u0060RuntimeState\u0060) and ownership (\u0060RuntimeOwnership\u0060) status, capability readiness (\u0060WorkloadCapabilityState\u0060) and diagnostic messages, and the \u0060RuntimeEgressMode.ServiceManaged\u0060 option. - Added \u0060RuntimeLinkProperties.SubnetResourceId\u0060 to configure a dedicated managed virtual node pool subnet for runtime links. - Added the \u0060WorkloadCapabilityKind.PodSnapshotRestore\u0060 capability and capabi",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "ceef57e4a81fef95c5b3ca261343718f8219058e4af195c999bf1e5c71ad5e50",
+    "title": "Azure.ResourceManager.Compute_1.19.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Compute_1.19.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T08:12:26+00:00",
+    "summary": "## 1.19.1 (2026-12-08) ### Other Changes - Clarified that VM Agent platform updates are managed by the platform, cannot be modified through the API, and are planned for deprecation. - Added optional default parameter values to \u0060ArmComputeModelFactory\u0060 methods.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "ce3357c1b3b00e5a037121fb926b1da24448617c7079d5a2fda30c9bc3786f92",
+    "title": "Azure.ResourceManager.ManagedNetworkFabric_1.3.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ManagedNetworkFabric_1.3.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T04:39:09+00:00",
+    "summary": "## 1.3.0-beta.1 (2026-12-14) ### Features Added - Upgraded the Managed Network Fabric management plane API version to \u00602026-01-15-preview\u0060. - Added support for newly introduced \u00602026-01-15-preview\u0060 resources, models, and operations, including \u0060PhysicalNetworkFabric\u0060 resources, device upgrade and post-upgrade profiles, operational states, and refresh configuration options. ### Other Changes - Regenerated the library and updated compatibility customizations for \u00602026-01-15-preview\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "9f9e628cad96a1dc47b37a0d09b6f4db7ca6b6c30c3ad9cedb832630213c6e85",
+    "title": "Azure.Template_1.0.3-beta.7182005",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7182005",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T04:15:02+00:00",
+    "summary": "## 1.0.3-beta.7182005 (2026-12-15) ### Features Added - Added \u0060WidgetAnalyticsClientSettings\u0060 to support creating a \u0060WidgetAnalyticsClient\u0060 from \u0060IConfiguration\u0060, including configuration-based credential resolution and dependency injection registration.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "16e8b13ae7b9f2308abf29fee9a6df982ea784e36a2f3cba0e8dcbb23b0c1e1c",
+    "title": "Azure.ResourceManager.NetworkCloud_1.5.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetworkCloud_1.5.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-15T04:14:06+00:00",
+    "summary": "## 1.5.0-beta.1 (2026-12-14) ### Features Added - Added support for API version \u00602026-08-01-preview\u0060. - Added secret archive provider configuration models for CyberArk, HashiCorp Vault, and OpenBao, along with encryption public key support. - Added cluster manager rollout ring configuration. - Added the cluster edge management service CA certificate and the \u0060EdgeManagement\u0060 access bridge name. ### Other Changes - Upgraded dependent Azure.Core to 1.65.0.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "c01b3605040b1ba23469dfb51c481fe46c29e1527062c537d081dde8b24139ea",
+    "title": "Cloudflare says the world doesn\u2019t have enough CPUs to run agents, so it wants to use yours",
+    "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+    "source": "register",
+    "publishedAt": "2026-12-15T03:44:55+00:00",
+    "summary": "Brings serverless platform on-prem but only for big buyers",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "61b5145347db7e0ab5bac0c1ae38bf51d82f22a91736b5a7ac1bfa12ac2fa3dc",
+    "title": "Foundry Local and ONNX Runtime repository update",
+    "url": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
+    "source": "foundry",
+    "publishedAt": "2026-12-15T02:05:21+00:00",
+    "summary": "Foundry Local and ONNX Runtime repositories are restored. The post Foundry Local and ONNX Runtime repository update appeared first on Microsoft Foundry Blog .",
+    "categories": [
+      "ai-agents"
+    ]
+  },
+  {
     "id": "baa677a865cec7b42c8a2888893013f377571602b9a52c492420f9e6854798dc",
     "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
     "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
@@ -86,6 +431,29 @@
     ]
   },
   {
+    "id": "1ebc096b19f78e4213a7dc2528ba03d50e0441d32b9816b3c8cbeb678b6f419c",
+    "title": "Gophers, meet Aspire: the Go AppHost",
+    "url": "https://devblogs.microsoft.com/aspire/aspire-go-apphost/",
+    "source": "aspire-blog",
+    "publishedAt": "2026-12-14T18:00:00+00:00",
+    "summary": "Aspire 17 promotes the Go AppHost to preview. Tour the starter, see why the generated SDK feels like Go, debug the AppHost and API in VS Code, and tell us what still feels un-Go-like. The post Gophers, meet Aspire: the Go AppHost appeared first on Aspire Blog .",
+    "categories": [
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "43cf792f1251276460521c12e2e51a47a8f9923c5bbf5b99629adb92d1e88844",
+    "title": "The path from AI spend to AI value runs through your infrastructure",
+    "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+    "source": "azure-blog",
+    "publishedAt": "2026-12-14T17:00:00+00:00",
+    "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog .",
+    "categories": [
+      "ai-agents",
+      "azure"
+    ]
+  },
+  {
     "id": "b5ca9b4d9e0eb2699d16c8976bc082e9d372a431cdfa4893f966b80f905efa49",
     "title": "Azure.ResourceManager.ResourceHealth_1.2.0-beta.1",
     "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ResourceHealth_1.2.0-beta.1",
@@ -99,12 +467,23 @@
     ]
   },
   {
+    "id": "35c88c91b2517928363bafbb03d11f97d90a910cf3078f1a811233699890c166",
+    "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+    "url": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
+    "source": "foundry",
+    "publishedAt": "2026-12-14T16:00:18+00:00",
+    "summary": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service\u2014with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry is now generally available in the GitHub Copilot app. It brings agent configuration, project resources, testing, and deployment into a side panel, helping [\u2026] The post Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app appeared first on Microsoft Foundry Blog .",
+    "categories": [
+      "ai-agents"
+    ]
+  },
+  {
     "id": "b99adbee54c8afab53e9ffcca3957573327a679f6d1830beeba1319bf84a8038",
     "title": "There\u2019s a swarm of agents at work in your enterprise \u2014 who they are and what are they doing?",
     "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
     "source": "register",
     "publishedAt": "2026-12-14T16:00:00+00:00",
-    "summary": "SPONSORED FEATURE: Agentic AI sprawl is the new threa",
+    "summary": "SPONSORED FEATURE: Agentic AI sprawl is the new threat",
     "categories": [
       "ai-agents",
       "general-technology"
@@ -234,6 +613,18 @@
     ]
   },
   {
+    "id": "f4198ed2b97da593d83cb6c2a59d66aa530015e4bd6fb6cd4adca7b57720dd50",
+    "title": "Year in Review: Azure Cosmos DB in 2026",
+    "url": "https://devblogs.microsoft.com/cosmosdb/year-in-review-azure-cosmos-db-in-2026/",
+    "source": "cosmosdb",
+    "publishedAt": "2026-12-12T05:12:01+00:00",
+    "summary": "2026 was a big year for Azure Cosmos DB. We published 88 posts on this blog, took 17 capabilities to general availability, and opened more than a dozen new previews. Along the way we met many of you at Azure Cosmos DB Conf in April, Microsoft Build in June, both FabCons (Atlanta and Barcelona), and [\u2026] The post Year in Review: Azure Cosmos DB in 2026 appeared first on Azure Cosmos DB Blog .",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
     "id": "a8f80b84465a8b236d363e1b6304a062f6a695a563e6da465d338b8d01e95d08",
     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -304,6 +695,18 @@
     "categories": [
       "dotnet-csharp",
       "security-identity"
+    ]
+  },
+  {
+    "id": "8648407812235947cbea95d3ef44855355a0476cfc93f27915a670c4dde74b28",
+    "title": "AI can write the code. But what will it take to trust what ships?",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-ai-can-write-the-code-but-what-will-it-take-to-trust-what-ships/5316766",
+    "source": "register",
+    "publishedAt": "2026-12-11T16:00:00+00:00",
+    "summary": "SPONSORED FEATURE: AI code generation tools have led to developer output skyrocketing. But bottlenecks in the rest of the software development process means organizations aren\u0027t yet seeing the benefits.",
+    "categories": [
+      "ai-agents",
+      "general-technology"
     ]
   },
   {
@@ -482,7 +885,7 @@
     "url": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
     "source": "azure-sql",
     "publishedAt": "2026-12-10T17:37:42+00:00",
-    "summary": "That\u2019s a wrap (almost) on 2026! I\u2019m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first every SQLCon, but also because that\u2019s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off at [\u2026] The post Year in Review: Microsoft SQL updates in 2026 appeared first on Azure SQL Dev Corner .",
+    "summary": "That\u2019s a wrap (almost) on 2026! I\u2019m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first ever SQLCon, but also because that\u2019s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off at [\u2026] The post Year in Review: Microsoft SQL updates in 2026 appeared first on Azure SQL Dev Corner .",
     "categories": [
       "azure",
       "ef-data"

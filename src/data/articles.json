@@ -1,5 +1,94 @@
 [
   {
+    "id": "7b0e97eaead1ceca8cc87f43e42d095abbca60f92f559a2087b03bc591381516",
+    "title": "Running WebAssembly modules in .NET",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-running-webassembly-modules-in-dotnet.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-17T12:00:00+00:00",
+    "summary": "You want to let your users extend your application. How do you run their code without giving them your server? Or maybe there is a great C library you want to call from .NET, without shipping a native binary for each platform. WebAssembly solves both problems. Many languages, such as Rust, C, C\u002B\u002B, or Go, compile to it, and a module is a sandbox: it can only use its own memory and the functions you give\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "6c9423556dfc84be5ff5151af679caf88c81739263327b22943cda67aff9371d",
+    "title": "Azure.ResourceManager.Elastic_1.2.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Elastic_1.2.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-17T09:47:29+00:00",
+    "summary": "## 1.2.0-beta.1 (2026-12-15) ### Features Added - Upgraded api-version to \u00272026-03-15-preview\u0027. - Added optional \u0060isSoftDelete\u0060 parameter to \u0060ElasticMonitorResource.Delete\u0060 and \u0060ElasticMonitorResource.DeleteAsync\u0060 to support soft-deleting the Azure resource without deleting the Partner Cloud resource. ### Other Changes - Upgraded dependent Azure.Core to 1.65.0.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "bf06498806d551a80fa33786222c404e7acf0b92b069529d5e80ed8d9e45f7ca",
+    "title": "Azure.ResourceManager.CostManagement.PriceEstimation_1.0.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CostManagement.PriceEstimation_1.0.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-17T09:46:20+00:00",
+    "summary": "## 1.0.0-beta.1 (2026-12-11) ### Features Added - Initial preview of the Azure Cost Management Price Estimation management client library, supporting service API version \u00602026-10-01-preview\u0060. - Estimate recurring monthly costs and separate upfront charges for proposed resource configurations without deploying or purchasing resources. Results include cost breakdowns, applied defaults, assumptions, and pricing gaps.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "1d36a480842ee54c4b2d4ef09a5564af1ca0f990862a09ffa202a829ea11bd2c",
+    "title": "Azure.ResourceManager.Advisor_1.0.0-beta.7",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Advisor_1.0.0-beta.7",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-17T07:57:15+00:00",
+    "summary": "## 1.0.0-beta.7 (2026-12-12) ### Features Added - Upgraded API version to \u00602026-08-01-preview\u0060. - Added service group recommendation operations (\u0060AdvisorServiceGroupRecommendationResource\u0060, \u0060AdvisorServiceGroupRecommendationCollection\u0060, \u0060RecommendationListMode\u0060, and \u0060ArmClient\u0060 extension methods \u0060GetAdvisorServiceGroupRecommendations\u0060, \u0060GetAdvisorServiceGroupRecommendation\u0060, \u0060GetAdvisorServiceGroupRecommendationAsync\u0060, and \u0060GetAdvisorServiceGroupRecommendationResource\u0060). - Added subscription-scoped recommendation operations (\u0060SubscriptionResource.GetAdvisorRecommendations\u0060, \u0060GetAdvisorRecommendationsAsync\u0060, \u0060UpdateAdvisorRecommendation\u0060, and \u0060UpdateAdvisorRecommendationAsync\u0060), including \u0060RecommendationListMode\u0060 support when listing subscription recommendations. - Added an optional \u0060filter\u0060 parameter to \u0060AdvisorMetadataEntityCollection.GetAll\u0060 and \u0060GetAllAsync\u0060. - Added new properties on \u0060AdvisorRecommendationData\u0060 (\u0060Criticality\u0060, \u0060CriticalityScore\u0060, \u0060ScoreChangedOn\u0060, \u0060ServiceGroupId\u0060,",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "a1916a5628caada01d7acd4ef9b1b04b174cbd6685a9bdbf1f0e107a149011e3",
+    "title": "Azure.ResourceManager.NetApp_1.22.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.22.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-17T02:40:05+00:00",
+    "summary": "## 1.22.0-beta.1 (2026-12-24) ### Features Added - Upgraded the default service API version from \u00602026-10-01\u0060 to \u00602026-10-15-preview\u0060. - \u0060NetAppElastic*\u0060 and \u0060NetAppActiveDirectoryConfig*\u0060 resources and collections now call the service with \u00602026-10-15-preview\u0060; in \u00601.21.0-beta.1\u0060 and \u00601.21.0\u0060 they threw \u0060NotSupportedException\u0060. - Added \u0060NetAppExternalClusterResource\u0060, \u0060NetAppExternalSvmResource\u0060, \u0060NetAppClusterPeerResource\u0060, \u0060NetAppSvmPeerResource\u0060, \u0060NetAppExternalCacheResource\u0060, and \u0060NetAppExternalCacheConnectionResource\u0060, along with their collections and supporting models (including \u0060NetAppExternalCacheConnectionSetupInformation\u0060, \u0060NetAppExternalClusterPatchProperties\u0060, \u0060NetAppKeyVaultClusterPeerPassphraseProperties\u0060, and \u0060NetAppKeyVaultClusterPeerPassphrasePatchProperties\u0060), for external ONTAP clusters, storage virtual machines, peering, and external caching. - Added \u0060NetAppApplicationType.Custom\u0060 and \u0060WorkloadApplicationType\u0060 (\u0060NetAppVolumeWorkloadApplicationType\u0060) to \u0060NetAppVolum",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "87a053585b50406bf2d44b42ea3a91382c4c606e0afe69eb9f71107c92995aa8",
+    "title": "System.ClientModel_1.18.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/System.ClientModel_1.18.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-17T00:53:19+00:00",
+    "summary": "## 1.18.0 (2026-12-16) ### Features Added - The configuration and dependency injection APIs are now generally available and no longer require suppressing the \u0060SCME0002\u0060 experimental diagnostic. This includes \u0060ClientSettings\u0060, \u0060CredentialSettings\u0060, \u0060IClientBuilder\u0060, \u0060ConfigurationExtensions.GetClientSettings (IConfiguration, string)\u0060, \u0060ConfigurationExtensions.AddClient\u0060, \u0060ConfigurationExtensions.AddKeyedClient\u0060, \u0060AuthenticationPolicy.Create\u0060, and the \u0060ClientPipelineOptions(IConfigurationSection)\u0060 constructor. \u0060CredentialResolver\u0060, \u0060AddCredentialResolver \u0060, \u0060GetCredentialSettings\u0060, the \u0060GetClientSettings \u0060 overloads that accept a resolver chain, and \u0060IClientBuilder.ConfigureCredential\u0060 remain experimental (\u0060SCME0002\u0060), as do \u0060ClientSettings.PostConfigure\u0060, \u0060ClientSettings.CredentialProvider\u0060, \u0060CredentialSettings.TokenProvider\u0060, and \u0060CredentialSettings.AdditionalProperties\u0060. - Added model proxy support to \u0060ModelReaderWriter\u0060: derive from \u0060PersistableModelProxy \u0060 and implement its JSON \u0060Wr",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "2219f6b6fe3ef9322c16201e60d1b1618e3aa0684d893797d42c44130a387da1",
+    "title": "The New CIO Mandate: Closing the Gap Between AI Ambition and Execution",
+    "url": "https://intelligence.theregister.com/paper/view/21555",
+    "source": "register",
+    "publishedAt": "2026-12-17T00:00:00+00:00",
+    "summary": "IT environments have become more complex \u2014 more services, more dependencies, more systems that don\u2019t talk to each other.",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "1fedc2913fa349065287fc027e058badb4116e699e83b557850d4a1f1c4c5262",
     "title": "AI\u0027s leading labs are acting unsafely, 4 state AGs say in group lawsuit",
     "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
@@ -34,6 +123,18 @@
     "categories": [
       "ai-agents",
       "general-technology"
+    ]
+  },
+  {
+    "id": "c42cf22a4ccb7f53df94a1c281c5d1d15ee640d95db4c9c89c5fe8810e839952",
+    "title": "Sovereignty you can verify: How Microsoft and Intel\u00AE build trust into every layer",
+    "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+    "source": "azure-blog",
+    "publishedAt": "2026-12-16T21:00:00+00:00",
+    "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can verify: How Microsoft and Intel\u00AE build trust into every layer appeared first on Microsoft Azure Blog .",
+    "categories": [
+      "ai-agents",
+      "azure"
     ]
   },
   {
@@ -459,7 +560,7 @@
     "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
     "source": "register",
     "publishedAt": "2026-12-15T03:44:55+00:00",
-    "summary": "Brings serverless platform on-prem but only for big buyers",
+    "summary": "Brings its serverless platform on-prem but only for big buyers",
     "categories": [
       "ai-agents",
       "general-technology"
@@ -7504,145 +7605,6 @@
     "categories": [
       "ai-agents",
       "security-identity"
-    ]
-  },
-  {
-    "id": "bbb3bf26ce0422521213bffcfaadc2d44637349999ddb8091863950077810eed",
-    "title": "AI toys are on the naughty list again this year",
-    "url": "https://www.theregister.com/offbeat/2026/11/17/ai-toys-are-on-the-naughty-list-again-this-year/5310261",
-    "source": "register",
-    "publishedAt": "2026-11-17T13:00:00+00:00",
-    "summary": "Last year\u0027s offenders mostly cleaned up their acts, but a new batch is just as ready to talk sex, drugs, and where to find the knives with your kids",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "b31d9fd14c1f09868dba7f6a418406a0cc3964b938b3effc155336c1d92b6145",
-    "title": "REIT move? Blackstone joint venture buys AWS campuses to lease back to the cloud giant",
-    "url": "https://www.theregister.com/on-prem/2026/11/17/reit-move-blackstone-joint-venture-buys-aws-campuses-to-lease-back-to-the-cloud-giant/5310355",
-    "source": "register",
-    "publishedAt": "2026-11-17T12:31:00+00:00",
-    "summary": "Amazon shunts some real estate off its books, a move Omdia analyst says may be about economics, as AI buildout weighs on hyperscaler finances",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "74cee5b20542f4764ea9f57035fdc669196b7d1cc40d104116b93c8a00e798d3",
-    "title": "Finding a deadlock in a .NET dump with an AI agent",
-    "url": "https://www.meziantou.net/finding-a-deadlock-in-a-dotnet-dump-with-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-17T12:00:00+00:00",
-    "summary": "A hang is the easiest problem to diagnose from a dump and the hardest to diagnose any other way. There is no exception, no log line, and attaching a debugger to a production process is rarely an option. But the state that explains it, which thread holds what and which thread waits for what, is entirely present in a dump. This post takes a deadlocked process and lets an agent find both locks. The sample\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "11b5f42fe5a151d50ecbd8ee73282a9f989a54f7ba80a43f0fea4f95a29de01f",
-    "title": "Microsoft Releases .NET 11: C# 15 Union Types, Native AOT CLI Host, and CoreCLR by Default in MAUI",
-    "url": "https://www.infoq.com/news/2026/11/dotnet-11-release/",
-    "source": "infoq-dotnet",
-    "publishedAt": "2026-11-17T10:20:00+00:00",
-    "summary": "Microsoft has released .NET 11, a Standard Term Support release with two years of support. It ships C# 15 with union types and closed hierarchies, a Native AOT CLI host, a preview of Runtime Async, Zstandard compression, asynchronous validation and OpenAPI 3.2 in ASP.NET Core, CoreCLR as the default runtime in .NET MAUI, and EF Core 11 with experimental vector search. By Almir Vuk",
-    "categories": [
-      "dotnet-csharp",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "21aa266256aa654ba858c4dcbf915591c093c6116eb0ce8a13927538f5462624",
-    "title": "PostgreSQL patches 52 security holes, sends version 14 into retirement",
-    "url": "https://www.theregister.com/databases/2026/11/17/postgresql-patches-52-security-holes-sends-version-14-into-retirement/5310108",
-    "source": "register",
-    "publishedAt": "2026-11-17T09:30:00+00:00",
-    "summary": "Some fixes need more than installation, while the next major release is due November 19",
-    "categories": [
-      "ef-data",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "d73d1876821bcf3296bce9efd8021d2d306761713a9154d761e536e5b034c187",
-    "title": "Azure.ResourceManager.ContainerService_1.10.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerService_1.10.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-17T07:15:38+00:00",
-    "summary": "## 1.10.0 (2026-11-17) ### Features Added - Upgraded api-version to 2026-09-01. - Added pagination support for listing private link resources and private endpoint connections.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "00e9eb3e7a4e7910c804c1939b119113002961ca1aef8918cbda535f0b19b292",
-    "title": "Japan\u0027s Fugaku supercomputer has decidedly un-super security",
-    "url": "https://www.theregister.com/security/2026/11/17/japans-fugaku-supercomputer-has-decidedly-un-super-security/5310333",
-    "source": "register",
-    "publishedAt": "2026-11-17T05:27:04+00:00",
-    "summary": "Attackers try logging in to Earth\u2019s ninth most powerful machine after status page hack exposed credentials",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "0ac35b9ca776b530429e823c49064845f9d0ba0e65374e441ee6aa850e36d89e",
-    "title": "Azure.ResourceManager.ContainerServiceSafeguards_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerServiceSafeguards_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-17T05:02:41+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-16) ### Features Added This is the first beta release of the Azure Container Service Deployment Safeguards management library, providing management-plane support for the \u0060Microsoft.ContainerService/deploymentSafeguards\u0060 resource type (API version 2025-07-01).",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "3527b2f093d052b94f1c2a98d70def2852706daece2096f51fe04b1c9d3fe60e",
-    "title": "Azure.ResourceManager.ImageBuilder_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ImageBuilder_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-17T05:01:59+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-16) Initial release of the Azure.ResourceManager.ImageBuilder library, generated from the TypeSpec specification. ### Features Added This package follows the [new Azure SDK guidelines](https://azure.github.io/azure-sdk/general_introduction.html), and provides many core capabilities: - Support MSAL.NET, Azure.Identity is out of box for supporting MSAL.NET. - Support [OpenTelemetry](https://opentelemetry.io/) for distributed tracing. - HTTP pipeline with custom policies. - Better error-handling. - Support uniform telemetry across all languages. This package is a Public Preview version, so expect incompatible changes in subsequent releases as we improve the product. To provide feedback, submit an issue in our [Azure SDK for .NET GitHub repo](https://github.com/Azure/azure-sdk-for-net/issues). \u003E NOTE: For more information about unified authentication, please refer to [Microsoft Azure Identity documentation for .NET](https://docs.microsoft.com//dotnet/api/overview/a",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "9fbf22e882caa6e96433e1953da1d74b929f563298077e1e74f8f8b3875dfb6a",
-    "title": "Azure.ResourceManager.KoreAIArtemis_1.0.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.KoreAIArtemis_1.0.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-17T03:47:42+00:00",
-    "summary": "## 1.0.0-beta.1 (2026-11-12) ### Features Added First release for API version 2026-07-01-preview.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "785c1f57fb98f1f854c39d67ad671a54797693e104cf7dfa39e816eec5719f25",
-    "title": "SqlPackage Deployment History and Fast Comparison Preview",
-    "url": "https://devblogs.microsoft.com/azure-sql/sqlpackage-deployment-history-and-fast-comparison-preview/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-17T03:11:04+00:00",
-    "summary": "Database deployments should be repeatable. A SQL database project describes the desired schema, its build produces a .dacpac, and SqlPackage compares that model with a target database to work out the changes to apply. But what happens when a pipeline publishes the same database model again? Even when nothing needs to change, determining that can [\u2026] The post SqlPackage Deployment History and Fast Comparison Preview appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
     ]
   }
 ]

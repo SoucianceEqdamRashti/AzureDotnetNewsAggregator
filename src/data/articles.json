@@ -1,5 +1,54 @@
 [
   {
+    "id": "1fedc2913fa349065287fc027e058badb4116e699e83b557850d4a1f1c4c5262",
+    "title": "AI\u0027s leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+    "source": "register",
+    "publishedAt": "2026-12-16T22:06:52+00:00",
+    "summary": "If OpenAI, Anthropic, and others can\u0027t manage \u0027high-risk AI\u0027 themselves, perhaps a court can make them",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "a34c17e79ee42d82bc8ca6eae48097fc1343fab40409131676847999e3f7c958",
+    "title": "Azure.Template_1.0.3-beta.7188033",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7188033",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-16T21:24:37+00:00",
+    "summary": "## 1.0.3-beta.7188033 (2026-12-16) ### Features Added - Added \u0060WidgetAnalyticsClientSettings\u0060 to support creating a \u0060WidgetAnalyticsClient\u0060 from \u0060IConfiguration\u0060, including configuration-based credential resolution and dependency injection registration.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "100c072f1b55c43ea48e879e24f40225653b92241d8f411645923a27cb8a3e0a",
+    "title": "Undertext promises to record whether work came from humans or bots",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+    "source": "register",
+    "publishedAt": "2026-12-16T21:03:34+00:00",
+    "summary": "Instead of detecting AI, we could document human work",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "469d9e39f4413d2c301a5dd82445b8c4c5630d377429b479cb2e768f14d65e01",
+    "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+    "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+    "source": "register",
+    "publishedAt": "2026-12-16T18:08:14+00:00",
+    "summary": "\u0027Sophisticated criminal syndicate\u0027 believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "f9ee59ab92cc8792337561583bb89021fdd696cfce01f75e7e1e632b543d27eb",
     "title": "Democrats want AI datacenters to pay for their power habit",
     "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
@@ -7594,79 +7643,6 @@
     "categories": [
       "azure",
       "ef-data"
-    ]
-  },
-  {
-    "id": "a08614c0debc4239027a2df2e64936a57ad43d8036afead4eb3924a634912222",
-    "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-    "source": "security",
-    "publishedAt": "2026-11-17T00:08:41+00:00",
-    "summary": "Microsoft Threat Intelligence observed a high-volume phishing campaign using Microsoft 365 outage-themed lures to target organizations across multiple sectors worldwide. The post High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors appeared first on Microsoft Security Blog .",
-    "categories": [
-      "security-identity"
-    ]
-  },
-  {
-    "id": "124a1dd49463e92ce108741db513c3626defbee6f10a831fb9183e2b539e8db7",
-    "title": "California sues OpenAI for misleading public about AI safety",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/16/california-sues-openai-for-misleading-public-about-ai-safety/5310297",
-    "source": "register",
-    "publishedAt": "2026-11-16T23:43:17+00:00",
-    "summary": "A-G cites Hugging Face incident as example of why industry must be accountable",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "4fbe391d2db148e7c3a4a817e6c2a2a6b4930b522eace876a4f5384be03eb6cf",
-    "title": "What\u2019s new across Microsoft SQL at Microsoft Ignite 2026",
-    "url": "https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-at-microsoft-ignite-2026/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-16T23:40:42+00:00",
-    "summary": "From Microsoft Ignite I\u2019m here in San Francisco enjoying specialty lattes, fall-ish weather (I guess?), and all the excitement around Microsoft announcements at Ignite 2026. It\u2019s a cool energy to be surrounded by so many people at organizations that are trying to innovate with AI for the era of AI. These applications are the apps [\u2026] The post What\u2019s new across Microsoft SQL at Microsoft Ignite 2026 appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "9b01ab8a54383409c3a63fd33932dd2368e3624b73d4259f2881b765c7783e5f",
-    "title": "Attackers are using AI agents to automate cybercrime at \u0027industrial scale,\u0027 FBI and AWS warn",
-    "url": "https://www.theregister.com/cyber-crime/2026/11/16/attackers-are-using-ai-agents-to-automate-cybercrime-at-industrial-scale-fbi-and-aws-warn/5310223",
-    "source": "register",
-    "publishedAt": "2026-11-16T19:52:00+00:00",
-    "summary": "Critical orgs around the globe under seige",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "6b2fe66b5663ccaad2f68efda8447804ceddb52900b4751ae385c14e523ca54b",
-    "title": "China\u2019s grip on Top500 remains uncontested as US chases AI-HPC fusion",
-    "url": "https://www.theregister.com/systems/2026/11/16/chinas-grip-on-top500-remains-uncontested-as-us-chases-ai-hpc-fusion/5310205",
-    "source": "register",
-    "publishedAt": "2026-11-16T19:00:00+00:00",
-    "summary": "In the age of AI, the top spot on the bi-annual ranking is whoever willing to run HPL instead of LLMs",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "e582aa48fb7c45e17d716900a64db0e66f980600d8d1ed50df9c94a9f1434db3",
-    "title": "Ubuntu gets AI-generated security fixes for those feeling brave",
-    "url": "https://www.theregister.com/os-platforms/2026/11/16/ubuntu-gets-ai-generated-security-fixes-for-those-feeling-brave/5310139",
-    "source": "register",
-    "publishedAt": "2026-11-16T18:01:00+00:00",
-    "summary": "Opt-in Edge archive gives Pro subscribers early access before full testing, while normal updates remain human-validated",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
     ]
   }
 ]

@@ -1,5 +1,144 @@
 [
   {
+    "id": "44a3ee11939fd511f01d46a32cbdd62328c5e1dfdeb6d1cc03febd128524d091",
+    "title": "Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.4",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.4",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-18T09:58:50+00:00",
+    "summary": "## 1.10.4 (2026-12-18) ### Bugs Fixed - Improved validation of upstream requests.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "80384e2ee32868e4f2e958201b7c57afbd7d6b422c12979bd00e7756316dacff",
+    "title": "Microsoft.Azure.WebPubSub.AspNetCore_1.6.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebPubSub.AspNetCore_1.6.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-18T09:58:25+00:00",
+    "summary": "## 1.6.1 (2026-12-18) ### Bugs Fixed - Improved validation of upstream requests.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "fb0311e19789c579fb2a100a330de9a15a810f41281001e3631eb854d0c2af24",
+    "title": "Azure.Messaging.WebPubSub_1.7.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Messaging.WebPubSub_1.7.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-18T07:39:32+00:00",
+    "summary": "## 1.7.1 (2026-12-18) ### Bugs Fixed - Added stricter validation for URL path parameters.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "66fe71cea0f199a113c51b7a21d4729750ee6b48f9f3667aabf2c0eea5dcc2a4",
+    "title": "Azure.ResourceManager.AIGateway_1.0.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AIGateway_1.0.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-18T03:33:14+00:00",
+    "summary": "## 1.0.0-beta.1 (2026-12-17) ### Features Added - Initial beta release of the Azure AI Gateway management client library (\u0060Azure.ResourceManager.AIGateway\u0060) targeting API version \u00602026-09-01-preview\u0060. - Added resource management operations through \u0060AIGatewayExtensions\u0060, \u0060ApiManagementAIGatewayCollection\u0060, and \u0060ApiManagementAIGatewayResource\u0060 for creating, retrieving, updating, deleting, checking existence, and listing AI Gateway resources by resource group and subscription. - Added models \u0060ApiManagementAIGatewayData\u0060, \u0060ApiManagementAIGatewayProperties\u0060, \u0060ApiManagementAIGatewayProvisioningState\u0060, \u0060ApiManagementAIGatewaySku\u0060, \u0060ApiManagementAIGatewaySkuTier\u0060, \u0060ApiManagementAIGatewayPatch\u0060, \u0060ApiManagementAIGatewaySkuPatch\u0060, and \u0060ArmAIGatewayModelFactory\u0060 for mocking.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "66555c97b886529635cbef74ade1c8b13e9dcbaa5a5153f70ab611fad5292b29",
+    "title": "Azure.ResourceManager.EventGrid_1.2.0-beta.4",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.EventGrid_1.2.0-beta.4",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-18T03:30:28+00:00",
+    "summary": "## 1.2.0-beta.4 (2026-12-16) ### Features Added - Upgraded API version to \u00602026-06-15-preview\u0060. - Added namespace auto-scale support via \u0060EventGridNamespaceAutoScaleConfiguration\u0060, \u0060EventGridNamespaceAutoScalePatch\u0060, and the \u0060AutoScaleConfiguration\u0060 property on \u0060EventGridNamespaceData\u0060 and \u0060EventGridNamespacePatch\u0060. - Added namespace IP address type support via \u0060EventGridNamespaceIPAddressType\u0060 and the \u0060IPAddressType\u0060 property on \u0060EventGridNamespaceData\u0060 and \u0060EventGridNamespacePatch\u0060. - Added \u0060TlsVersion.One3\u0060 for TLS 1.3 support.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "7506f35c89debf457c58fd8cb9c97e411b5ed3e7191ace70bf1751482bcc13ef",
+    "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+    "source": "register",
+    "publishedAt": "2026-12-18T01:00:00+00:00",
+    "summary": "SPONSORED FEATURE: Organizations shouldn\u0027t have to treat complex whole-rack AI as a series of components, says ASUS. That\u0027s what its factory validation and testing is for.",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "af44d85c687c95520f7028312d29d9ee6181671c22a9d40eb9e008a49eeccbc3",
+    "title": "How AI Enables Proactive Prevention: Introducing \u0027Frontier Virtual Patching\u0027",
+    "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+    "source": "register",
+    "publishedAt": "2026-12-18T01:00:00+00:00",
+    "summary": "SPONSORED EXPLAINER: Closing the dual exposure window",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "d0b13d92b4bd22c166a354f8a7a4778a3fc3e89e802b030f0c630e6fdfd8ac4e",
+    "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+    "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+    "source": "register",
+    "publishedAt": "2026-12-18T00:01:00+00:00",
+    "summary": "SPONSORED EXPLAINER: More threats, unified protection",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "2e3d766127227285885260d6dcdcca09e4a7369193246a31e524ce2af2d9cb45",
+    "title": "Azure.AI.Projects.Agents_3.1.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects.Agents_3.1.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-17T23:40:30+00:00",
+    "summary": "## 3.1.0 (2026-12-17) ### Features Added - Promoted core Realtime/cascaded Voice Agent definitions, persisted conversations/responses/items, heard/generated audio and recordings, audio/voice/avatar/soundscape configuration, tools, delegate subagents, and non-SIP telephony to GA in the service contract. These shared types and core client operations no longer require a blanket \u0060AAIP001\u0060 opt-in. - Added experimental Live voice agent definitions, native client/server event models, and \u0060BetaVoiceAgentsLiveConversations\u0060 for stored Live history and recordings. - Added typed \u0060VoiceAgentLiveSessionResource\u0060 snapshots, \u0060VoiceAgentLiveDelegation\u0060 configuration, and \u0060VoiceAgentLiveDelegationItem\u0060 metadata, including \u0060foundry_managed_agent\u0060 ownership with the pinned agent name and resolved version. - Added typed Realtime/Live definition dispatch and stored Live history pagination. - Added experimental Live Decision, delegation configuration, and transport event models aligned with OpenAI TypeSpec ",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "01cfcc351ab9def8b6390a220cef9960b3f33aafad5a56608a748ab66cc417b6",
+    "title": "Azure.AI.Extensions.OpenAI_3.1.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Extensions.OpenAI_3.1.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-17T23:40:08+00:00",
+    "summary": "## 3.1.0 (2026-12-17) ### Features Added - Exposed \u0060MemoryOutputItem.Kind\u0060 and its discriminator enum type \u0060MemoryItemKind\u0060 as public. ### Breaking Changes - Marked \u0060ToolConfigs\u0060 as obsolete on \u0060AzureAISearchTool\u0060, \u0060AzureFunctionTool\u0060, \u0060BingGroundingTool\u0060, \u0060CaptureStructuredOutputsTool\u0060, and \u0060OpenApiTool\u0060. Also marked \u0060Name\u0060 and \u0060Description\u0060 as obsolete on \u0060AzureAISearchTool\u0060, \u0060BingGroundingTool\u0060, and \u0060CaptureStructuredOutputsTool\u0060, matching their existing service deprecations. - Removed the unrelated Voice Agents preview flag from default OpenAI-compatible requests. ### Bugs Fixed - Removed the \u0060Obsolete\u0060 attribute from experimental \u0060BrowserAutomationPreviewTool\u0060. The legacy tool remains deprecated; use \u0060BrowserAutomationTool\u0060 instead.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "ef9e4bc38abeaba4ed67df9118a7cdd2790a433ee472c80a0d164fa82583b2d1",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-17T23:34:10+00:00",
+    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
     "id": "cd13f02467cd2dcaa8c2151571f5a5f1f4319f5a50ba0d1663e58d60df532fc9",
     "title": "Inception joins the ARTEX hacking party",
     "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
@@ -5417,327 +5556,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "380099c909c2be269261f4b02ecbb3d56c9690fbbe74cfb89911fa351533db34",
-    "title": "Windows Server 2028 won\u0027t be compatible by default",
-    "url": "https://www.theregister.com/os-platforms/2026/11/18/windows-server-2028-wont-be-compatible-by-default/5310766",
-    "source": "register",
-    "publishedAt": "2026-11-18T13:16:00+00:00",
-    "summary": "Testing times ahead for administrators: beefed-up security out of the box means some things might not \u0027just work\u0027",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "1b5d3e2e093f42fba3a3093391c5729c7a980b38cdec9e755e2a4dece71e8016",
-    "title": "Finding an async deadlock caused by a SynchronizationContext with an AI agent",
-    "url": "https://www.meziantou.net/finding-an-async-deadlock-caused-by-a-synchronizationcontext-with-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-18T12:00:00+00:00",
-    "summary": "The previous post found a deadlock by asking which thread owned which monitor. This one has the same symptom, a process that hangs and uses no CPU, and none of that evidence: no monitor is held, no thread is contended, and the thread pool is idle. It is the classic .Result deadlock, and finding it from a dump means following a completely different trail. The sample contains the application, the collection\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "4ada57bdc00dc5ac92fb630158f5547b05f50e82f72ec91745f3ca4925f5d893",
-    "title": "SAP opens AI to on-prem customers, but cloud commitments could shut smaller firms out",
-    "url": "https://www.theregister.com/applications/2026/11/18/sap-opens-ai-to-on-prem-customers-but-cloud-commitments-could-shut-smaller-firms-out/5310056",
-    "source": "register",
-    "publishedAt": "2026-11-18T10:14:00+00:00",
-    "summary": "User group says access terms favor enterprises that can migrate one ERP system at a time",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "58dfc66aab997ffea2d026b0b1cc865085e241101b174cc092778f64d2e4d880",
-    "title": "UK MPs want AI watchdog with power to pull the plug on dangerous models",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567",
-    "source": "register",
-    "publishedAt": "2026-11-18T09:30:00+00:00",
-    "summary": "Parliamentary committee says tech giants can\u0027t be left to mark their own homework when it comes to AI safety",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "7fad90d7c09c6795c3a0b3eb30ad54f469c133219b318efbefafbcfd5a2856f9",
-    "title": "Aspire 17 is ready for primetime",
-    "url": "https://devblogs.microsoft.com/aspire/whats-new-aspire-17/",
-    "source": "aspire-blog",
-    "publishedAt": "2026-11-18T07:15:00+00:00",
-    "summary": "Aspire 17 gives you more levers to build real enterprise apps and your own platform on top of Aspire, with shared team defaults, larger-app workflows, and stable Kubernetes deployment packages. The post Aspire 17 is ready for primetime appeared first on Aspire Blog .",
-    "categories": [
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "e06ce8896a1cad79157c70263422a29a08f280b66af84ede2695382566c9a8c4",
-    "title": "Aspire 17.0.0",
-    "url": "https://github.com/microsoft/aspire/releases/tag/v17.0.0",
-    "source": "aspire",
-    "publishedAt": "2026-11-18T06:50:03+00:00",
-    "summary": "# Aspire 17.0.0 Aspire 17.0 brings a resource-first dashboard, Go AppHosts in preview, stable .NET project hosting and Kubernetes deployment packages, and new Microsoft Entra ID and Azure API Management integrations. Shell completion, shared team configuration, environment-specific secrets, richer editor tooling, and a preview tray companion make it easier to build, inspect, and deploy applications across languages. ## Highlights - \uD83D\uDCCA **Resource-first dashboard** \u2014 A resource table home page and shared resource pane keep services in view as you navigate logs, traces, and metrics. Search, filters, multi-selection, grouping, and pinnable metric cards with live sparklines help focus investigations. Interactive terminals get a dedicated page, first-run guidance helps connect telemetry, and the dashboard and \u0060aspire describe --format mermaid\u0060 can export your resource graph. - \uD83D\uDC39 **Go AppHosts in preview** \u2014 Create Go AppHosts with \u0060aspire new\u0060 or \u0060aspire init --language go\u0060, with no experim",
-    "categories": [
-      "azure",
-      "dotnet-csharp",
-      "dotnet-ecosystem",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "12bc54f42b51d9ea4cd0cc2ed732f20d3afdad6bcb57f4f7d9ce23febd4b585f",
-    "title": "A Chinese bottle-cap manufacturer brilliantly deflated AI hype",
-    "url": "https://www.theregister.com/columnists/2026/11/18/a-chinese-bottle-cap-manufacturer-brilliantly-deflated-ai-hype/5310651",
-    "source": "register",
-    "publishedAt": "2026-11-18T06:32:00+00:00",
-    "summary": "Pre-digital tech can\u0027t be transformed and automated",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "f93a920690941fea17791e6a7f911973d7b934ec8a35112a3150ab2abadf6415",
-    "title": "A Chinese bottle-cap manufacturer brilliantly deflated AI hype",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/18/a-chinese-bottle-cap-manufacturer-brilliantly-deflated-ai-hype/5310651",
-    "source": "register",
-    "publishedAt": "2026-11-18T06:32:00+00:00",
-    "summary": "Pre-digital tech can\u0027t be transformed and automated",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "bf31e075c541537f249f42e86b807e7500a7535f942bdd11bcfe878c5857726d",
-    "title": "New Create and Apply wizards in SSMS (Preview)",
-    "url": "https://devblogs.microsoft.com/azure-sql/new-create-and-apply-wizards-in-ssms-preview/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-18T01:02:47+00:00",
-    "summary": "Need to save a database schema, move schema and data to another environment, or deploy a DACPAC to an existing database but find the existing options confusing? SQL Server Management Studio (SSMS) has new preview wizards that streamlines those tasks: Create bacpac/dacpac and Apply bacpac/dacpac. The Create wizard guides you through the process of generating [\u2026] The post New Create and Apply wizards in SSMS (Preview) appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "281a1fc42a0dc813b0d8297579e4b269df94def1fb6aa4b2f4a34bf1f41d6de2",
-    "title": "[In preview] Public Preview: Immutable snapshots for Azure Disk Storage",
-    "url": "https://azure.microsoft.com/updates?id=581503",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-18T00:00:09+00:00",
-    "summary": "Immutable snapshots for Azure Disk Storage are now available in public preview. You can now apply an immutability policy to snapshots of any Azure disk type to prevent deletion for up to 90 days. While the policy is active, no one can delete the snapshot,",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "77eb6407842b2c599f3b7743607ecbd78f66ee039947fde022b26da841e3973a",
-    "title": "Announcing: Azure Boost observability for NVMe disks",
-    "url": "https://azure.microsoft.com/updates?id=581227",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-18T00:00:09+00:00",
-    "summary": "Azure Boost observability for NVMe disks is an open-source command-line tool that you run inside compatible Azure VMs. Backed by Azure Boost, the tool provides remote disk I/O and latency metrics and maps each disk inside your VM to the corresponding disk",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "e95546db95168a087313319ae09abbb34d24b6a9b1ebc9f29d48f0d860c370b6",
-    "title": "Generally Available: Cobalt 200 Arm-based Dplsv7, Dpsv7, Epsv7, Mpsv4, and Lpsv5-series Virtual Machines",
-    "url": "https://azure.microsoft.com/updates?id=581298",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:55:53+00:00",
-    "summary": "The general purpose Dpsv7 and Dplsv7, memory-optimized Epsv7, high-memory Mpsv4, and dense storage Lpsv5 VMs are now generally available. These virtual machines deliver significant enhancements over the previous generation Cobalt 100 VMs, offering improve",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "c2a55753f7bc2be1bca5e0ddcbbff7b629e3eaa1a42cb8c47fa6a543aeedcbb0",
-    "title": "[Launched] Generally Available: Intel and AMD v6 with temp disk for Azure Database for PostgreSQL",
-    "url": "https://azure.microsoft.com/updates?id=579590",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:52:49+00:00",
-    "summary": "Azure Database for PostgreSQL Flexible Server is announcing the general availability of Intel and AMD v6 compute tiers with local temporary disk. The new v6 generation expands the Flexible Server compute portfolio with higher performance, larger scale, an",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "5945f9e1e042f60cbaee5fdb6a954a74b5e8cb9a4a545a028ded3c1ced0cf8b8",
-    "title": "[Launched] Generally Available: Intel and AMD v5 diskless tier for Azure Database for PostgreSQL",
-    "url": "https://azure.microsoft.com/updates?id=579595",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:51:44+00:00",
-    "summary": "Azure Database for PostgreSQL Flexible Server is announcing the general availability of Intel and AMD V5 diskless compute. These new options expand the v5 compute portfolio with General Purpose and Memory Optimized SKUs that do not include local temporary",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "46ab484af293b02aba335401102ee5c93264a8141e628b715928ba2afaf9cb42",
-    "title": "[Launched] Generally Available: Cobalt 200 compute for Azure Database for PostgreSQL",
-    "url": "https://azure.microsoft.com/updates?id=579585",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:50:40+00:00",
-    "summary": "Azure Database for PostgreSQL Flexible Server is announcing the general availability of Cobalt 200 ARM-based compute. Cobalt 200 expands the Flexible Server compute portfolio with Microsoft-designed ARM64-based compute, giving you an additional architectu",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "fceb118863be3cec8e3927bb1d2f6e394a3052998629d94feb457555f85243f9",
-    "title": "[Launched] Generally Available: Geo-redundant backup and restore for Azure HorizonDB",
-    "url": "https://azure.microsoft.com/updates?id=574168",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:47:55+00:00",
-    "summary": "Geo-redundant backup and restore for Azure HorizonDB is now available. You can use geo-redundant backups to strengthen data protection and restore your HorizonDB deployment in another Azure region when needed. With this capability, you have an additional",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "ff014409ae11faee5f42c13ee89117c81da083c8bb8bdfe9908a804e201f2536",
-    "title": "[In preview] Generally Available: Customize backup retention from 1 to 35 days in Azure HorizonDB",
-    "url": "https://azure.microsoft.com/updates?id=574163",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:46:26+00:00",
-    "summary": "You can now configure backup retention for your Azure HorizonDB deployments from 1 to 35 days, giving you greater flexibility to align backup retention with your application and data protection requirements. Choose the retention period that best fits you",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "d5513cca214d90a02472db8300bb2d6fc29cd3f0f14c72042349b6a7fc96c3c2",
-    "title": "[Launched] Generally Available: Throughput buckets in Azure Cosmos DB",
-    "url": "https://azure.microsoft.com/updates?id=571488",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:44:26+00:00",
-    "summary": "We\u0027re excited to announce the general availability of throughput buckets in Azure Cosmos DB. You can manage the resource consumption of multiple workloads using the same container by limiting the maximum throughput a workload can consume. You may need to",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "950d3db2175b8496a957b4d099e2e42f15bf6d044c54af07d921f05b8703fc89",
-    "title": "[In preview] Limited Preview: AI model management in Azure HorizonDB",
-    "url": "https://azure.microsoft.com/updates?id=563097",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:42:10+00:00",
-    "summary": "AI model management in Azure HorizonDB is now in limited preview, designed to simplify how you bring AI into your database. With just a single step, you can provision fully managed AI models for embeddings, semantic ranking, and generation through Microso",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "f6375ee6c5423f9e749ca7355a4cb2d983aa39a6351453b830ab19bcccbb61db",
-    "title": "Build locally with Azure SQL Database container, now in public preview",
-    "url": "https://devblogs.microsoft.com/azure-sql/build-locally-with-azure-sql-database-container-now-in-public-preview/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-17T23:23:52+00:00",
-    "summary": "Azure SQL Database container: build locally, test continuously, ship to Azure. Today at Microsoft Ignite, we\u2019re announcing the public preview of Azure SQL Database container\u2014bringing the Azure SQL Database engine into your local development workflow. Build and test applications without provisioning a cloud database for every developer or test run. Run natively on x64 or [\u2026] The post Build locally with Azure SQL Database container, now in public preview appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "64e41317df4b32771e27a6518a76e0fa67d8f7bd66fa63115a9ebda8c23e8c77",
-    "title": "[Launched] Generally Available: Semantic Reranker in Azure Cosmos DB",
-    "url": "https://azure.microsoft.com/updates?id=577520",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:07:42+00:00",
-    "summary": "Semantic Reranker in Azure Cosmos DB improves search relevance by reordering candidate results based on the meaning of the search text and surrounding context. It uses an AI model to evaluate candidate documents and promote the ones that best match the in",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "32eb9d1ead41dbd62b7395838d44f669859abba95ede8fc5f6271e50d5b63f0f",
-    "title": "[In preview] Public Preview: Pod Sandboxing kata-vm-isolation-v2 runtime class",
-    "url": "https://azure.microsoft.com/updates?id=581120",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T23:00:02+00:00",
-    "summary": "Isolated pods should not force a tradeoff between security and startup performance. With classic sandboxed pod flows, every pod boots a new Kata VM, which adds cold-start latency and extra memory overhead before your app begins work.The new kata-vm-isolat",
-    "categories": [
-      "azure",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "806d469ddb55d09ba202958281fbfb7d8aa5b5ad37ecdc8c7de1671986e6804b",
-    "title": "[In preview] Pulic Preview: Azure Elastic SAN Next Generation",
-    "url": "https://azure.microsoft.com/updates?id=581634",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T22:54:18+00:00",
-    "summary": "Azure Elastic SAN Next Generation is now in public preview. Elastic SAN Next Generation keeps the core benefits customers value in Elastic SAN today: a single SAN resource hierarchy to consolidate block storage workloads and dynamically share performance,",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "c4f89160b7609866b25e78424472df4706ed7d9921837dffc62e9b58ffbba80f",
-    "title": "[In preview] Limited Preview: Azure Workload Center for SAP and Azure Copilot Run SAP Agent",
-    "url": "https://azure.microsoft.com/updates?id=581209",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T22:48:10+00:00",
-    "summary": "Azure Workload Center for SAP, together with the Azure Copilot Run SAP Agent, is a workload-aware experience, powered by Workload Virtual Instance (WVI) for operating SAP workloads on Azure. Azure Workload Center for SAP helps teams understand workload he",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "487d38e80d26920d83d7ffe7722fb14db9b1ac4b65167e9695fccc89d8f7f8f7",
-    "title": "[In preview] Limited Preview: Azure Workload Center for Oracle and Azure Copilot Run Oracle Agent",
-    "url": "https://azure.microsoft.com/updates?id=581214",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T22:46:30+00:00",
-    "summary": "Azure Workload Center for Oracle, together with the Azure Copilot Run Oracle Agent, is a workload-aware experience, powered by Workload Virtual Instance (WVI) for operating Oracle workloads on Azure. Azure Workload Center for Oracle helps teams understand",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "e069418697c8940147e2dc07559dca1574004086827944dd7006bf954995cfbe",
-    "title": "[In preview] Public Preview: Database Agent for SQL with contextual Copilot",
-    "url": "https://azure.microsoft.com/updates?id=580091",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T22:43:01+00:00",
-    "summary": "Database Agent now gives you AI-generated, evidence-grounded recommendations for detected database issues, including why the issue matters, the likely cause, and the recommended next step. Recommendations draw on available issue evidence and Microsoft-aut",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "a141db1392747b89f3e21812f50928ae56ceb2c43fb102bc968758992e4995cf",
-    "title": "[Launched] Generally Available: Database Hub real-time performance dashboards",
-    "url": "https://azure.microsoft.com/updates?id=579644",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-17T22:42:06+00:00",
-    "summary": "Database Hub in Microsoft Fabric gives you built-in, real-time performance dashboards for Microsoft SQL, Azure Database for PostgreSQL flexible server, and Azure Cosmos DB in one place. From the Performance page, you can track CPU, memory, storage, IO, co",
-    "categories": [
-      "azure",
-      "ef-data"
     ]
   }
 ]

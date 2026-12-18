@@ -1,5 +1,137 @@
 [
   {
+    "id": "0b7ae54550edbe4dad890558a6bb59220b9db3e7f553e4d9b1dd2e207d2d0d8f",
+    "title": "Perplexity\u0027s new agent collaborates with a medley of models",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+    "source": "register",
+    "publishedAt": "2026-12-18T21:24:17+00:00",
+    "summary": "Perplexity for Engineering adds to its namesake company\u0027s confusing product lineup",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "91481a6bec975ab1119077fb986af18d203607a059b5819b3ec409d22755a32d",
+    "title": "Azure.AI.Projects_3.1.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects_3.1.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-18T19:05:34+00:00",
+    "summary": "## 3.1.0 (2026-12-17) ### Features Added - Added experimental \u0060ProjectsLiveClient\u0060, \u0060ProjectsLiveSessionClient\u0060, and \u0060ProjectsLiveSessionClientOptions\u0060 for native GPT Live Voice Agent sessions, including generated event streaming, raw audio, text guidance, Responses tool results, and confirmed native graceful shutdown. - Native Live connections require TLS-protected WebSocket endpoints and use the authentication token provider\u0027s options factory. - Added opt-in Voice Agent realtime tracing for connections, sessions, responses, tool milestones, audio usage, cancellation, and errors using the existing Foundry GenAI tracing settings. Added correlated, payload-free realtime diagnostic logs. - Included first-text/audio latency, reported audio formats and sample rates, session audio totals, consistent session lifecycle events, and bounded opt-in transcript/tool message content in Voice Agent telemetry. - Added rubric-based evaluator definitions and quality warnings for rubric generation. - Ad",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "143705c127d8191fa18d9b594363c15cdf539e8712c85e8041482c7aa9b77642",
+    "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+    "url": "https://azure.microsoft.com/updates?id=583590",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-18T18:22:05+00:00",
+    "summary": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer\u0027s virtual network (VNet), and to networks connected to it, through a single managed gateway. Customers can",
+    "categories": [
+      "azure"
+    ]
+  },
+  {
+    "id": "a4a461c141a1ae6b1174e3f78ed70f23466deea46d297fd4163e99221b00153a",
+    "title": "Azure.ResourceManager.PostgreSql_1.5.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PostgreSql_1.5.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-18T18:18:12+00:00",
+    "summary": "## 1.5.0 (2026-12-15) ### Features Added - Upgraded API version to \u00602026-10-01\u0060. - Added FIPS mode, immutable backups, and storage auto-grow maximum size (\u0060AutoGrowMaxSizeInMB\u0060) and increment settings. ### Bugs Fixed - Preserved PostgreSQL version types and JSON string serialization when upgrading the service API. - Fixed recursive calls in \u0060PostgreSqlFlexibleServerTuningOptionData\u0060 and \u0060PostgreSqlFlexibleServerDatabaseData\u0060 model factory methods. - Fixed an \u0060ArgumentNullException\u0060 when converting null strings to nullable FIPS and immutable backup modes. ### Other Changes Changes from \u00601.5.0-beta.2\u0060 preview APIs (no breaking changes from GA \u00601.4.2\u0060): - Prefixed \u0060MaintenanceEvent\u0060 and \u0060MajorVersionUpgradePrecheck\u0060 resources, collections, data types, and supporting models with \u0060PostgreSqlFlexibleServer\u0060. - Renamed \u0060DBMigrateNetworkStatus\u0060 to \u0060PostgreSqlFlexibleServerNetworkMigrationStatus\u0060 and \u0060DBNetworkMigrationState\u0060 to \u0060PostgreSqlFlexibleServerNetworkMigrationState\u0060. - Renamed \u0060Create",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "ef-data"
+    ]
+  },
+  {
+    "id": "33fc4dcdafb2ce9201ee7ce47f73c876d0a7079a206c6a5b2921f93830525a6b",
+    "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+    "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+    "source": "register",
+    "publishedAt": "2026-12-18T18:06:04+00:00",
+    "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "73bebdd06a33e11be3f8a37b0a680286ece86504c2b1526ac6c7b7876dbf8dae",
+    "title": "Accelerating the transition to stronger cryptography",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "source": "security",
+    "publishedAt": "2026-12-18T17:00:00+00:00",
+    "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
+    "id": "94e033c1ef77c873e31b18dd360ceae5084664f0c58262a859289ab26b85e329",
+    "title": "MDASH helps teams strengthen cryptography in source code",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+    "source": "security",
+    "publishedAt": "2026-12-18T17:00:00+00:00",
+    "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
+    "id": "a15619c9b701044391590cb53887fa2a04685b70f371fef673d136eeac385cfa",
+    "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+    "source": "register",
+    "publishedAt": "2026-12-18T16:55:00+00:00",
+    "summary": "The EFF wants to know",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "47bd10ed057b7e1fdf8b3af3694b37cdce011f29c0bf277d8bde744f6e89169d",
+    "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+    "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+    "source": "register",
+    "publishedAt": "2026-12-18T16:23:46+00:00",
+    "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "bf86bb83716b39acef3f2689ed2ad1df922be358102da53663f8eb758dd0f3c7",
+    "title": "python-1.29.0",
+    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0",
+    "source": "agent-framework",
+    "publishedAt": "2026-12-18T15:29:55+00:00",
+    "summary": "### Added - **agent-framework-core**: Set token, cost, and time budgets on \u0060AgentLoopMiddleware\u0060. Use loop signals to direct autonomous runs and communicate when they should stop ([#10823](https://github.com/microsoft/agent-framework/pull/10823), [#10817](https://github.com/microsoft/agent-framework/pull/10817)). - **agent-framework-core**: Include MCP server identity on tool and prompt telemetry spans ([#10783](https://github.com/microsoft/agent-framework/pull/10783)). - **agent-framework-tools**: Emit structured logs for shell execution ([#10800](https://github.com/microsoft/agent-framework/pull/10800)). - **samples**: Demonstrate autonomous loop budgets and signals ([#10823](https://github.com/microsoft/agent-framework/pull/10823), [#10817](https://github.com/microsoft/agent-framework/pull/10817)). ### Changed - **agent-framework**: Pin the standard install to Core \u00601.29.0\u0060 and include the updated integration cohort. - **agent-framework-ag-ui**: Stop including executor input and com",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "2134ee52dfd1c03feb96bae59d95ebbba2e0acd6e829b14048c56ba1c9becfc8",
+    "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "source": "register",
+    "publishedAt": "2026-12-18T14:27:00+00:00",
+    "summary": "Password manager\u0027s postmortem reveals holes in endpoint security and software release controls",
+    "categories": [
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
     "id": "44a3ee11939fd511f01d46a32cbdd62328c5e1dfdeb6d1cc03febd128524d091",
     "title": "Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.4",
     "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Microsoft.Azure.WebJobs.Extensions.WebPubSub_1.10.4",
@@ -5370,192 +5502,6 @@
       "ai-agents",
       "azure",
       "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "70366fdc98b8d49e397495f97b052b534e95ffde1cb56c8c119692eb0ff0a005",
-    "title": "Another critical PHP security release has dropped",
-    "url": "https://www.theregister.com/patches/2026/11/18/another-critical-php-security-release-has-dropped/5310911",
-    "source": "register",
-    "publishedAt": "2026-11-18T22:38:12+00:00",
-    "summary": "At least one dangerous RCE bug got a fix on Thursday",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "c94a62290d0da6ba1776cb6a034d50703a83d9e1976216c2c4aa75480a52823c",
-    "title": "Get ready for another critical PHP security release to drop",
-    "url": "https://www.theregister.com/patches/2026/11/18/get-ready-for-another-critical-php-security-release-to-drop/5310911",
-    "source": "register",
-    "publishedAt": "2026-11-18T22:38:12+00:00",
-    "summary": "At least one dangerous RCE bug will get a fix on Thursday",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "8f2f3223fd15a65625de9e4b1d5066a9cca00744eac94385b61b03676c46d056",
-    "title": "AI found more critical bugs in another widely used technology running 225M websites",
-    "url": "https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887",
-    "source": "register",
-    "publishedAt": "2026-11-18T21:11:04+00:00",
-    "summary": "Open source NGINX joins patchapalooza",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "6514dac7b89184f301666017481be258680ee00589b94c26fd1c6e01e05a106d",
-    "title": "To rank the world\u0027s biggest supercomputers, we\u0027re gonna need a bigger bench",
-    "url": "https://www.theregister.com/hpc/2026/11/18/to-rank-the-worlds-biggest-supercomputers-were-gonna-need-a-bigger-bench/5310878",
-    "source": "register",
-    "publishedAt": "2026-11-18T20:15:44+00:00",
-    "summary": "AI has birthed some truly colossal supers, they just aren\u0027t on the Top500",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "e01821427177b2cf4bb480ce6e87d0eb9cd4f0580090145f1e519c85bc39840c",
-    "title": "[In preview] Public Preview: AI bot ruleset for Azure Front Door Premium WAF",
-    "url": "https://azure.microsoft.com/updates?id=581604",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-18T18:27:29+00:00",
-    "summary": "Announcing the public preview of the AI bot ruleset for Azure Web Application Firewall (WAF) on Azure Front Door Premium. AI crawlers and agents visit your site for different reasons, and you may want to allow some but not others. Robots.txt only works wh",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "f98c454099838bcb3128e0427555f02ba60ab4f71f0a2789e624a6be610ecc6c",
-    "title": "Announcing: The new Azure Databricks on Azure Government is now in Beta",
-    "url": "https://azure.microsoft.com/updates?id=581645",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-18T18:01:03+00:00",
-    "summary": "A new Azure Databricks environment is now available in Beta on Microsoft Azure Government. It brings the modern data and AI platform from global Azure to U.S. public sector agencies and their partners, delivered as a first-party Azure service. The Beta in",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "be420fdfb5ac1c3cc32102e8cc183e7455cb60f7b7aaffa9c925612b2dbfb777",
-    "title": "[Launched] Generally Available: Cross-subscription backup for Azure Virtual Machines in Azure Backup",
-    "url": "https://azure.microsoft.com/updates?id=581048",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-18T18:00:04+00:00",
-    "summary": "Azure Backup now supports cross-subscription backup for Azure Virtual Machines, enabling customers to protect VMs using a Recovery Services vault located in a different Azure subscription within the same tenant.This capability allows organizations to cent",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "a531e783a5357eddc77176dba1c273d390d0937d183b57b21f7e79d7ccedc7aa",
-    "title": "[In preview] Public Preview: AI-powered application and database modernization with Modernize CLI",
-    "url": "https://azure.microsoft.com/updates?id=579943",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-18T17:58:45+00:00",
-    "summary": "Modernize CLI brings application and database modernization together as one connected, agentic journey. It assesses application architecture, dependencies, and cloud readiness while discovering the databases the application relies on and invoking speciali",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "cd1a6b5bae7fd5bd0e25ef6b32278c4226f462dae8bdf894b7e109c6731ecb14",
-    "title": "Microsoft\u0027s official Python agent framework hijacked to distribute malware",
-    "url": "https://www.theregister.com/security/2026/11/18/microsofts-official-python-agent-framework-hijacked-to-distribute-malware/5310858",
-    "source": "register",
-    "publishedAt": "2026-11-18T17:23:37+00:00",
-    "summary": "In today\u0027s how-could-things-get-worse-for-Microsoft news, it seems someone\u0027s GitHub org admin creds have been compromised",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "b16529c64c250181a6c406ac85009997e693dd0b7da2d007684d1f8296930a61",
-    "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
-    "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
-    "source": "foundry",
-    "publishedAt": "2026-11-18T17:00:54+00:00",
-    "summary": "What is new for hosted agents in Foundry Agent Service at Ignite 2026: shared subnet IPs, private CA trust, network egress controls, deployment to your own AKS clusters, resilient execution and memory snapshots. The post Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents"
-    ]
-  },
-  {
-    "id": "19f48b065b5191ee6a5ff9dcebb7f943bdccc606cad7c730a230e63a0f008785",
-    "title": "Browser Automation Tool in Microsoft Foundry : Ignite\u201926 Announcements",
-    "url": "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
-    "source": "foundry",
-    "publishedAt": "2026-11-18T17:00:47+00:00",
-    "summary": "Enterprise-ready cloud browsers for every Foundry agent: MCP action batching, Live View and Take control, session recording, VNet injection, browser proxy, profile reuse, secret management, and CAPTCHA handling. The post Browser Automation Tool in Microsoft Foundry : Ignite\u201926 Announcements appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents"
-    ]
-  },
-  {
-    "id": "63e69490abe21c550ffe580e1a5b5f8d2c0fec1229f139a87c22a5d2cbdee597",
-    "title": "The Foundry Dev Pack is here: build Foundry agents your way",
-    "url": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/",
-    "source": "foundry",
-    "publishedAt": "2026-11-18T17:00:39+00:00",
-    "summary": "Your next agent can start wherever you like to build: in your editor, at the terminal, or with your favorite coding agent. At Microsoft Ignite, we\u2019re making that first step easier: the Foundry Dev Pack (aka.ms/foundrydevpack) is now generally available, bringing the Microsoft Foundry developer tools to your machine in a single install. Move from [\u2026] The post The Foundry Dev Pack is here: build Foundry agents your way appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents"
-    ]
-  },
-  {
-    "id": "5aed11bfb3bc63bb33783e788f7cc7c2891eb519c832c66e9cdfef5b8be0dd8f",
-    "title": "What\u2019s new in Foundry Agent Service at Ignite 2026",
-    "url": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
-    "source": "foundry",
-    "publishedAt": "2026-11-18T17:00:28+00:00",
-    "summary": "Your customers don\u2019t judge agents by how well they demo. They judge them by whether the work gets done: the case resolved, the report delivered, the follow-up sent. That takes more than a model. It takes the right context and tools, a runtime that holds up under real demand, and a way to keep improving [\u2026] The post What\u2019s new in Foundry Agent Service at Ignite 2026 appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents"
-    ]
-  },
-  {
-    "id": "19f28f0c0d925ff47d45545c02fd3be353df89f3ed8edd968af233cd9dcf5e33",
-    "title": "Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry",
-    "url": "https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/",
-    "source": "foundry",
-    "publishedAt": "2026-11-18T17:00:18+00:00",
-    "summary": "Connecting one tool to one agent is not hard. The challenge is managing a useful set of tools and agentic capabilities across a fleet of production agents at scale. Every new agent shouldn\u2019t require you to build the same integrations, copy the same instructions, and troubleshoot the same dependencies. And adding a useful capability shouldn\u2019t [\u2026] The post Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents"
-    ]
-  },
-  {
-    "id": "4fb75e9223501829ffad23ae488e920b0259b2ef5eb0ba8c2f69ed4400a9e324",
-    "title": "The wrong setting for AI cache can cost you a lot of cash",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/18/the-wrong-setting-for-ai-cache-can-cost-you-a-lot-of-cash/5310831",
-    "source": "register",
-    "publishedAt": "2026-11-18T16:17:00+00:00",
-    "summary": "Beware of the temptation to drop just a few more dollars to get the work done",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "7d3796d0cf4b9146f15cf85f1c9f1ec04cb2ee396e576c4ca13752b227b9da8a",
-    "title": "AI-powered cyber threats are changing the rules of enterprise recovery",
-    "url": "https://www.theregister.com/security/2026/11/18/sponsored-ai-powered-cyber-threats-are-changing-the-rules-of-enterprise-recovery/5310515",
-    "source": "register",
-    "publishedAt": "2026-11-18T15:00:00+00:00",
-    "summary": "SPONSORED POST: As cyberattacks become more sophisticated, organisations need to look beyond prevention and ensure they can recover critical data quickly and reliably",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

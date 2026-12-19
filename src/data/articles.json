@@ -1,5 +1,17 @@
 [
   {
+    "id": "72c5a3bf206a4ed1fddec01bafd24b15e24e3699e0dd08e76a1e956e0dc8ef97",
+    "title": "My Coding Workflow With AI Agents",
+    "url": "https://milanjovanovic.tech/blog/my-coding-workflow-with-ai-agents",
+    "source": "milan",
+    "publishedAt": "2026-12-19T00:00:00+00:00",
+    "summary": "You can run parallel Claude Code agents on one repository by giving each agent a small task and a separate git worktree.",
+    "categories": [
+      "ai-agents",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
     "id": "0b7ae54550edbe4dad890558a6bb59220b9db3e7f553e4d9b1dd2e207d2d0d8f",
     "title": "Perplexity\u0027s new agent collaborates with a medley of models",
     "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
@@ -58,6 +70,18 @@
     "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
     "categories": [
       "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "868601475200d324b20e409174d96bbf001497ae17bc9f669d1b175f84bd7046",
+    "title": "Strengthening security through modernization",
+    "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+    "source": "azure-blog",
+    "publishedAt": "2026-12-18T17:00:25+00:00",
+    "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure Blog .",
+    "categories": [
+      "azure",
       "security-identity"
     ]
   },
@@ -5415,93 +5439,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "f5febfd84865336f6f820ca0dcb7c0f40357a1943336697684dbf831560ae624",
-    "title": "Diagnosing thread pool starvation from a .NET dump with an AI agent",
-    "url": "https://www.meziantou.net/diagnosing-thread-pool-starvation-from-a-dotnet-dump-with-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-19T12:00:00+00:00",
-    "summary": "Thread pool starvation does not hang the application, it makes it slow, and it makes it slow in a way that no profiler flags: the CPU is idle, no query is slow, and every individual operation looks fine. What is wrong is that the pool has no thread left to run the next work item, because the previous ones are all blocked waiting for something. This is also the case where an agent saves the most time,\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "9a1da5a03b8814c19771d564b446aca65b073ffbecf469ece516f074c0699061",
-    "title": ".NET 11 : ASP.NET Core: Union Type Support, OpenAPI 3.2 by Default and Blazor AI Components",
-    "url": "https://www.infoq.com/news/2026/11/asp-net-11-release/",
-    "source": "infoq-dotnet",
-    "publishedAt": "2026-11-19T11:27:00+00:00",
-    "summary": "Microsoft has released ASP.NET Core in .NET 11. The update adds C# union type support in JSON bodies, asynchronous validation for Minimal APIs, OpenAPI 3.2 by default, and SignalR authentication refresh. Blazor gains a CacheView component, client-side validation for static SSR forms, opt-in circuit pause for inactive tabs, and experimental AI components. Zstandard compression is on by default. By Almir Vuk",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "06ebeabb5e45d05de5cfccfa32eae72ca9961fe815848f485f59974f6e732edb",
-    "title": "TfL takes Oyster photocard website offline after attackers compromise customer accounts",
-    "url": "https://www.theregister.com/security/2026/11/19/tfl-takes-oyster-photocard-website-offline-after-attackers-compromise-customer-accounts/5310985",
-    "source": "register",
-    "publishedAt": "2026-11-19T11:01:00+00:00",
-    "summary": "Around 265,000 customers potentially affected as London transport operator grapples with another security breach",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "171fad8a186e76437b66f677faaa20a4d2ebbfadde86ea920c7b3512ee8f074f",
-    "title": "Uncensored AI models are thriving on code hosting platforms",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/19/uncensored-ai-models-are-thriving-on-code-hosting-platforms/5310891",
-    "source": "register",
-    "publishedAt": "2026-11-19T09:30:00+00:00",
-    "summary": "Making a mockery of alignment",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "2d3539a8571bd06983105eaa97002c256e6b5c4c3fac3f7899675774ccdc7cf4",
-    "title": "NetWasm 0.10 Speeds up C# on WebAssembly, Now Faster Than Mono AOT",
-    "url": "https://www.infoq.com/news/2026/11/NetWasm-0-10-Faster/",
-    "source": "infoq-dotnet",
-    "publishedAt": "2026-11-19T09:00:00+00:00",
-    "summary": "Summary: NetWasm, an ahead-of-time compiler from C# to WebAssembly, has reworked exception handling, bounds-check elimination, SIMD and division in its 0.10 series. Across more than 2000 benchmark cases, the project reports running in 0.41 times the time of Mono AOT\u2019s WASI build. By Edin Kapi\u0107",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "13d86298184166678976beccdf0594b1bc9e5aca38a2aa77fe6fe62773212690",
-    "title": "Azure.Data.AppConfiguration_1.11.2",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Data.AppConfiguration_1.11.2",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-19T03:34:34+00:00",
-    "summary": "## 1.11.2 (2026-11-19) ### Other Changes - Improved Microsoft Entra ID authentication audience inference for additional App Configuration endpoint formats.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "726e7c626a1bfaf63996dbccc2eb4e1be429d4cd2b5f9d48543c80222d49ea7c",
-    "title": "Azure.AI.Projects.Agents_3.0.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects.Agents_3.0.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-18T22:46:13+00:00",
-    "summary": "## 3.0.0 (2026-11-12) ### Breaking Changes - \u0060AzureFunctionDefinitionFunction\u0060 was removed, please use the same class from \u0060Azure.AI.Extensions.OpenAI\u0060. - Renamed \u0060GenerateVoiceAgentRequest\u0060 to \u0060GenerateVoiceAgentContent\u0060 and \u0060UpdateToolboxRequest\u0060 to \u0060UpdateToolboxContent\u0060. - Removed the \u0060AgentCard(string, IEnumerable )\u0060 and \u0060VersionSelector(IEnumerable )\u0060 constructors. Use the parameterless constructors and set \u0060Version\u0060/\u0060Skills\u0060 and \u0060VersionSelectionRules\u0060 with initializers. - \u0060TelephonyTransferTarget\u0060 constructor no longer takes \u0060name\u0060; set the \u0060Name\u0060 property instead. - \u0060AgentReference\u0060 class was removed, please use class \u0060AgentReference\u0060 from \u0060Azure.AI.Extensions.OpenAI\u0060 package. - \u0060MCPToolboxTool\u0060 was renamed to \u0060McpToolboxTool\u0060. - \u0060PSTNTelephonyTransferDestination\u0060 was renamed to \u0060PstnTelephonyTransferDestination\u0060. - The order of \u0060GetAgentVersionsAsync\u0060 and \u0060GetAgentVersions\u0060 arguments was changed. Now it is \u0060string agentName, bool? includeDrafts, int? limit = default, AgentLis",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
     ]
   }
 ]

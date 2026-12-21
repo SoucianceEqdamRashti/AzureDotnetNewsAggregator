@@ -1,5 +1,182 @@
 [
   {
+    "id": "172521f9f136d68bae0618a0e77499bd5ce15fea0cfbfbfa06cd998b2aa5d34d",
+    "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+    "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+    "source": "register",
+    "publishedAt": "2026-12-21T16:31:00+00:00",
+    "summary": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "3c2540f06d0c6ae08c012da544869c78d7c972113117fb6c293ad6923fe347dc",
+    "title": "Converting HTML to Markdown",
+    "url": "https://www.meziantou.net/convert-html-to-markdown-in-dotnet-with-meziantou-framework-htmltomarkdown.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-21T12:00:00+00:00",
+    "summary": "In this post, we\u0027ll explore Meziantou.Framework.HtmlToMarkdown. This package, under MIT license, allows you to convert HTML fragments to Markdown, with options to choose the Markdown style. When you need to turn HTML snippets into Markdown, doing it with ad-hoc regular expressions quickly becomes hard to maintain. Typical use cases are: Content migration from an HTML-based system to Markdown files\u2026",
+    "categories": [
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "68da90de8e806428b6d15a8e319b7f1a1aad506719919dff30db238fb5d00298",
+    "title": "Hey, AI labs. We have something you need and this time you can\u0027t steal it",
+    "url": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
+    "source": "register",
+    "publishedAt": "2026-12-21T09:30:00+00:00",
+    "summary": "Make us an offer. It\u0027s payback time",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "ac140b1fce53521b389bc0ed67be502dc314f26ecf61b6ebce33b356e06ad543",
+    "title": "Azure.ResourceManager.IotOperations_1.3.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.IotOperations_1.3.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T08:35:27+00:00",
+    "summary": "## 1.3.0 (2026-12-17) ### Features Added Upgraded to api-version 2026-10-01: - Added \u0060IotOperationsInstanceData.SkuName\u0060 and \u0060IotOperationsInstanceSkuName\u0060 to support configuring instance billing SKUs. - Added \u0060DataflowGraphDestinationNodeSettings.OutputSchemaSettings\u0060, \u0060DataflowGraphDestinationSchemaSettings\u0060, and \u0060DataflowGraphDestinationSchemaSerializationFormat\u0060 for configuring dataflow graph destination output schemas. - Added \u0060CertManagerIssuerRef(CertManagerIssuerKind, string)\u0060 constructor overload so \u0060Group\u0060 is optional.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "11da2d2e6800a2f249b7919d1c71eda6238c42ae083f8cc94e86e823ade0deca",
+    "title": "Azure.ResourceManager.ContainerInstance_1.4.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerInstance_1.4.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T08:35:15+00:00",
+    "summary": "## 1.4.1 (2026-12-12) ### Bugs Fixed - Fixed JSON wire serialization of \u0060ContainerInstanceAzureFileVolume.UserAssignedIdentityClientId\u0060 to use \u0060\u0022userManagedIdentityClientId\u0022\u0060 per the \u00602026-07-01\u0060 API specification while keeping the \u0060UserAssignedIdentityClientId\u0060 public property name backward-compatible. - Preserved the 1.4.0 optional parameter default values on the \u0060[EditorBrowsable(EditorBrowsableState.Never)]\u0060 \u0060ArmContainerInstanceModelFactory\u0060 compatibility overloads (\u0060ContainerGroupData\u0060, \u0060ContainerGroupProfileData\u0060, \u0060NGroupData\u0060, and \u0060NGroupPatch\u0060), and fixed the \u0060ContainerGroupData\u0060 compatibility overload to forward \u0060containerGroupProvisioningState\u0060 to \u0060ProvisioningState\u0060. - Fixed \u0060ArmContainerInstanceModelFactory.ContainerGroupData\u0060 (including the \u0060[EditorBrowsable(EditorBrowsableState.Never)]\u0060 \u0060osType\u0060 overload), \u0060ContainerInstanceContainer\u0060, and \u0060InitContainerDefinitionContent\u0060 to populate every supplied value; several arguments were previously ignored. - Fixed \u0060SetTags\u0060 and \u0060",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "0e99b8ec973190aab26486114608c6e4e5e7417cf9c13b3b0bc1c779106f5b2e",
+    "title": "Azure.ResourceManager.Compute.BulkActions_1.2.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Compute.BulkActions_1.2.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T08:09:56+00:00",
+    "summary": "## 1.2.0 (2026-12-16) ### Features Added The following capabilities are new since the \u00601.1.0\u0060 GA release and were introduced across the \u00601.2.0-beta.*\u0060 releases: - Added support for bulk virtual machine creation through \u0060LocationBasedBulkCreateResource\u0060 and \u0060LocationBasedBulkCreateCustomResource\u0060. Bulk creation supports shared VM configuration; custom bulk creation also supports explicit VM names or generated name prefixes and per-VM overrides. - Added availability-zone placement policies, included and excluded zones, and extended-location targeting, with per-VM placement overrides for custom bulk creation. - Added Spot VM configuration through \u0060BulkActionVMProperties.Priority\u0060, \u0060BillingMaxPrice\u0060, and \u0060EvictionPolicy\u0060. - Added get and list operations for bulk-create resources, long-running operation polling, pageable per-VM operation status, and resolved VM details for custom bulk creation. - Added capacity and placement recommendations for bulk start operations through \u0060BulkActionExecu",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "24f80ddff8d9b0503f2f9e88e422752c25a3e03612ffa673ab84203df51b8aad",
+    "title": "Azure.ResourceManager.ContainerRegistry_1.5.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerRegistry_1.5.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T08:07:26+00:00",
+    "summary": "## 1.5.0 (2026-12-15) ### Features Added - Updated the default API version to \u00602026-11-01\u0060 for the stable release. - Added stable support for regional registry endpoints and IPv4/IPv6 dual-stack connectivity. ### Bugs Fixed - Fixed \u0060ConnectedRegistryData.Mode\u0060 so values assigned on request models are serialized to \u0060properties.mode\u0060 and values returned by the service are deserialized into \u0060Mode\u0060 (regressed in \u00601.5.0-beta.3\u0060 through \u00601.5.0-beta.5\u0060). - Fixed \u0060CheckContainerRegistryNameAvailability\u0060 to honor \u0060ArmClientOptions.SetApiVersion(ContainerRegistryResource.ResourceType, ...)\u0060 again (regressed in \u00601.5.0-beta.3\u0060 through \u00601.5.0-beta.5\u0060). - Fixed \u0060ContainerRegistryImportSource.RegistryAddress\u0060 to accept and serialize bare hostnames such as \u0060\u0022mcr.microsoft.com\u0022\u0060 and preserve absolute addresses as written. Assigning a bare hostname threw \u0060UriFormatException\u0060 in \u00601.5.0-beta.3\u0060 and \u00601.5.0-beta.4\u0060, and serializing it threw \u0060InvalidOperationException\u0060 in \u00601.5.0-beta.5\u0060. - Fixed \u0060ContainerRe",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "0453113d749f955b4d73c38645a43f8ee2c815d1d1c30cf2c1f37ee56355e1da",
+    "title": "Azure.ResourceManager.CosmosDB_1.6.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CosmosDB_1.6.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T08:06:22+00:00",
+    "summary": "## 1.6.0 (2026-12-10) ### Features Added - Upgraded the default API version to \u00602026-07-15\u0060. - Added \u0060BackupRetentionLockExpiresOn\u0060 to account backup policies. - Added \u0060IsPerPartitionAutomaticFailoverEnabled\u0060 to account data, create/update content, and patches. - Added \u0060CosmosDBThroughputBucket\u0060 and \u0060ThroughputBuckets\u0060 to throughput settings. ### Other Changes - Removed APIs introduced only in preview releases that are not available in the stable \u00602026-07-15\u0060 API version.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "6fe35858cb302b279a10f4c8dd6e4ec1c4b0ffcbf0b6b8385523869501af6aba",
+    "title": "Azure.ResourceManager.HybridCompute_1.2.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.HybridCompute_1.2.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T08:06:16+00:00",
+    "summary": "## 1.2.0 (2026-12-10) ### Features Added - Upgraded api-version from \u00602026-07-15\u0060 to \u00602026-09-01\u0060. - Added \u0060VmApplicationResource\u0060, \u0060VmApplicationCollection\u0060, and \u0060VmApplicationData\u0060 to manage VM applications on hybrid machines, accessible via \u0060HybridComputeMachineResource.GetVmApplications()\u0060. - Added \u0060ShouldTreatFailureAsDeploymentFailure\u0060 to \u0060VmApplicationProperties\u0060 and \u0060VmApplicationUpdateProperties\u0060 to control whether an application operation failure causes the deployment to fail. - Added \u0060ClientPublicKey\u0060 property to \u0060HybridComputeMachinePatch\u0060. - Added \u0060TpmTransition\u0060 value to \u0060HybridComputeIdentityKeyStore\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "db6c2d0a1dd4f7843fdf27376278e73510551cab21a8f155bb76064e60f46de2",
+    "title": "Azure.ResourceManager.MachineLearning_1.4.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.MachineLearning_1.4.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T08:06:09+00:00",
+    "summary": "## 1.4.0 (2026-12-10) ### Features Added - Upgraded API version from \u00602026-07-01\u0060 to \u00602026-09-01\u0060. ### Other Changes - Upgraded dependent \u0060Azure.Core\u0060 to \u00601.65.0\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "ef9c763394bc31d1133cac33a65a6f0576bc89748a79c5348b35f768f73ed23d",
+    "title": "Azure.ResourceManager.FrontDoor_1.5.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.FrontDoor_1.5.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T07:51:10+00:00",
+    "summary": "## 1.5.0 (2026-12-12) ### Features Added - Upgraded API version to \u00602026-04-01\u0060. - Added \u0060DisplayName\u0060, \u0060Status\u0060, and \u0060ManagedRuleSetStatus\u0060 to \u0060ManagedRuleSetDefinition\u0060. - Added \u0060ParanoiaLevel\u0060 and \u0060FrontDoorParanoiaLevel\u0060 to \u0060ManagedRuleDefinition\u0060. - Added \u0060Asn\u0060 and \u0060JA4\u0060 values to \u0060FrontDoorWebApplicationFirewallPolicyGroupByVariableName\u0060. ### Other Changes - Regenerated the SDK from TypeSpec after simplifying Front Door C# customizations while preserving the existing public API surface and serialization behavior.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "3d32d52f256904cf9dd3997605bf77d3e7f73799e47beadbd98c10faefcb043f",
+    "title": "Azure.ResourceManager.Confluent_1.3.0-beta.4",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Confluent_1.3.0-beta.4",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T07:39:11+00:00",
+    "summary": "## 1.3.0-beta.4 (2026-12-17) ### Features Added - Upgraded the service API version to \u00602026-12-10-preview\u0060. - Added \u0060ConfluentOfferDetail.SaasResourceId\u0060 (\u0060ResourceIdentifier\u0060) and the corresponding \u0060ArmConfluentModelFactory.ConfluentOfferDetail\u0060 parameter for the ARM SaaS resource ID.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "12bc2436f5c7c9088d9e8e84ef8acdfc23f58846c4fffc20b7dbf08058ad109b",
+    "title": "Azure.ResourceManager.Dell.Storage_1.1.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Dell.Storage_1.1.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-21T06:57:27+00:00",
+    "summary": "## 1.1.0-beta.1 (2026-12-16) ### Features Added - Updated the default service API version for \u0060Dell.Storage\u0060 to \u00602026-03-01-preview\u0060. - Added \u0060DellFileSystemResource.GetLatestLinkedSaas\u0060 and \u0060DellFileSystemResource.GetLatestLinkedSaasAsync\u0060 operations along with the \u0060DellFileSystemLatestLinkedSaasResult\u0060 model (\u0060SaasResourceId\u0060 and \u0060IsHiddenSaas\u0060). - Added a parameterless constructor and the \u0060SaasResourceId\u0060 (\u0060ResourceIdentifier\u0060) property to \u0060DellFileSystemMarketplaceDetails\u0060, making \u0060PlanId\u0060, \u0060OfferId\u0060, and \u0060PlanName\u0060 optional while preserving the existing constructor overload. - Added \u0060ArmDellStorageModelFactory.DellFileSystemLatestLinkedSaasResult\u0060 and updated \u0060ArmDellStorageModelFactory.DellFileSystemMarketplaceDetails\u0060 to support \u0060saasResourceId\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "5289b2fd42776fad0a6d2c93809825ebe3708f31c5e9edd462a3cd68b8a33861",
+    "title": "The Data Foundation for the Agentic Era",
+    "url": "https://intelligence.theregister.com/paper/view/21562",
+    "source": "register",
+    "publishedAt": "2026-12-21T00:00:00+00:00",
+    "summary": "Discover how a unified data foundation helps power autonomous AI agents and helps unlock transformative business value in the agentic era.",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "72c5a3bf206a4ed1fddec01bafd24b15e24e3699e0dd08e76a1e956e0dc8ef97",
     "title": "My Coding Workflow With AI Agents",
     "url": "https://milanjovanovic.tech/blog/my-coding-workflow-with-ai-agents",
@@ -4809,208 +4986,6 @@
     "summary": "The five questions teams ask most when they run hosted agents in their own virtual network: which subnet is the agent subnet, why listing agents times out, why a TLS-inspecting firewall still breaks after you add your CA, how peered VNets and DNS fit, and why a subnet stays in use after you delete an account. The post Hosted agents in your own virtual network: five checks when the Agents page times out appeared first on Microsoft Foundry Blog .",
     "categories": [
       "ai-agents"
-    ]
-  },
-  {
-    "id": "1c8b9a9277a11d2813673bfc1ce0ab72edaf95c11afac3f4bee48842ae8be8cd",
-    "title": "Finding a leak rooted by an event handler or a timer with an AI agent",
-    "url": "https://www.meziantou.net/finding-a-leak-rooted-by-an-event-handler-or-a-timer-with-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-21T12:00:00+00:00",
-    "summary": "The previous post found a leak whose root was a static cache, which is the case everybody recognises. This one has no cache, no static collection, and nothing that looks like storage. It leaks because objects subscribe to an event and because they schedule a timer. Same three commands, but the gcroot chain looks completely different, and the output is large enough that reading it becomes a problem of its\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "b003bb2324fb1dc4c762eb73e9f9ac954e14cc3b2c210331f6d5a325ae38226c",
-    "title": "Azure.Search.Documents_12.1.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.1.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-21T07:59:09+00:00",
-    "summary": "## 12.1.0 (2026-11-13) ### Features Added - Added support for the \u00602026-10-01\u0060 service version, which is now the default. - Added \u0060SearchOptions.MoreLikeThis\u0060 to search for documents similar to an existing document. - Added \u0060querySourceAuthorization\u0060 and \u0060enableElevatedRead\u0060 overloads for document search, \u0060GetDocumentOptions.QuerySourceAuthorization\u0060 and \u0060EnableElevatedRead\u0060 for document retrieval, and \u0060querySourceAuthorization\u0060 on knowledge base retrieval. - Added document-level permission configuration through \u0060SearchField.PermissionFilter\u0060, \u0060OrganizationAccessExpiration\u0060, and \u0060SharepointSiteUrl\u0060; \u0060SearchIndex.PermissionFilterOption\u0060; and \u0060SharePointConnectorAppRegistration\u0060. Permission filters can also be configured through \u0060SimpleField\u0060 and \u0060SimpleFieldAttribute\u0060. - Added \u0060SearchIndexerDataSourceConnection.IndexerPermissionOptions\u0060, \u0060IndexingParametersConfiguration.RefreshAllAcls\u0060, and \u0060SearchIndexerDataUserAssignedIdentity.FederatedIdentityClientId\u0060 for permission ingestion and fe",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "3da247e0dd153e5cf87f24eeaf8b632b5b140b3317878f925a961153858e7d02",
-    "title": "Azure.AI.Projects_3.0.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects_3.0.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-21T02:14:58+00:00",
-    "summary": "## 3.0.0 (2026-11-19) ### Features Added - Uploading of models now can be cancelled. ### Breaking Changes - Added \u0060[Experimental(\u0022AAIP001\u0022)]\u0060 to the following APIs that shipped without the attribute in 2.0.x. Using them now requires suppressing the \u0060AAIP001\u0060 diagnostic. - Types in \u0060Azure.AI.Projects\u0060: \u0060ProjectsScheduleTask\u0060, \u0060TreatmentEffectType\u0060. - Types in \u0060Azure.AI.Projects.Evaluation\u0060: \u0060AgentClusterInsightRequest\u0060, \u0060AgentClusterInsightResult\u0060, \u0060AgentTaxonomyInput\u0060, \u0060AttackStrategy\u0060, \u0060AzureOpenAIModelConfiguration\u0060, \u0060ChartCoordinate\u0060, \u0060ClusterInsightResult\u0060, \u0060ClusterTokenUsage\u0060, \u0060CodeBasedEvaluatorDefinition\u0060, \u0060CronTrigger\u0060, \u0060DailyRecurrenceSchedule\u0060, \u0060EvalResult\u0060, \u0060EvalRunResultCompareItem\u0060, \u0060EvalRunResultComparison\u0060, \u0060EvalRunResultSummary\u0060, \u0060EvaluationComparisonInsightRequest\u0060, \u0060EvaluationComparisonInsightResult\u0060, \u0060EvaluationResultSample\u0060, \u0060EvaluationRunClusterInsightRequest\u0060, \u0060EvaluationRunClusterInsightResult\u0060, \u0060EvaluationScheduleTask\u0060, \u0060EvaluationTaxonomies\u0060, \u0060EvaluationTaxonom",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "1ec9e98479dc06ff55665d5cb6d57eca76ba578563c0a85220a6b4d4a92b960d",
-    "title": "Azure.Storage.Files.DataLake_12.28.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Storage.Files.DataLake_12.28.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-21T01:26:14+00:00",
-    "summary": "## 12.28.1 (2026-11-19) ### Bugs Fixed - Fixed SAS timestamp handling for non-UTC \u0060DateTimeOffset\u0060 values. SAS times are now normalized to UTC before formatting/signing, preventing unintended validity windows in st/se (Start Time, Expiry Time) and related delegation key fields. Affected APIs include: - \u0060DataLakeFileSystemClient.GenerateSasUri(...)\u0060 - \u0060DataLakeFileSystemClient.GenerateUserDelegationSasUri(...)\u0060 - \u0060DataLakePathClient.GenerateSasUri(...)\u0060 - \u0060DataLakePathClient.GenerateUserDelegationSasUri(...)\u0060 - \u0060DataLakeServiceClient.GenerateAccountSasUri(...)\u0060 - \u0060DataLakeSasBuilder\u0060 - Fixed SAS builder/client file system and path name validation to use ordinal comparisons in \u0060DataLakeFileSystemClient\u0060, \u0060DataLakeDirectoryClient\u0060, and \u0060DataLakePathClient\u0060, so culture-equivalent but service-distinct Unicode names are rejected when generating SAS URIs.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "9a9ea28d8ff080569360d2b43a2d56865386d4fb194273e6ff71d53bc80bf74d",
-    "title": "[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS Code",
-    "url": "https://azure.microsoft.com/updates?id=581463",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-21T00:45:13+00:00",
-    "summary": "Microsoft Foundry governance guidance is now available in Foundry Canvas and the Foundry Toolkit for Visual Studio Code. As developers build agents, both experiences surface relevant policies for agent types, models, toolboxes, and guardrails, with warnin",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "2ff7bbd27b82daba7646f36fc2dd77e2c19689211cc590f3ab14e78aa09bc2e7",
-    "title": "[In preview] Public Preview: Microsoft Copilot harness support in Foundry Toolkit for VS Code",
-    "url": "https://azure.microsoft.com/updates?id=581468",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-21T00:43:13+00:00",
-    "summary": "Agent Builder in Microsoft Foundry Toolkit for Visual Studio Code supports prompt agents that use the Microsoft Copilot harness in public preview. Developers can configure tools and skills, edit local YAML definitions, deploy changes to Foundry, and run d",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "03f7c9944b8b88bb822209374fe8789dbf0233c7c8c9d2345782191d2b09a550",
-    "title": "Can C# 15 Union Types Replace the Result Pattern?",
-    "url": "https://milanjovanovic.tech/blog/csharp-union-types-vs-result-pattern",
-    "source": "milan",
-    "publishedAt": "2026-11-21T00:00:00+00:00",
-    "summary": "C# 15 union types can replace the Result pattern. A generic union Result (T, Error) works like the Result class, and a generic validation decorator keeps\u2026",
-    "categories": [
-      "dotnet-csharp",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "82a923cd1deb92c44799494a7f8600450a7c8c36b9a1e7c2b29f718a219bb954",
-    "title": "Retirement: Support for Azure Functions OpenAI Extension ends on April 20, 2027",
-    "url": "https://azure.microsoft.com/updates?id=579952",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-20T23:16:31+00:00",
-    "summary": "Support for Azure Functions OpenAI extension will end on April 20, 2027. Please migrate to OpenAI, Microsoft Foundry, or Azure AI Search SDKs directly, depending on your scenario, by that date. Until you migrate to the appropriate scenario SDK, .NET app",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "7bd6e4568cb471017b3722a4783ddb8244c4e7bbef2eb11b3dce55deb9249964",
-    "title": "Azure.Storage.Blobs.Batch_12.27.2",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Storage.Blobs.Batch_12.27.2",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-20T23:13:13+00:00",
-    "summary": "## 12.27.2 (2026-11-19) ### Other Changes - Upgraded \u0060Azure.Storage.Blobs\u0060 package dependency to 12.30.2",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "257c34e8ed93122eba08de7459ce12e75f31c9a878215be252d3e231ec2a51f4",
-    "title": "Azure.Storage.Files.Shares_12.28.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Storage.Files.Shares_12.28.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-20T23:04:34+00:00",
-    "summary": "## 12.28.1 (2026-11-19) ### Bugs Fixed - Fixed SAS timestamp handling for non-UTC \u0060DateTimeOffset\u0060 values. SAS times are now normalized to UTC before formatting/signing, preventing unintended validity windows in st/se (Start Time, Expiry Time) and related delegation key fields. Affected APIs include: - \u0060ShareClient.GenerateSasUri(...)\u0060 - \u0060ShareClient.GenerateUserDelegationSasUri(...)\u0060 - \u0060ShareDirectoryClient.GenerateSasUri(...)\u0060 - \u0060ShareFileClient.GenerateSasUri(...)\u0060 - \u0060ShareFileClient.GenerateUserDelegationSasUri(...)\u0060 - \u0060ShareServiceClient.GenerateAccountSasUri(...)\u0060 - \u0060ShareSasBuilder\u0060 - Fixed SAS builder/client share and path name validation to use ordinal comparisons in \u0060ShareClient\u0060, \u0060ShareDirectoryClient\u0060, and \u0060ShareFileClient\u0060, so culture-equivalent but service-distinct Unicode names are rejected when generating SAS URIs. - Fixed an issue where conditional create/write flows using structured-message upload validation could classify \u0060409 *AlreadyExists\u0060 responses as non-errors,",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "e0fdd3bc769f8598a037535e8a7137f8931bf67531de5074905b558c69840eb7",
-    "title": "Azure.Storage.Blobs_12.30.2",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Storage.Blobs_12.30.2",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-20T23:03:19+00:00",
-    "summary": "## 12.30.2 (2026-11-19) ### Bugs Fixed - Fixed SAS builder/client resource-name validation to use ordinal comparisons in \u0060BlobBaseClient\u0060 and \u0060BlobContainerClient\u0060, so culture-equivalent but service-distinct Unicode names are rejected when generating SAS URIs. - Fixed an issue where \u0060BlobClient.Upload(..., overwrite: false)\u0060 with upload checksum validation configured as \u0060StorageChecksumAlgorithm.StorageCrc64\u0060 could throw \u0060InvalidDataException\u0060 when the blob already existed. The operation now surfaces the expected \u0060RequestFailedException\u0060 for \u0060409 *AlreadyExists\u0060. - Fixed client-side encryption v1 decryption of ranged downloads so the 16-byte IV is fully read even when the ciphertext stream returns short reads, and a truncated IV now fails instead of silently corrupting plaintext. - Fixed SAS timestamp handling for non-UTC \u0060DateTimeOffset\u0060 values. SAS times are now normalized to UTC before formatting/signing, preventing unintended validity windows in st/se (Start Time, Expiry Time) and ",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "9d09865ccb121d9b36c468b2e2ef14f9ab08807e3b7fd50a098b2455f4af86e7",
-    "title": "Azure.Storage.Queues_12.28.2",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Storage.Queues_12.28.2",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-20T23:03:17+00:00",
-    "summary": "## 12.28.2 (2026-11-19) ### Bugs Fixed - Fixed SAS timestamp handling for non-UTC \u0060DateTimeOffset\u0060 values. SAS times are now normalized to UTC before formatting/signing, preventing unintended validity windows in st/se (Start Time, Expiry Time) and related delegation key fields. Affected APIs include: - \u0060QueueClient.GenerateSasUri(...)\u0060 - \u0060QueueClient.GenerateUserDelegationSasUri(...)\u0060 - \u0060QueueServiceClient.GenerateAccountSasUri(...)\u0060 - \u0060QueueSasBuilder\u0060 - Fixed SAS builder/client queue-name validation to use ordinal comparisons in \u0060QueueClient\u0060, so culture-equivalent but service-distinct Unicode names are rejected when generating SAS URIs.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "71085bb7dbe8b0da648b011e8991c73f47adcb0a18e74914713298f3c03249ab",
-    "title": "[In preview] Public Preview: Programmed Training in Microsoft Foundry",
-    "url": "https://azure.microsoft.com/updates?id=581713",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-20T22:58:28+00:00",
-    "summary": "Programmed Training, an API for building your own post-training loop over open-weight models, is available in public preview in Microsoft Foundry. Access is available by request through the preview sign-up form.Managed training jobs work well when you onl",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "6319052a0aefa469e1e60325350cf2a6c58881312a3d4d904c7c8d40dbd86dd0",
-    "title": "[In preview] Public Preview: Multi-turn evaluation in Microsoft Foundry",
-    "url": "https://azure.microsoft.com/updates?id=581746",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-20T22:56:51+00:00",
-    "summary": "Multi-turn evaluation is now in public preview in Microsoft Foundry. You can assess complete agent conversations against your quality standards, not only individual responses.A response can look correct on its own and still be part of a conversation that",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "7ed1e385f44fc64aef8697a8a007005731622b99e56dc87f42060e44d51d97ec",
-    "title": "Azure.Storage.Common_12.29.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Storage.Common_12.29.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-20T22:52:53+00:00",
-    "summary": "## 12.29.1 (2026-11-19) ### Bugs Fixed - Fixed SAS timestamp handling for non-UTC \u0060DateTimeOffset\u0060 values (e.g. \u0060AccountSasBuilder\u0060). Times are now converted to UTC before formatting/signing to prevent unintended validity windows in st/se and related delegation key time fields. - Fixed an issue where conditional \u0060409 *AlreadyExists\u0060 responses on structured-message requests were incorrectly classified as non-errors, which could cause \u0060InvalidDataException\u0060 to be thrown instead of the expected \u0060RequestFailedException\u0060.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "54dba77600cdab09750131cde6ff6be8d618c416c2afc7252fce032076642c11",
-    "title": "How to Chunk Documents in Azure SQL Database for RAG",
-    "url": "https://devblogs.microsoft.com/azure-sql/how-to-chunk-documents-in-azure-sql-database-for-rag/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-20T22:23:17+00:00",
-    "summary": "Quick answer Azure SQL Database can split text into fixed-size chunks using AI_GENERATE_CHUNKS, with the OVERLAP percentage controlling repeated text between chunks. Store embeddings generated through an external Azure OpenAI endpoint in VECTOR columns, then retrieve passages with VECTOR_DISTANCE or VECTOR_SEARCH. This walkthrough covers both techniques with validated T-SQL; chunking requires compatibility level 170 or [\u2026] The post How to Chunk Documents in Azure SQL Database for RAG appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "ef-data"
     ]
   }
 ]

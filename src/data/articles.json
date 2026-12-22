@@ -1,5 +1,78 @@
 [
   {
+    "id": "32580f67ca4c8642bc0898be1b951715f858029a4fef93d84b09d323b6398254",
+    "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+    "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+    "source": "register",
+    "publishedAt": "2026-12-22T14:16:13+00:00",
+    "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "5c2c269d366a46ee29fd937ba6b9ca0d409c0074640f9e0a51741e8a11823adf",
+    "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
+    "source": "register",
+    "publishedAt": "2026-12-22T13:30:00+00:00",
+    "summary": "Britain\u0027s reliance on taxing wages for revenue could backfire if enough workers get replaced by AI in future",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "fc32a7a3ef01fe04b58c211b69a6d07d079cc21e37ec12ce288746b41e00cac8",
+    "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+    "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+    "source": "register",
+    "publishedAt": "2026-12-22T11:26:00+00:00",
+    "summary": "Stolen application credentials used to rifle through customers\u0027 Microsoft environments, with no timeline for service restoration",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "aa0e1d089bb339658c6cdfe932a8169157fe15ea610ad7b3b28bd884171c8d9a",
+    "title": "Azure.ResourceManager.WorkloadOrchestration_1.1.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.WorkloadOrchestration_1.1.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-22T09:38:50+00:00",
+    "summary": "## 1.1.0-beta.1 (2026-12-22) ### Features Added - Added support for service API version \u00602026-05-01-preview\u0060, which is now the default. - Added solution deployments, solution and configuration-template metadata and schemas, and hierarchy configuration metadata and versions. - Added bulk solution review, unstaging, hierarchy selection, and solution stage and job state information. ### Other Changes - Updated configuration and schema value properties whose wire shape changed from \u0060string\u0060 to \u0060string | object\u0060 in \u00602026-05-01-preview\u0060 to expose \u0060BinaryData\u0060 replacements, and marked the GA 1.0.1 \u0060string\u0060 properties and \u0060string\u0060 constructors as \u0060[Obsolete]\u0060 compatibility shims (when the service returns an object, the obsolete \u0060string\u0060 shims return the raw JSON text): - \u0060EdgeConfigTemplateVersionProperties.Configurations\u0060 -\u003E \u0060ConfigurationsData\u0060 (and \u0060EdgeConfigTemplateVersionProperties(string)\u0060 -\u003E \u0060EdgeConfigTemplateVersionProperties.FromConfigurationsData(BinaryData)\u0060). - \u0060EdgeSchemaVersion",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "a2757ec5e39eed78c05678e64fec2933bd0db703c9064db4e9ce46a90199f2c4",
+    "title": "The missing middle of AI infrastructure",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+    "source": "register",
+    "publishedAt": "2026-12-22T09:00:00+00:00",
+    "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "3219a00f04be9508de35945bbe3537642683b15779a71d6e6f34c3ec7c41dba3",
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+    "source": "security",
+    "publishedAt": "2026-12-22T02:00:00+00:00",
+    "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
     "id": "b4a940a106e13d86be86235765c77291d0ef737ce5de17d0f5dfab2aaa924555",
     "title": "Anthropic\u0027s AI-first language rattles suspicious programmers",
     "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
@@ -5103,19 +5176,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "4ab1c2f54f489a15b80a6d748482f44f9a44f4a31bf8858b399b93d74d435fcb",
-    "title": "Debugging a running .NET application with WinDbg and an AI agent",
-    "url": "https://www.meziantou.net/debugging-a-running-dotnet-application-with-windbg-and-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-22T12:00:00+00:00",
-    "summary": "Every post in this series so far started from a file: a dump, a gcdump, a trace. That works as long as the answer is in memory at the moment the file is written. Some answers never are. A dump can show that a value is wrong. It cannot show who wrote it, because by the time the dump is taken, the write is long gone. That question needs a debugger attached to the running process, one that stops the process\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp",
-      "dotnet-ecosystem"
     ]
   }
 ]

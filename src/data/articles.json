@@ -1,5 +1,77 @@
 [
   {
+    "id": "1ca750439d65d4849b20946625346446f4fe2a07bdf3c686666d3613d482390c",
+    "title": "If someone you love is freaking out about AI, have them read this article",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+    "source": "register",
+    "publishedAt": "2026-12-22T22:48:00+00:00",
+    "summary": "Before you believe the most outlandish claims about AI, consider who\u0027s making them and why",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "ad26b7039f0a9873667f0a20ec863aa86e7565edd6791b496b3ca44335ee75f2",
+    "title": "The Workaround That Outlived the Problem",
+    "url": "https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/",
+    "source": "visualstudio",
+    "publishedAt": "2026-12-22T22:30:52+00:00",
+    "summary": "Open almost any codebase that has been in production for a few years, and you\u2019ll probably find a comment like this one: // Temporary workaround. Remove once the connection issue is resolved. Nobody remembers who wrote it. Nobody is quite sure whether the connection issue was ever resolved. And nobody wants to be the one [\u2026] The post The Workaround That Outlived the Problem appeared first on Visual Studio Blog .",
+    "categories": [
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "0f212865abe03b080a269ef63f4ce0a8f1dcff1521441b57ce1b7f162c8ffcbc",
+    "title": "Azure.Search.Documents_12.2.0-beta.2",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.2.0-beta.2",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-22T20:56:24+00:00",
+    "summary": "## 12.2.0-beta.2 (2026-12-21) ### Features Added - Exposed \u0060KnowledgeBaseModel.Kind\u0060 (\u0060KnowledgeBaseModelKind\u0060), \u0060KnowledgeSource.Kind\u0060 (\u0060KnowledgeSourceKind\u0060), \u0060KnowledgeSourceVectorizer.Kind\u0060 and \u0060VectorSearchVectorizer.Kind\u0060 (\u0060VectorSearchVectorizerKind\u0060), \u0060KnowledgeBaseActivityRecord.Type\u0060 (\u0060KnowledgeBaseActivityRecordType\u0060), \u0060KnowledgeBaseMessageContent.Type\u0060 (\u0060KnowledgeBaseMessageContentType\u0060), \u0060KnowledgeBaseReference.Type\u0060 (\u0060KnowledgeBaseReferenceType\u0060), and \u0060KnowledgeRetrievalReasoningEffort.Kind\u0060 (\u0060KnowledgeRetrievalReasoningEffortKind\u0060). - Exposed \u0060McpServerAuthentication.Kind\u0060 (\u0060McpServerAuthenticationKind\u0060), \u0060McpServerOutputParsing.Kind\u0060 (\u0060McpServerOutputParsingKind\u0060), \u0060SearchIndexKnowledgeSourceBoost.Kind\u0060 (\u0060SearchIndexKnowledgeSourceBoostKind\u0060), \u0060VectorSearchAlgorithmConfiguration.Kind\u0060 (\u0060VectorSearchAlgorithmKind\u0060), \u0060VectorSearchCompression.Kind\u0060 (\u0060VectorSearchCompressionKind\u0060), \u0060VectorQuery.Kind\u0060 (\u0060VectorQueryKind\u0060), \u0060VectorQueryTopicGraph.Kind\u0060 (\u0060VectorSearchTopicGraph",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "1bca5e97c37a975dbc2106915775f309324398b74798881170f01dfbf8de80f9",
+    "title": "Memory-centric design helps AI data centers work smarter, not harder",
+    "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
+    "source": "register",
+    "publishedAt": "2026-12-22T16:00:00+00:00",
+    "summary": "PARTNER CONTENT: A new center of gravity",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "c0c57f6011b7b19bfe7399694a02aa94359fbf0d97bcbec353f459486e15af69",
+    "title": "What if your data analytics agent can learn in between requests?",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-22T16:00:00+00:00",
+    "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
+    "id": "9d6bfc0bd705233c8ddc46a7608864f81b5db31869bcba2a040c3b01070273c7",
+    "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+    "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+    "source": "register",
+    "publishedAt": "2026-12-22T15:00:00+00:00",
+    "summary": "Meet Rambler Bench",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "32580f67ca4c8642bc0898be1b951715f858029a4fef93d84b09d323b6398254",
     "title": "Italy probes Google and Microsoft over moving subscription goalposts",
     "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
@@ -2313,7 +2385,7 @@
     "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
     "source": "devops",
     "publishedAt": "2026-12-09T01:09:05+00:00",
-    "summary": "We are releasing new patches for our self\u2011hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published servicing timelines. Upgrading to a current release may be required for certain security fixes. The most recent [\u2026] The post December patches for Azure DevOps Server appeared first on Azure DevOps Blog .",
+    "summary": "Known issue: We are aware of an issue in Patch 10 affecting live updates in Sprint Taskboards and Kanban Boards. Users may see a \u201CLive updates are not available\u201D message, and changes to boards may not appear automatically. As a temporary workaround, users can refresh the page to see the latest changes. We are working [\u2026] The post December patches for Azure DevOps Server appeared first on Azure DevOps Blog .",
     "categories": [
       "azure",
       "devops-iac",

@@ -1,5 +1,65 @@
 [
   {
+    "id": "bddc1479fe7a7dd26f98c2653e9f0564688f1cf15c1fa1de9a9eede9c716e7f8",
+    "title": "Calling Node.js from .NET",
+    "url": "https://www.meziantou.net/exploring-meziantou-framework-calling-node-js-from-dotnet.htm",
+    "source": "meziantou",
+    "publishedAt": "2026-12-23T12:00:00+00:00",
+    "summary": "The perfect library exists. It has millions of downloads, it is actively maintained\u2026 and it\u0027s on npm. Do you rewrite it in C#? Do you deploy a web service just to call it? You can call it directly. Here is Terser, a JavaScript minifier, called from C#: await using var node = await NodeJsHost.StartAsync(); var result = await node.InvokeAsync\u003CMinifyOutput\u003E(\u0022terser\u0022, \u0022minify\u0022, [\u0022function add(first, second) {\u2026",
+    "categories": [
+      "dotnet-csharp",
+      "dotnet-ecosystem"
+    ]
+  },
+  {
+    "id": "55730b5ba1a810e3ebcfd372b7fb7df4c7b4afac6398877fc9233e91d186f8bd",
+    "title": "Azure.ResourceManager.ResilienceManagement_1.1.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ResilienceManagement_1.1.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-23T09:34:43+00:00",
+    "summary": "## 1.1.0-beta.1 (2026-12-21) ### Features Added - Added support for API version \u00602026-11-30-preview\u0060, including cyber recovery configuration profiles and regional resiliency goals. - Exposed the zonal and regional resiliency requirement models on unified resilience goals.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "58b0c64bd25899ea6f2c9215512c59deeb82a039f9269b73339e5f019bd4570e",
+    "title": "Azure.ResourceManager.Migrate.ContainerAppsAssessments_1.0.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Migrate.ContainerAppsAssessments_1.0.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-23T06:43:28+00:00",
+    "summary": "## 1.0.0-beta.1 (2026-12-21) ### Features Added - Initial preview of the Azure Migrate Container Apps Assessments management client library. - Create, retrieve, list, and delete Container Apps migration assessments. - Retrieve assessment configuration, assessed web applications, managed-environment recommendations, summaries, cost details, and report download links.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "929ffc98f1f0c002677bf2e7e143a945a38d2007b9d9dec8302329f74fcb7a7a",
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "source": "security",
+    "publishedAt": "2026-12-23T03:35:12+00:00",
+    "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
+    "id": "91b1498e93754f497a37bf600eb430e66527b1b495f5b72ca623caf55b4ca3f0",
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+    "source": "security",
+    "publishedAt": "2026-12-23T02:43:08+00:00",
+    "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+    "categories": [
+      "security-identity"
+    ]
+  },
+  {
     "id": "1ca750439d65d4849b20946625346446f4fe2a07bdf3c686666d3613d482390c",
     "title": "If someone you love is freaking out about AI, have them read this article",
     "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
@@ -213,6 +273,18 @@
     "categories": [
       "ai-agents",
       "general-technology"
+    ]
+  },
+  {
+    "id": "aac28601f5be19b9897b9fb92a49f2c021a8fa5ac5293b5575188ca5578a5fd1",
+    "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world\u2019s hardest problems, from the cloud customers trust",
+    "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+    "source": "azure-blog",
+    "publishedAt": "2026-12-21T14:00:00+00:00",
+    "summary": "OpenAI\u0027s GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world\u2019s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog .",
+    "categories": [
+      "ai-agents",
+      "azure"
     ]
   },
   {
@@ -2388,8 +2460,7 @@
     "summary": "Known issue: We are aware of an issue in Patch 10 affecting live updates in Sprint Taskboards and Kanban Boards. Users may see a \u201CLive updates are not available\u201D message, and changes to boards may not appear automatically. As a temporary workaround, users can refresh the page to see the latest changes. We are working [\u2026] The post December patches for Azure DevOps Server appeared first on Azure DevOps Blog .",
     "categories": [
       "azure",
-      "devops-iac",
-      "security-identity"
+      "devops-iac"
     ]
   },
   {
@@ -5174,80 +5245,6 @@
     "categories": [
       "general-technology",
       "security-identity"
-    ]
-  },
-  {
-    "id": "0727945aa590acb29717e59b7cffa26d2e73903bd19237f682c3d90db47c0ecd",
-    "title": "Everything going down at once wasn\u0027t evidence of a conspiracy \u2013 but the truth may be scarier",
-    "url": "https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458",
-    "source": "register",
-    "publishedAt": "2026-11-23T14:04:00+00:00",
-    "summary": "Rogue AI or nation-state hackers would be preferable to the amount of technical debt the past week of wobbling services laid bare",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "db1a4c1f605027d7898b3b8334e20e863e8cf91dca6306833088b156eeec1381",
-    "title": "Norway links energy firm cyberattacks to critical Azure API Management flaw",
-    "url": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598",
-    "source": "register",
-    "publishedAt": "2026-11-23T12:29:00+00:00",
-    "summary": "Microsoft says mitigation is in place, but admins must investigate possible compromise and rotate secrets",
-    "categories": [
-      "azure",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "73fc870ce1d023de51ac14d2f2d486b2166006eac5da056508fff814180fc1b7",
-    "title": "Finding slow requests with Aspire and an AI agent",
-    "url": "https://www.meziantou.net/finding-slow-requests-with-aspire-and-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-23T12:00:00+00:00",
-    "summary": "The previous posts in this series answered questions about one process at one moment: why it crashed, what it waits for, what holds its memory. \u0022Which requests are slow?\u0022 is a different kind of question. The answer is spread over time and often over several processes, and no dump contains it. Distributed traces do. If your application runs under Aspire, every service already sends its traces, logs, and\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "3de9508e8833ebd77e27e5dbe417c38097bfb7b369ff3c694df205fff2c6d932",
-    "title": "Azure.ResourceManager.MongoCluster_1.2.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.MongoCluster_1.2.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-23T09:27:24+00:00",
-    "summary": "## 1.2.0 (2026-11-20) ### Features Added - Upgraded API version to \u00602026-09-01\u0060. - Added member \u0060Planned\u0060 to enum \u0060MongoClusterPromoteOption\u0060. ### Breaking Changes - With API version \u00602026-09-01\u0060, creating a cluster without \u0060MongoClusterStorageProperties.Type\u0060 provisions \u0060PremiumSSDv2\u0060 storage (API version \u00602026-06-01\u0060 used \u0060PremiumSSD\u0060). Set \u0060Type\u0060 explicitly to keep the previous storage type. Omitting \u0060Type\u0060 in an update still leaves the storage type unchanged.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "0acad5e990f52e56ca03dca2587cd6fb5e4a703fead91fe6c191f4e21494ced9",
-    "title": "Azure.ResourceManager.ContainerService_1.11.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerService_1.11.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-23T04:07:06+00:00",
-    "summary": "## 1.11.0-beta.1 (2026-11-18) ### Features Added - Upgraded api-version to 2026-09-02-preview.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "82cf2a2e564dc585bbdeded284299b2113a939408a725f3f351a5e73aef3bce3",
-    "title": "$1 of GPT-5.1 tokens finds new ways around China\u2019s Great Firewall",
-    "url": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
-    "source": "register",
-    "publishedAt": "2026-11-23T00:23:31+00:00",
-    "summary": "PLUS: Lenovo\u0027s infra group finally makes big profit; Indonesia\u2019s glaciers are gone; Australian bank releases its AI bug-finder; and more!",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

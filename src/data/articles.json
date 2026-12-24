@@ -1,5 +1,91 @@
 [
   {
+    "id": "97b254f1a0679b0b6a2ba3c45fc930d01e9ce68c3f8d65103fbe36a6f79ec7f0",
+    "title": "Hacker couple stole CEO\u0027s business phone number by sweet-talking the carrier\u0027s customer service agent",
+    "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+    "source": "register",
+    "publishedAt": "2026-12-24T13:30:00+00:00",
+    "summary": "The carrier didn\u2019t ask for a PIN",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "57a3bb1bae7825ca5673b348e0506a232ad2e487db82db03476eecc058cfcdd4",
+    "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn\u0027t",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+    "source": "register",
+    "publishedAt": "2026-12-24T10:03:00+00:00",
+    "summary": "Is RSI \u0027recursive self-improvement\u0027 or \u0027repeated self-serving incitement\u0027?",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "34c653678e20d21d316417f0ada3c92417508e66206107716f9cbe64f2f9c045",
+    "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+    "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/",
+    "source": "infoq-dotnet",
+    "publishedAt": "2026-12-24T09:46:00+00:00",
+    "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI recordings, per-run MSIX versions, and a security fix. By Almir Vuk",
+    "categories": [
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "ae907f3fd23933e70aa7e750c13490d0e9938d2411a5ed858d9b987f98670919",
+    "title": "Azure.ResourceManager.Chaos_1.2.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Chaos_1.2.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-24T07:38:30+00:00",
+    "summary": "## 1.2.0 (2026-12-10) ### Features Added - Stable release targeting API version \u00602026-11-01\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "6359224ce485715b4876a4918afdf3a61225bfd4bf4848033bcc16e7054606f2",
+    "title": "Azure.ResourceManager.ContainerService_1.11.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerService_1.11.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-24T06:47:36+00:00",
+    "summary": "## 1.11.0 (2026-12-22) ### Features Added - Upgraded api-version to 2026-10-01. - Added control-plane scaling configuration with \u0060ManagedClusterControlPlaneScalingSize\u0060 values \u0060H2\u0060, \u0060H4\u0060, \u0060H8\u0060, and \u0060Disabled\u0060. - Added \u0060ContainerServiceOSSku.Ubuntu2604\u0060. ### Breaking Changes - \u0060ArmClient.GetManagedClusterUpgradeProfileResource\u0060 and \u0060ArmClient.GetAgentPoolUpgradeProfileResource\u0060 now throw \u0060ArgumentException\u0060 when an upgrade-profile resource ID has a singleton name other than \u0060default\u0060 (compared case-insensitively). This validation is by design: these resources always send requests to \u0060/upgradeProfiles/default\u0060; previously, a different name such as \u0060latest\u0060 was accepted but did not change the request target. Use the corresponding resource type\u0027s \u0060CreateResourceIdentifier\u0060 method to construct a matching ID. ### Other Changes - Preview-only APIs introduced in \u00601.11.0-beta.1\u0060 are not included in this stable release targeting API version \u00602026-10-01\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "2989be09dc55540dd830ed62f86dab9feb78e65e5a564a9f773a6e10e9abb5f0",
+    "title": "AI on Kubernetes",
+    "url": "https://intelligence.theregister.com/paper/view/21583",
+    "source": "register",
+    "publishedAt": "2026-12-24T00:00:00+00:00",
+    "summary": "How do you protect AI applications once they become production workloads?",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "2ad78352372629f68aa20f1f704fe1c33d1c80a751f1dce535873437b4456062",
+    "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "source": "security",
+    "publishedAt": "2026-12-23T22:22:29+00:00",
+    "summary": "AI-powered attacks are getting cheaper, but they\u0027re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers\u2019 own conversations reveal appeared first on Microsoft Security Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
     "id": "2a24d2e489fbb39ee4db902e303b2f3c3a79b6c3ac67d188bc3daad65f2343a3",
     "title": "Developers share 3 ways to keep your AI agents from going rogue",
     "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
@@ -4824,129 +4910,6 @@
     "summary": "Microsoft Foundry Ignite 2026 updates for agents, developer tools, models, training, enterprise context, and governance, with continuous improvement. The post What\u2019s new in Microsoft Foundry | Ignite 2026 appeared first on Microsoft Foundry Blog .",
     "categories": [
       "ai-agents"
-    ]
-  },
-  {
-    "id": "e541071035f06a50f0b4bef1bc76c97456f9b5cebc762758cf9e8253b3eec889",
-    "title": "Claude Ship puts AI at the helm of pull request approvals",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/24/claude-ship-puts-ai-at-the-helm-of-pull-request-approvals/5311883",
-    "source": "register",
-    "publishedAt": "2026-11-24T14:29:00+00:00",
-    "summary": "Tired of waiting for a meatbag to approve a change? Anthropic has an agent for that",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "3f120622163cd4406a960865554c666ef80ca00aa1c78cd0ff652b3df81e1c08",
-    "title": "Following a slow request across services with Aspire and an AI agent",
-    "url": "https://www.meziantou.net/following-a-slow-request-across-services-with-aspire-and-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-24T12:00:00+00:00",
-    "summary": "In the previous post, the slow code and the slow queries were in the same service. This time, a request goes through a web shop, a Redis cache, and a catalog service. The trace shows where the time goes, the logs say what the code decided, and the agent needs both. It also shows why an agent\u0027s report deserves a second look, even when the fix is right: the agent found the faulty line, and still got the\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "2a07f630263b44a940c83d94b674d93e8755334ac1edd1788b445ecbd472ebfa",
-    "title": "European Commission confirms personal data stolen in AI-assisted cyberattack",
-    "url": "https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834",
-    "source": "register",
-    "publishedAt": "2026-11-24T11:32:41+00:00",
-    "summary": "EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "ceb59830c4fe83e58ee1f1c2d4c98e16c37c97d273292e8ecd8b8366fecd40cd",
-    "title": "Beyond the prompt: Discovering trusted technical perspectives with your Visual Studio subscription",
-    "url": "https://devblogs.microsoft.com/visualstudio/beyond-the-prompt-discovering-trusted-technical-perspectives-with-your-visual-studio-subscription/",
-    "source": "visualstudio",
-    "publishedAt": "2026-11-24T11:00:58+00:00",
-    "summary": "AI is changing the speed at which developers can produce code. And with this change, a different challenge emerges: how do we ensure that what we\u2019re building is secure, reliable, and maintainable? Not just an immediate answer AI-generated code can look convincing, compile successfully, and even pass critical tests without necessarily meeting an application\u2019s security, [\u2026] The post Beyond the prompt: Discovering trusted technical perspectives with your Visual Studio subscription appeared first on Visual Studio Blog .",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "c6646733c5c63a09f16c5e41f198df9d774e355501ed63fe4fa7179e8091a25c",
-    "title": "InferNode gives Bell Labs\u0027 Inferno OS a 64-bit second wind",
-    "url": "https://www.theregister.com/os-platforms/2026/11/24/infernode-gives-bell-labs-inferno-os-a-64-bit-second-wind/5311704",
-    "source": "register",
-    "publishedAt": "2026-11-24T10:09:00+00:00",
-    "summary": "Plan 9\u0027s successor finds a new role containing AI agents, though its developer says those features are optional",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "3ca93fb7f7cd1cf4710116708629ee879b73f1234ff2f9804a730f2dc91e6008",
-    "title": "Invariant culture string interpolation with [InterpolatedStringHandler]",
-    "url": "https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/",
-    "source": "andrewlock",
-    "publishedAt": "2026-11-24T10:00:00+00:00",
-    "summary": "In this post I show how you can use a custom [InterpolatedStringHandler] to ensure string interpolation formats values using the invariant culture",
-    "categories": [
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "d9a2fb190d9ffe44305f6cff2113911083add8d79e400fa27072289872809ebc",
-    "title": "UK gov invests in defense startup making virtual training ground for AI",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/24/uk-gov-invests-in-defense-startup-making-virtual-training-ground-for-ai/5311707",
-    "source": "register",
-    "publishedAt": "2026-11-24T09:16:00+00:00",
-    "summary": "Britain wants sovereign capability to test whether military AI will work before it gets deployed for real",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "9ef48b75aa02b0be79452ed6232f22a71c9f9b1ab03d1d280f6f4e46cc49fc4b",
-    "title": "Azure.ResourceManager.EventHubs_1.4.0-beta.2",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.EventHubs_1.4.0-beta.2",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-24T06:54:37+00:00",
-    "summary": "## 1.4.0-beta.2 (2026-11-25) ### Features Added - Added long-running namespace update overloads accepting \u0060WaitUntil\u0060 for API version \u00602026-07-01-preview\u0060. Existing \u0060Update\u0060 and \u0060UpdateAsync\u0060 overloads remain supported and wait for completion.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "7fa856727c4f762a3e5e1627e54801278f596c03c413a1834a2b3f4f94e30ff6",
-    "title": "Azure.ResourceManager.KeyVault_1.6.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.KeyVault_1.6.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-24T04:07:10+00:00",
-    "summary": "## 1.6.0-beta.1 (2026-11-17) ### Features Added - Upgraded the API version to \u00602026-10-01-preview\u0060. - Added network security perimeter configuration operations and models. - Added support for managed identities, token binding, cross-tenant access protection, and external protection-key wrapping.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "60874055d807837d196e68c6b324f3241d28f9cece208b3194148fc616ca2785",
-    "title": "Anthropic says Claude solved an age-old math problem, but the written proof is 250,000 pages of slop",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/24/anthropic-says-claude-solved-an-age-old-math-problem-but-the-written-proof-is-250000-pages-of-slop/5311775",
-    "source": "register",
-    "publishedAt": "2026-11-24T00:18:17+00:00",
-    "summary": "If the AI can\u0027t explain what it\u0027s proven, are we actually any closer to understanding?",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

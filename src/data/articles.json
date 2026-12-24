@@ -1,5 +1,29 @@
 [
   {
+    "id": "46fe1229d011bcb577f2cb19fb05a2354c28952b0a2c00e62ad90cc7b95b808a",
+    "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+    "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+    "source": "register",
+    "publishedAt": "2026-12-24T19:24:22+00:00",
+    "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "d366fb18c7ed81888a2868cfb70aa9b856052f7c0a3224f60da4153523041473",
+    "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+    "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+    "source": "register",
+    "publishedAt": "2026-12-24T18:28:16+00:00",
+    "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five years",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "97b254f1a0679b0b6a2ba3c45fc930d01e9ce68c3f8d65103fbe36a6f79ec7f0",
     "title": "Hacker couple stole CEO\u0027s business phone number by sweet-talking the carrier\u0027s customer service agent",
     "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
@@ -4719,197 +4743,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "3967748883b326e172fed73f3602fdce198bd71f278db596f85d24c3cc4e8f69",
-    "title": "All or nothing: distributed transactions in Azure Cosmos DB",
-    "url": "https://devblogs.microsoft.com/cosmosdb/all-or-nothing-distributed-transactions-in-azure-cosmos-db/",
-    "source": "cosmosdb",
-    "publishedAt": "2026-11-24T21:39:03+00:00",
-    "summary": "Azure Cosmos DB for NoSQL can now commit writes across partition keys, containers, and databases as one atomic unit. Distributed transactions are currently in public preview. Every operation commits, or none of them do. Previously, applications that needed atomic operations across multiple logical partitions often relied on application-managed patterns such as sagas and compensating transactions. [\u2026] The post All or nothing: distributed transactions in Azure Cosmos DB appeared first on Azure Cosmos DB Blog .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "4c3d351b51c9ef135c2d301c1a16a6aac55f01370e34b14d9a9f0da6802842d4",
-    "title": "AI godfather Yann LeCun torches Anthropic CEO over AI gatekeeping",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/24/ai-godfather-yann-lecun-torches-anthropic-ceo-over-ai-gatekeeping/5311986",
-    "source": "register",
-    "publishedAt": "2026-11-24T20:57:08+00:00",
-    "summary": "\u2018It\u2019s like the Ottoman Empire banning the printing press for Arabic so they would keep in control of the dogma,\u2019 he says",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "35ed151d37ae4d0073374b9c3ebfa3be919489f369749ff82bf1170263b9bdef",
-    "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET",
-    "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
-    "source": "dotnet-blog",
-    "publishedAt": "2026-11-24T18:05:00+00:00",
-    "summary": "Meet DocumentExtractionClient, a preview .NET API that turns PDFs, images, and other documents into structured content, with a set of starter providers to choose from. The post Introducing DocumentExtractionClient (preview): Extract documents in .NET appeared first on .NET Blog .",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "3dc8fac335d4363f65a3e02c9759012ed8ccbca199389531793c23ddb454b5b8",
-    "title": "[Launched] Generally Available: Azure Site Recovery support for zonal disaster recovery for Ultra disks",
-    "url": "https://azure.microsoft.com/updates?id=582171",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-24T17:48:22+00:00",
-    "summary": "Azure Site Recovery now supports Zone-to-Zone Disaster Recovery (Zonal DR) for Azure Ultra disks. Customers can protect performance-intensive virtual machines across Availability Zones against zonal disruptions by replication and recovering them to anothe",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "c2856147ee310a6791b591a14e26f8336362e913d12e67dba8d14ef1ed9f9fc0",
-    "title": "Azure.ResourceManager.NetApp_1.20.0-beta.2",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.20.0-beta.2",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-24T17:42:45+00:00",
-    "summary": "## 1.20.0-beta.2 (2026-11-24) ### Features Added - Upgraded the default service API version to \u00602026-09-01\u0060. Subvolume operations continue to use \u00602026-08-01\u0060 by default. ### Breaking Changes - The \u00602026-09-01\u0060 service API no longer exposes the geographic namespace origin, asynchronous directory deletion, or bucket Key Vault user-assigned identity settings from \u00602026-08-15-preview\u0060. - The wire value of \u0060NetAppLdapServerType.OpenLdap\u0060 is now \u0060OpenLdap\u0060 rather than \u0060OpenLDAP\u0060, matching the service specification. ### Other Changes - Marked the legacy subvolume types, operations, volume properties, and model factory overloads as obsolete. They remain callable for existing applications. - Marked the legacy Entra ID configuration models, account properties, and model factory overloads as obsolete. They remain callable with a service API version that supports Entra ID configuration.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "061758f00ce99dcaefe5320e9278acde85cec98c05fb14ac474a61863a851551",
-    "title": "Visual Studio November Update \u2013 Faster Workflows, Better Reviews",
-    "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
-    "source": "visualstudio",
-    "publishedAt": "2026-11-24T17:00:00+00:00",
-    "summary": "The November Visual Studio update reduces repeated work in large-solution workflows, adds MSBuild Restore in Open Folder, introduces Copilot Chat\u0027s new engine and work controls, helps organize large pull-request reviews, and adds CSS color previews and IntelliSense. The post Visual Studio November Update \u2013 Faster Workflows, Better Reviews appeared first on Visual Studio Blog .",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "6fb9c1c37182994b7f25362b2530accb5832cfaf4e451f5d6bf2e70e9b1feac5",
-    "title": "Microsoft refreshes Copilot app search for users without an AI subscription",
-    "url": "https://www.theregister.com/personal-tech/2026/11/24/microsoft-refreshes-copilot-app-search-for-users-without-an-ai-subscription/5311895",
-    "source": "register",
-    "publishedAt": "2026-11-24T17:00:00+00:00",
-    "summary": "Meanwhile, Google\u0027s homepage demo leaves a familiar button out of the picture",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "c2606461d816651ddbc8c2f471b0d76b09df8c4aba05d03aee5b964fb0add95e",
-    "title": "An AI coding agent, a browser, and a Mac tool found a financial firm\u0027s access key in under 6 minutes",
-    "url": "https://www.theregister.com/security/2026/11/24/an-ai-coding-agent-a-browser-and-a-mac-tool-found-a-financial-firms-access-key-in-under-6-minutes/5311922",
-    "source": "register",
-    "publishedAt": "2026-11-24T17:00:00+00:00",
-    "summary": "No sophisticated malware or attack framework required",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "008719ce42e973c82d99e9494699ee9977d71eee9fbaeec07ec7e83f3077eab5",
-    "title": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
-    "url": "https://azure.microsoft.com/updates?id=581483",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-24T16:52:07+00:00",
-    "summary": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to the agent\u0027s instructions and function-calling tool descri",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "7eb91bcd1c8af3a6559ccd25a4b62c4a0ae6b0c44733d97b745376b23727f21a",
-    "title": "[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
-    "url": "https://azure.microsoft.com/updates?id=581498",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-24T16:50:47+00:00",
-    "summary": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the gateway-routed en",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "65dfc87d416b1cf4047866b412372f32b35ef77e64dd645911f21f2023951e7a",
-    "title": "[Launched] Generally Available: Use Azure Storage permissions in Azure AI Search and Foundry IQ",
-    "url": "https://azure.microsoft.com/updates?id=581303",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-24T16:49:39+00:00",
-    "summary": "Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, search applications and AI agents return content based on each user\u0027s access. This reduces the need to cre",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "01d4e0260a03c9d0e61c89e0054aabd0cc226020ac3bce19d804f3afabcb73d6",
-    "title": "[In preview] Public Preview: Native A2A passthrough for hosted agents in Foundry Agent Service",
-    "url": "https://azure.microsoft.com/updates?id=581313",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-24T16:48:25+00:00",
-    "summary": "Bring your existing Agent2Agent (A2A) agents to Agent Service without a protocol conversion layer.Previously, Agent Service converted incoming A2A requests to the Responses protocol. With A2A passthrough, Agent Service forwards native A2A requests directl",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "7a2f3ea950a78fdbc47906b80b0c2e99af01d6d978279966ccbc04508ae4e721",
-    "title": "[In preview] Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
-    "url": "https://azure.microsoft.com/updates?id=581318",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-24T16:45:59+00:00",
-    "summary": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "fdee012b42c64d10f1f7a2b5a6545a7ca65c9a18efb265c2091da033ec828cd0",
-    "title": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
-    "url": "https://azure.microsoft.com/updates?id=581323",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-24T16:43:40+00:00",
-    "summary": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "bbd0135254c234fbdad98f8be494017a71b1fe59862c04f1ccf97e1d0daa5cbe",
-    "title": "[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service",
-    "url": "https://azure.microsoft.com/updates?id=581328",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-24T16:42:20+00:00",
-    "summary": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request",
-    "categories": [
-      "ai-agents",
-      "azure"
-    ]
-  },
-  {
-    "id": "f40c9f6c3ab2262e4218707775844545c71c40ff51a21612dedfbac0c6a01ac2",
-    "title": "What\u2019s new in Microsoft Foundry | Ignite 2026",
-    "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
-    "source": "foundry",
-    "publishedAt": "2026-11-24T16:00:51+00:00",
-    "summary": "Microsoft Foundry Ignite 2026 updates for agents, developer tools, models, training, enterprise context, and governance, with continuous improvement. The post What\u2019s new in Microsoft Foundry | Ignite 2026 appeared first on Microsoft Foundry Blog .",
-    "categories": [
-      "ai-agents"
     ]
   }
 ]

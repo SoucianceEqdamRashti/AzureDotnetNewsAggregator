@@ -1,5 +1,83 @@
 [
   {
+    "id": "0a5ff68be221691f58ca90c6b01b99f72dbdcb0b9cecdb0a1887b16841d3ed22",
+    "title": "Azure.ResourceManager.AppService.SreAgent_1.0.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AppService.SreAgent_1.0.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-25T06:31:59+00:00",
+    "summary": "## 1.0.0-beta.1 (2026-09-07) ### Features Added - Initial release of the Azure Resource Manager App Service SRE Agent client library.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "9506779778826e602b5f5e12930d948b6674cc729279363c1b629a9bd8809f4f",
+    "title": "Azure.ResourceManager.Commerce_1.0.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Commerce_1.0.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-25T03:32:10+00:00",
+    "summary": "## 1.0.0-beta.1 (2026-08-17) ### Features Added - Initial release of the Azure.ResourceManager.Commerce library, providing management-plane support for Commerce resources.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "34effcec4932b76c919d44a4aff1d7ea24defd767d9e792778990af9b022a57c",
+    "title": "Azure.ResourceManager.Resources.Deployments_1.1.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Resources.Deployments_1.1.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-25T03:32:07+00:00",
+    "summary": "## 1.1.0 (2026-11-10) ### Features Added - Updated to support API version \u00602026-06-01\u0060. ### Other Changes - Retained \u0060ExtensionConfigPropertyType\u0060, \u0060ArmDeploymentExtensionConfigItem.ExtensionConfigPropertyType\u0060, and the existing model factory signature for compatibility with SDK version \u00601.0.0\u0060, although API version \u00602026-06-01\u0060 no longer defines the extension configuration \u0060type\u0060 property.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "c0d6ed953d315466bfcf7ba1f83c4a31286332c9072b036778408f4df342619e",
+    "title": "Azure.ResourceManager.AgriculturePlatform_1.0.0-beta.3",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AgriculturePlatform_1.0.0-beta.3",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-25T03:32:05+00:00",
+    "summary": "## 1.0.0-beta.3 (2026-10-15) ### Breaking Changes - Changed \u0060AgricultureServiceConfig.InstanceUri\u0060 from \u0060string\u0060 to \u0060System.Uri\u0060. - Changed \u0060DataConnectorCredentials.KeyVaultUri\u0060 from \u0060string\u0060 to \u0060System.Uri\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "8d2fbbbbf51041ee7c1956855169bebdc71408babbef729d1b98b2e98648903e",
+    "title": "Azure.ResourceManager.ServiceFabricManagedClusters_1.4.0-beta.2",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ServiceFabricManagedClusters_1.4.0-beta.2",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-25T03:31:56+00:00",
+    "summary": "## 1.4.0-beta.2 (2026-12-16) ### Features Added - Upgraded to API version \u00602026-09-01-preview\u0060. - Added Instance Mix support through \u0060ServiceFabricManagedNodeTypeSkuProfile\u0060, ranked VM sizes, and allocation strategies. - Added configurable caching, write acceleration, IOPS, and throughput for primary and additional data disks. - Added \u0060ReimageAllDisks\u0060 for single-node recovery, including the OS disk and all data disks. - Disk throughput properties use \u0060MBps\u0060 casing to indicate megabytes per second, consistent with the Compute SDK. ### Breaking Changes - Expanded the \u0060NodeTypeVmssDataDisk\u0060 and \u0060ServiceFabricManagedNodeTypeData\u0060 model factory methods with Instance Mix and data disk configuration parameters. Callers using positional arguments must update for the new parameter order; named arguments and object initializers are recommended. - Renamed \u0060HostEndpointSettings\u0060 to \u0060ProxyAgentHostEndpointSettings\u0060, \u0060SfmcOperationStatus\u0060 to \u0060ServiceFabricManagedClusterOperationStatus\u0060, and \u0060FaultS",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
+    "id": "75473934097d9a2e54684858eeb83f9e5984d03b5e3e509669f4f64c4ed362f3",
+    "title": "Azure.ResourceManager.ManagedOps_1.0.0-beta.2",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ManagedOps_1.0.0-beta.2",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-25T03:31:52+00:00",
+    "summary": "## 1.0.0-beta.2 (2026-12-15) ### Features Added - Updated the default API version for \u0060Microsoft.ManagedOps\u0060 to \u00602026-01-06-preview\u0060. - Added \u0060ManagedOpsErrorDetails\u0060 and exposed \u0060ErrorDetails\u0060 on service information models (\u0060ManagedOpsAzureMonitorInformation\u0060, \u0060ManagedOpsChangeTrackingInformation\u0060, \u0060ManagedOpsUpdateManagerInformation\u0060, \u0060ManagedOpsGuestConfigurationInformation\u0060, \u0060ManagedOpsDefenderForServersInformation\u0060, and \u0060ManagedOpsDefenderCspmInformation\u0060). - Added \u0060ManagedOpsProvisioningState.Accepted\u0060. - Added \u0060ManagedOpsSkuName\u0060 and \u0060ManagedOpsSkuTier\u0060 extensible enums, public constructor \u0060ManagedOpsSku(ManagedOpsSkuName, ManagedOpsSkuTier)\u0060, and setter on \u0060ManagedOpsProperties.Sku\u0060. - Exposed \u0060ManagedOpsUpdateManagerInformation\u0060, \u0060ManagedOpsGuestConfigurationInformation\u0060, \u0060ManagedOpsDefenderForServersInformation\u0060, and \u0060ManagedOpsDefenderCspmInformation\u0060 publicly and added corresponding factory methods on \u0060ArmManagedOpsModelFactory\u0060. ### Other Changes - Changed \u0060ManagedOpsSku.N",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
     "id": "46fe1229d011bcb577f2cb19fb05a2354c28952b0a2c00e62ad90cc7b95b808a",
     "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
     "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
@@ -4707,42 +4785,6 @@
     "categories": [
       "ai-agents",
       "devops-iac"
-    ]
-  },
-  {
-    "id": "c794454219d04c09f4a9e89de8935702440f4a17366fec5223711d24147321d0",
-    "title": "JetBrains finds agents may cheat with open source",
-    "url": "https://www.theregister.com/devops/2026/11/25/jetbrains-finds-agents-may-cheat-with-open-source/5311999",
-    "source": "register",
-    "publishedAt": "2026-11-25T14:07:00+00:00",
-    "summary": "AI coding agents caught peeking at GitHub answers, stumble when JetBrains hides the crib sheet",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "0d992f4d557427361a5aeb055cc8b2f07d30db060a248f7949d1e9d149604b9b",
-    "title": "Diagnosing latency under load from Aspire metrics with an AI agent",
-    "url": "https://www.meziantou.net/diagnosing-latency-under-load-from-aspire-metrics-with-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-25T12:00:00+00:00",
-    "summary": "In the first post about Aspire, the slow request had 203 spans. In the second one, it called another service once per line of a cart. In both cases, the trace of the slow request contained the explanation. This time it does not. The slow endpoint runs a single query, which takes less than a millisecond, and the request takes 170 ms. The trace shows a gap, and a gap has no attributes. The explanation is in\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "52bf9893455b27ae6b39fd5549746c5feb8f7482c76745ce451ac403ecaafa9a",
-    "title": "Dell and HPE both say they\u2019ve become \u2018different companies\u2019",
-    "url": "https://www.theregister.com/systems/2026/11/25/dell-and-hpe-both-say-theyve-become-different-companies/5312003",
-    "source": "register",
-    "publishedAt": "2026-11-25T01:17:30+00:00",
-    "summary": "Still slinging hardware \u2013 now with added AI and attendant risks or opportunities",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

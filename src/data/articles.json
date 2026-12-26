@@ -1,5 +1,16 @@
 [
   {
+    "id": "c10eff8a2cd2192f831e0426b54b711bd03af0b810a16c21ab484f0440d7f136",
+    "title": "What Software Engineers Should Learn in 2027",
+    "url": "https://milanjovanovic.tech/blog/what-software-engineers-should-learn-in-2027",
+    "source": "milan",
+    "publishedAt": "2026-12-26T00:00:00+00:00",
+    "summary": "I think 2027 is going to be a catch-up year for a lot of software engineers. Coding by hand is largely over for me, but the reason I\u0027m so efficient with coding\u2026",
+    "categories": [
+      "dotnet-ecosystem"
+    ]
+  },
+  {
     "id": "0a5ff68be221691f58ca90c6b01b99f72dbdcb0b9cecdb0a1887b16841d3ed22",
     "title": "Azure.ResourceManager.AppService.SreAgent_1.0.0-beta.1",
     "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AppService.SreAgent_1.0.0-beta.1",
@@ -4530,120 +4541,6 @@
     "categories": [
       "general-technology",
       "security-identity"
-    ]
-  },
-  {
-    "id": "0b9c6caca5d231251849b6150d9244e0bf6631f8333d80dd75fc3f497da7f862",
-    "title": "Adding custom OpenTelemetry spans so an AI agent can see inside a request",
-    "url": "https://www.meziantou.net/adding-custom-opentelemetry-spans-so-an-ai-agent-can-see-inside-a-request.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-26T12:00:00+00:00",
-    "summary": "The three Aspire posts of this series read telemetry that was already there. The first one counted the spans of a slow request, the second one needed the logs that went with them, the third one needed the metrics of the process. The answer was in the data every time. This time it is not. The slow endpoint runs one query, the query takes 2 ms, and the request takes 371 ms. Its trace has three spans, and\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "4e4feb91bcc05a863661f43043ee8ac05653867d2ff350c5a0d839a41dcd78a1",
-    "title": "Azure.ResourceManager.NetApp_1.20.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.NetApp_1.20.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-26T09:07:57+00:00",
-    "summary": "## 1.20.0 (2026-11-24) ### Features Added - Upgraded the default service API version to \u00602026-09-01\u0060. Subvolume operations continue to use \u00602026-08-01\u0060 by default. ### Breaking Changes - The \u00602026-09-01\u0060 service API no longer exposes the geographic namespace origin, asynchronous directory deletion, or bucket Key Vault user-assigned identity settings from \u00602026-08-15-preview\u0060. - The wire value of \u0060NetAppLdapServerType.OpenLdap\u0060 is now \u0060OpenLdap\u0060 rather than \u0060OpenLDAP\u0060, matching the service specification. ### Other Changes - Marked the legacy subvolume types, operations, volume properties, and model factory overloads as obsolete. They remain callable for existing applications. - Marked the legacy Entra ID configuration models, account properties, and model factory overloads as obsolete. They remain callable with a service API version that supports Entra ID configuration.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "d8fb63542e87bcfd3cdb0c1702de7ec4287ce73e904c5b177ebf35d8a51b6837",
-    "title": ".NET MAUI 11 Makes CoreCLR the Default Runtime and Adds Incremental XAML Hot Reload",
-    "url": "https://www.infoq.com/news/2026/11/dotnet-maui-11-coreclr-hotreload/",
-    "source": "infoq-dotnet",
-    "publishedAt": "2026-11-26T08:00:00+00:00",
-    "summary": "Microsoft released .NET 11 with a .NET MAUI update focused on product quality. CoreCLR is now the default runtime on all platforms, and XAML gets incremental hot reload, implicit namespaces and faster resource dictionaries. The release also adds device test templates and passkey support, and raises the minimum Android and Apple platform versions. By Edin Kapi\u0107",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "34ca672e85e146a076ace92eb8b7bc6002449a0c9a594e5d6c4353f7f4e465f1",
-    "title": "Azure.Messaging.WebPubSub.Chat_1.0.0-beta.2",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Messaging.WebPubSub.Chat_1.0.0-beta.2",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-26T04:34:50+00:00",
-    "summary": "## 1.0.0-beta.2 (2026-11-25) ### Features Added - Regenerated the client from service API version \u00602026-08-01-preview\u0060, now the default. - Added pageable listing of rooms, users, topics, and rooms associated with a user. - Added topic creation, retrieval, merge-patch updates, and conditional soft deletion, with topic lifecycle states and conversation metadata. - Added \u0060UpdateTopicOptions\u0060 and typed topic update methods returning the updated topic. - Added \u0060UpdateMessageOptions\u0060 for partial message updates, including explicit null assignments to clear the creator or content. ### Breaking Changes - Renamed \u0060WebPubSubChatConversation.ParentRoom\u0060 to \u0060RoomId\u0060, including the model factory parameter; the wire property remains \u0060parentRoom\u0060. - Renamed typed create-or-replace request parameters from \u0060resource\u0060 to \u0060role\u0060, \u0060room\u0060, \u0060member\u0060, \u0060user\u0060, and \u0060topic\u0060. - The typed \u0060UpdateMessage\u0060 and \u0060UpdateMessageAsync\u0060 overloads now accept \u0060UpdateMessageOptions\u0060 instead of \u0060WebPubSubChatMessage\u0060. The \u0060R",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "6b2f64a6617d03b681cd0e533f624388d122a005db9e4479091c089014f1d144",
-    "title": "India\u2019s government ponders cradle to grave AI oversight",
-    "url": "https://www.theregister.com/public-sector/2026/11/26/indias-government-ponders-cradle-to-grave-ai-oversight/5312275",
-    "source": "register",
-    "publishedAt": "2026-11-26T03:42:56+00:00",
-    "summary": "Machines of loving grace to turn social media grumps into services, finger painting into career advice",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "4985acf807a2750c8c018426937f1d3abc064e1b27101859f8e80111a27a9107",
-    "title": "Azure.ResourceManager.ContainerServiceFleet_1.4.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ContainerServiceFleet_1.4.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-26T03:21:56+00:00",
-    "summary": "## 1.4.0-beta.1 (2026-11-16) ### Features Added - Upgraded the service API version to \u00602026-11-02-preview\u0060. - Added identity binding profile management and an Apply operation to apply identity bindings to fleet members selected by label. - Added configurable allowed-failure thresholds for update stages and groups, and failure counts in update run, stage, and group status.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "87d74a250df48a4d7de3b4b2031af9c8f84b4bdd0fdc25db16174759ec23f42d",
-    "title": "Beating the Edge AI Power Wall with Low Voltage Foundation IP",
-    "url": "https://intelligence.theregister.com/paper/view/21381",
-    "source": "register",
-    "publishedAt": "2026-11-26T00:00:00+00:00",
-    "summary": "Edge\u2011AI systems are moving intelligence closer to where the data originates",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "25a3ea87da70d31a9144c93373264c24a5e2f04fc8da5361c32ee7e2aa4d7735",
-    "title": "Azure.ResourceManager.RecoveryServices_1.5.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.RecoveryServices_1.5.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-25T23:28:53+00:00",
-    "summary": "## 1.5.0 (2026-11-10) ### Other Changes - Upgraded the service API version to 2026-11-01.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "b9d14016def30df0e3755b08bc69267e69e2c8d35a010c577017cfe2a1047449",
-    "title": "Azure.ResourceManager.RecoveryServicesSiteRecovery_1.4.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.RecoveryServicesSiteRecovery_1.4.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-25T23:27:04+00:00",
-    "summary": "## 1.4.0 (2026-11-10) ### Features Added - Upgraded the service API version to 2026-11-01.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
     ]
   }
 ]

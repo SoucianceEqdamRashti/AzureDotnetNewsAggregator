@@ -4506,41 +4506,5 @@
       "ai-agents",
       "general-technology"
     ]
-  },
-  {
-    "id": "abacbee203a24ba31bbd0fc9b182d54f3fe2be45e4ac6e1b183c736be76a4875",
-    "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-    "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-    "source": "register",
-    "publishedAt": "2026-11-26T19:04:00+00:00",
-    "summary": "Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "c1f75257c9da6ff77fe1a308554ef7ff16cd42b9bb7104f27a070632289f2254",
-    "title": "Indie web browser Ladybird enters alpha testing",
-    "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914",
-    "source": "register",
-    "publishedAt": "2026-11-26T18:15:00+00:00",
-    "summary": "Upstart engine gets downloadable macOS and Linux builds, but no security guarantees",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "44662ce1cbb4e8952b0e2677f9099ad9aa0b5944ad110a428c0993183c17046c",
-    "title": "Rackspace pulls plug on Spot cloud service after security breach",
-    "url": "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352",
-    "source": "register",
-    "publishedAt": "2026-11-26T14:45:00+00:00",
-    "summary": "Customers face frantic scramble to migrate workloads and rotate compromised credentials",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
   }
 ]

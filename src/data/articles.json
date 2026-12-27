@@ -1,5 +1,17 @@
 [
   {
+    "id": "ec19eb657301476afc43db8b6ff3b4204dc8d4ce2718a1dbe28f1400e2d3653e",
+    "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+    "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+    "source": "register",
+    "publishedAt": "2026-12-27T11:41:00+00:00",
+    "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "c10eff8a2cd2192f831e0426b54b711bd03af0b810a16c21ab484f0440d7f136",
     "title": "What Software Engineers Should Learn in 2027",
     "url": "https://milanjovanovic.tech/blog/what-software-engineers-should-learn-in-2027",
@@ -4393,118 +4405,6 @@
     "summary": "Claude Code can work unattended on a VPS if it runs in a sandbox. I set it up in a Docker dev container on an Ubuntu VPS, with a firewall that only allows the\u2026",
     "categories": [
       "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "782db2f1aaec1b87a6903da9273cd167431d7677b4107439534fdb0b093b121e",
-    "title": "UK government rejects national consultation on AI datacenters",
-    "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-    "source": "register",
-    "publishedAt": "2026-11-27T12:38:00+00:00",
-    "summary": "Ministers point to project-level environmental checks as petition passes 39,000 signatures",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "1e207a668f14dcfc8aaf95018d59a33fc88c59c5e5a4c361e78a87c1c3613d87",
-    "title": "Running tests on a Windows machine over SSH with an AI agent",
-    "url": "https://www.meziantou.net/running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-27T12:00:00+00:00",
-    "summary": "The previous posts of this series gave the agent a dump, a debugger, or the telemetry of a running application. This one gives it something more basic: another machine. The situation is common. You work on a Mac or on Linux, every test passes, you push, and the Windows job of the CI fails. The usual loop is to read the log, guess a fix, push again, and wait ten minutes for the next result. An agent does\u2026",
-    "categories": [
-      "ai-agents",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "ab8d260b0d52b9bd7deb5dd7359b085e069d0c759acfa8f683f06073cb6a7715",
-    "title": "Europe\u0027s AI sovereignty push: Lots of cloud, not much silver lining",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
-    "source": "register",
-    "publishedAt": "2026-11-27T11:32:00+00:00",
-    "summary": "Datacenter spending is booming but the models, the chips, and the clout all live in US and Asia",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "be4571cd100874439dd5e14029fc0a73a89196599d56455593e61589470ffb90",
-    "title": "AI boom leaves network operators waiting up to 18 months for kit",
-    "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
-    "source": "register",
-    "publishedAt": "2026-11-27T10:45:00+00:00",
-    "summary": "Optical equipment prices up around 50% this year as telcos compete with datacenters for components, says RETN",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "177be2c68cd380fc7c266cb4bd1f2268173cd0c729d050124d26c3e0db1b8b8b",
-    "title": "British social security system techies yank services offline following \u0027cyber incident\u0027",
-    "url": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
-    "source": "register",
-    "publishedAt": "2026-11-27T10:01:00+00:00",
-    "summary": "Pensioners assured their funds will arrive as normal",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "3dce68a33aabfc857c5aad63d1447212865789ec47222c0010a177d2140a9561",
-    "title": "Azure.ResourceManager.CognitiveServices_1.8.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CognitiveServices_1.8.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-27T08:01:14+00:00",
-    "summary": "## 1.8.0-beta.1 (2026-11-25) ### Features Added - Upgraded API version to \u00602026-11-15-preview\u0060. - Added management of attached AKS clusters through \u0060CognitiveServicesAccountResource.GetAttachedAksClusters\u0060, \u0060AttachedAksClusterResource\u0060, and related status and configuration models. - Added \u0060CognitiveServicesProjectCostControlResource\u0060 for project-level cost controls and budget settings for cost or token usage, filters, grouping, notifications, and enforcement actions. - Added \u0060CognitiveServicesProjectProperties.ToolControls\u0060 to configure the default tool access policy and explicitly allowed tools. - Added RAI ACS intervention points for agent startup and shutdown and before and after model calls, along with new policy targets. - Added \u0060CognitiveServicesManagedComputeUsage.ScopeId\u0060. - Added \u0060ArcDeploymentModel.AssetId\u0060 and read-only \u0060Version\u0060, and a \u0060force\u0060 option for deleting an Arc deployment when its extension is disconnected. ### Breaking Changes - Changed \u0060TargetClusterId\u0060 from \u0060str",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "96cd5da7df5e708a2d5e961d8f52fc851ff66174d25b33f83d24a01a2441d9e0",
-    "title": "Azure.ResourceManager.Network_1.18.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.18.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-27T05:43:51+00:00",
-    "summary": "## 1.18.0 (2026-11-24) This release ensures no breaking API changes compared with version 1.15.0 only. Versions 1.16.x and 1.17.x have been retracted; compatibility with those versions or previous preview releases is not guaranteed. ### Features Added - Upgraded the default Network API version from 2026-03-01 to 2026-05-01. - Added Application Gateway deployment tiers and confidential compute settings. - Added configurable TCP idle timeouts for Azure Firewall. - Added network adapter indices for network interfaces. - Added load-balancer configuration for network virtual appliances and their inbound security rules, including load distribution and idle timeout settings. ### Other Changes - Regenerated the library from the updated Network specification. - Updated the preview capability API: removed \u0060VirtualNetworkApplianceCapabilityBaseData\u0060. \u0060VirtualNetworkApplianceCapabilityData\u0060 now derives directly from \u0060ResourceData\u0060 and declares \u0060Properties\u0060 itself. - Updated the preview Interconnec",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "194db27227208d54f4a38036e8ea4b42f7e04c2a623c343bcf6d94befffa06d4",
-    "title": "Azure.ResourceManager.Chaos_1.2.0-beta.4",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Chaos_1.2.0-beta.4",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-11-27T04:07:24+00:00",
-    "summary": "## 1.2.0-beta.4 (2026-11-20) ### Features Added - Updated the default API version to \u00602026-11-01\u0060.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "b7b6751c3c5a711d0d1cc5939bc9010f32ade6a323d3aef70956557cb95d2cee",
-    "title": "The token factory never sleeps",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/27/sponsored-the-token-factory-never-sleeps/5311612",
-    "source": "register",
-    "publishedAt": "2026-11-27T01:00:00+00:00",
-    "summary": "SPONSORED FEATURE: Agentic AI turns inference into a round-the-clock production job. Here\u0027s what it takes to keep the tokens flowing in the datacenter you already have.",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

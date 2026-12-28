@@ -1,5 +1,29 @@
 [
   {
+    "id": "329a7e8f92cf985eeac6a46cb6d5f839a014ffeb94919e33b7607bb401148fb4",
+    "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+    "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+    "source": "register",
+    "publishedAt": "2026-12-28T14:01:00+00:00",
+    "summary": "\u0027Patching becomes an overnight emergency,\u0027 former FBI cyber official tells El Reg",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "bd6b5691949f9e4054006a539f3080bd7d3d252857dcebb56866ee3cfcff5d77",
+    "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+    "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+    "source": "register",
+    "publishedAt": "2026-12-28T08:24:00+00:00",
+    "summary": "Researchers are learning to trace models\u0027 inner workings. Can we please call it something better than mechanistic interpretability?",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "ec19eb657301476afc43db8b6ff3b4204dc8d4ce2718a1dbe28f1400e2d3653e",
     "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
     "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
@@ -4394,17 +4418,6 @@
     "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .",
     "categories": [
       "security-identity"
-    ]
-  },
-  {
-    "id": "02bd962bea984fa6535ae3b7055cecbd8139a833a92076e6d228709e4efa8ce4",
-    "title": "I Gave Claude Code Its Own VPS and Locked It in a Sandbox",
-    "url": "https://milanjovanovic.tech/blog/claude-code-sandbox-vps",
-    "source": "milan",
-    "publishedAt": "2026-11-28T00:00:00+00:00",
-    "summary": "Claude Code can work unattended on a VPS if it runs in a sandbox. I set it up in a Docker dev container on an Ubuntu VPS, with a firewall that only allows the\u2026",
-    "categories": [
-      "dotnet-ecosystem"
     ]
   }
 ]

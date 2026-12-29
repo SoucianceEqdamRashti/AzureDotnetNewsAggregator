@@ -1,5 +1,17 @@
 [
   {
+    "id": "0ee058acff572645bd7064cf778291fc84be1719fe4703ff2f2eef9baccb42d9",
+    "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+    "url": "https://azure.microsoft.com/updates?id=583246",
+    "source": "azure-updates",
+    "publishedAt": "2026-12-28T16:59:02+00:00",
+    "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
+    "categories": [
+      "azure",
+      "ef-data"
+    ]
+  },
+  {
     "id": "329a7e8f92cf985eeac6a46cb6d5f839a014ffeb94919e33b7607bb401148fb4",
     "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
     "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",

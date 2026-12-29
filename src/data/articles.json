@@ -1,5 +1,44 @@
 [
   {
+    "id": "1764537346687f8cf8853b49d13083f487895b244c715157efc1e017f2f734ac",
+    "title": "HPE boss says there\u0027s no AI bubble, just a possible shortage of bottomless money",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+    "source": "register",
+    "publishedAt": "2026-12-29T14:47:00+00:00",
+    "summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "fe0599f84941d402bba0b1c3ff5be216ad246675e32e492925538afb343960d7",
+    "title": "Azure.ResourceManager.Network_1.19.0-beta.1",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.19.0-beta.1",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-29T09:01:26+00:00",
+    "summary": "## 1.19.0-beta.1 (2026-12-23) ### Features Added - Upgraded the default Network API version from 2026-05-01 to 2026-07-01. - Added IPv6 address support for Azure Firewall hub IP addresses. - Added geo-linked network security perimeters with creation mode and remote perimeter resource ID settings. - Added Application Gateway TLS server name indication settings for probes and backend settings, including certificate chain, expiry, and server name validation options. ### Breaking Changes - \u0060NetworkSecurityPerimeterCollection.CreateOrUpdate\u0060 and \u0060CreateOrUpdateAsync\u0060 now return polling long-running operations. When passing \u0060WaitUntil.Started\u0060, wait for completion with \u0060WaitForCompletion\u0060/\u0060WaitForCompletionAsync\u0060, or poll with \u0060UpdateStatus\u0060/\u0060UpdateStatusAsync\u0060 until \u0060HasCompleted\u0060 is true, before reading \u0060Value\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "4bfd6caf63e714d28bce1bac75d9d040dc5c57d6d90d43e0c882d9847ae36698",
+    "title": "Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-29T04:45:18+00:00",
+    "summary": "## 1.3.0-beta.2 (2026-12-29) ### Features Added - Upgraded API version to \u00602026-09-25-preview\u0060. - Added Marketplace offer and plan discovery via \u0060PaloAltoNetworksMarketplaceOfferResource\u0060 and \u0060PaloAltoNetworksMarketplaceOfferCollection\u0060. - Added Strata Cloud Manager link-code resolution (\u0060ResolveStrataCloudManager\u0060 / \u0060ResolveStrataCloudManagerAsync\u0060) and \u0060StrataCloudManagerConfiguration\u0060 support on firewall create and update payloads. - Added firewall deployment and traffic settings, including \u0060FirewallMode\u0060, \u0060SessionDrainTimeoutInMinutes\u0060, frontend \u0060IdleTimeoutInMinutes\u0060/\u0060LoadDistribution\u0060/\u0060TcpReset\u0060, and network profile \u0060OutboundIdleTimeoutInMinutes\u0060/\u0060OutboundTcpReset\u0060.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
     "id": "0ee058acff572645bd7064cf778291fc84be1719fe4703ff2f2eef9baccb42d9",
     "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
     "url": "https://azure.microsoft.com/updates?id=583246",

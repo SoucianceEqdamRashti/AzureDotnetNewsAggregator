@@ -1,5 +1,31 @@
 [
   {
+    "id": "541773837b2d64b6493e4beda99479c8adc9b2b96d87f5b2b76d2820b6ab810c",
+    "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+    "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+    "source": "register",
+    "publishedAt": "2026-12-30T11:59:00+00:00",
+    "summary": "Open source database community takes cues from PostgreSQL as it courts developers",
+    "categories": [
+      "ai-agents",
+      "ef-data",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "75fdf51eab4c444f7f6b80a4b820a924274c278febf3140efa11d2d070100bb0",
+    "title": "Azure.ResourceManager.PureStorageBlock_1.1.0",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PureStorageBlock_1.1.0",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-30T06:04:54+00:00",
+    "summary": "## 1.1.0 (2026-12-25) ### Features Added - Added support for API version \u00602026-10-01\u0060. - Added management resources and collections for Volume Groups (\u0060PureStorageVolumeGroupResource\u0060, \u0060PureStorageVolumeGroupCollection\u0060), Recoverable Volume Groups (\u0060PureStorageRecoverableVolumeGroupResource\u0060, \u0060PureStorageRecoverableVolumeGroupCollection\u0060), Volume Group Snapshots (\u0060PureStorageVolumeGroupSnapshotResource\u0060, \u0060PureStorageVolumeGroupSnapshotCollection\u0060), and PureStorage Volumes (\u0060PureStorageVolumeResource\u0060, \u0060PureStorageVolumeCollection\u0060), including POST-based snapshot listing (\u0060PureStorageVolumeGroupResource.GetSnapshots\u0060 / \u0060GetSnapshotsAsync\u0060 returning \u0060PureStorageVolumeGroupSnapshotPostListResult\u0060) and volume/volume group overwrite and recovery operations. - Added Platform Console settings and authentication support (\u0060PlatformConsoleSettings\u0060, \u0060PlatformConsoleAuthenticationConfiguration\u0060, \u0060PlatformConsoleAuthenticationResult\u0060, and \u0060PureStoragePoolResource.ConfigurePlatformConsoleAuthentica",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
     "id": "4b47b9fd497a9b24af0cfbbbda593424e51fa180c1f1fd6257206934f59125fe",
     "title": "Google cries thief as attacker steals code from two AI models",
     "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
@@ -4431,66 +4457,6 @@
     "source": "register",
     "publishedAt": "2026-11-30T15:30:00+00:00",
     "summary": "Generative apps\u0027 share grew fivefold on one network over 18 months, with uploads accounting for 30%",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "8d9b7a45523594d2375dfc2d15839d6cdd4116da75fb08eac402d1801fad726f",
-    "title": "Microsoft keeps Agent Framework offline after malware mess",
-    "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
-    "source": "register",
-    "publishedAt": "2026-11-30T14:45:00+00:00",
-    "summary": "Credential-stealing PyPI releases trigger cleanup warnings, but there\u0027s still no timetable for restoring repo access",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "6bfafff7d8e583b3c8fb28c60562f840d0de044bb865011568f960e432b15442",
-    "title": "Norway\u0027s biggest universities resist an identity crisis made in America",
-    "url": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
-    "source": "register",
-    "publishedAt": "2026-11-30T14:23:43+00:00",
-    "summary": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "10a4fd8ac2ac7e6724891b8db81f86bc2a11c198957bc6e3e464ebe8c4ed4e92",
-    "title": "Image processing in .NET without native dependencies",
-    "url": "https://www.meziantou.net/exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-11-30T12:00:00+00:00",
-    "summary": "In this post, we\u0027ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, process, and draw images in .NET, with code written entirely in C#. In one sentence: more than 20 image formats, including the AVIF and HEIC photos of phones and JPEG XL, more than 60 processing operations, drawing, text in any script, and color management, in a single package with no\u2026",
-    "categories": [
-      "dotnet-csharp",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "938a92f074d5417284af887d82ca9b133a7427fd73ffc6fe7fb96bde5deefbfa",
-    "title": "Your server wasn\u2019t slow, it was waiting. We fixed it with this paper",
-    "url": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
-    "source": "azure-sql",
-    "publishedAt": "2026-11-30T11:47:37+00:00",
-    "summary": "Under the Hood: The Research Behind Microsoft SQL, part 4 This is a really interesting type of engineering paper. No new architecture, no new theory. Just a team looking hard at a bottleneck everyone had accepted for twenty years, and removing it. The bottleneck was a single byte. Yes, really. Concurrent Updates to Pages with [\u2026] The post Your server wasn\u2019t slow, it was waiting. We fixed it with this paper appeared first on Azure SQL Dev Corner .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "1b66191a4861c84666e6709073969386d2750dbeaf50e74f1ad5ed5b0fea9cec",
-    "title": "Jensen\u0027s 11-day vacation woke people up to the fragility of the AI industry",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
-    "source": "register",
-    "publishedAt": "2026-11-30T10:15:00+00:00",
-    "summary": "And don\u0027t get us started about the nightmare this is going to be for Silicon Valley HR departments",
     "categories": [
       "ai-agents",
       "general-technology"

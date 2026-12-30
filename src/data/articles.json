@@ -1,5 +1,41 @@
 [
   {
+    "id": "4b47b9fd497a9b24af0cfbbbda593424e51fa180c1f1fd6257206934f59125fe",
+    "title": "Google cries thief as attacker steals code from two AI models",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+    "source": "register",
+    "publishedAt": "2026-12-29T23:24:30+00:00",
+    "summary": "The FBI is reportedly on the case",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "dd9c8d55f35a67d2cdf49e68c72f2b1d2c8d92414999027b7c5b2cf7c508eb01",
+    "title": "AI-free Haiku OS seeing lots of AI-related activity",
+    "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+    "source": "register",
+    "publishedAt": "2026-12-29T19:58:57+00:00",
+    "summary": "Plus it has a whole new family of LLM-assisted forks",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
+    "id": "b0c49d2403a8341e0bef68f1667b1112bf3cc5bcaf2b5cb0b3d146e948102bc8",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-29T16:00:00+00:00",
+    "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
     "id": "1764537346687f8cf8853b49d13083f487895b244c715157efc1e017f2f734ac",
     "title": "HPE boss says there\u0027s no AI bubble, just a possible shortage of bottomless money",
     "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
@@ -4458,17 +4494,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "5e2510ff7137a94893115ec5d38c3f80727184b9a5ab38aa44a158ac46b491ed",
-    "title": "Defending against ARTEX with Microsoft Perception",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-    "source": "security",
-    "publishedAt": "2026-11-29T18:15:41+00:00",
-    "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .",
-    "categories": [
-      "security-identity"
     ]
   }
 ]

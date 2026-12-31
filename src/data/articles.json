@@ -1,5 +1,18 @@
 [
   {
+    "id": "a050887933fa71f0ccaeb7ef08bda9daee8e1031e914e07107ca65f0a46b1453",
+    "title": "Azure.Template_1.0.3-beta.7232968",
+    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7232968",
+    "source": "azure-sdk-net",
+    "publishedAt": "2026-12-31T02:19:00+00:00",
+    "summary": "## 1.0.3-beta.7232968 (2026-12-30) ### Features Added - Added \u0060WidgetAnalyticsClientSettings\u0060 to support creating a \u0060WidgetAnalyticsClient\u0060 from \u0060IConfiguration\u0060, including configuration-based credential resolution and dependency injection registration.",
+    "categories": [
+      "ai-agents",
+      "azure",
+      "dotnet-csharp"
+    ]
+  },
+  {
     "id": "d08a695ee97c84cb5a98c4a3acbf888ff8f94b63db2e04f09de67f7130a9e2ef",
     "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
@@ -4147,130 +4160,6 @@
     "categories": [
       "ai-agents",
       "general-technology"
-    ]
-  },
-  {
-    "id": "33fbc09284c18ae93da9d1d10ceb564545199134a60b0a6cff1c4b1915b0ee24",
-    "title": "Raspberry Pi moves to daily OS images in the name of security",
-    "url": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
-    "source": "register",
-    "publishedAt": "2026-12-01T14:02:00+00:00",
-    "summary": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "49ac5b4561489332b4041824846ee2a4bf645615c7c5733565aa6c1d7acc3cbb",
-    "title": "UK prime minister urges global safeguards against losing control of AI",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631",
-    "source": "register",
-    "publishedAt": "2026-12-01T13:14:00+00:00",
-    "summary": "Security institute warns automated research could outpace oversight following attack on welfare systems",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "da5f6d6e6e7d2e0509ce86754712bed3041ff64447ce676132739cf317d3fe63",
-    "title": "Reading, converting, and resizing images",
-    "url": "https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-resizing-images.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-12-01T12:00:00+00:00",
-    "summary": "In this post, we\u0027ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, and process images in many formats, such as PNG, JPEG, JPEG XL, WebP, GIF, AVIF, HEIC, and TIFF, with code written entirely in C#. The overview of the package showed what it can do, with a few samples. This post goes into the details. Images come from many places: the HEIC photos of a\u2026",
-    "categories": [
-      "dotnet-csharp",
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "a29a50d749e5f8e6f94734da819fe3d44de9c5c0d8bf6c336ef019a73f6ab421",
-    "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
-    "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-    "source": "register",
-    "publishedAt": "2026-12-01T11:00:00+00:00",
-    "summary": "Government orders three security reviews but offers no timeline for restoring online services",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "2b630edc778b04789675950dfa20d600089fa462d1d2e5d9c9c5441defb3cf36",
-    "title": "AI won\u0027t kill open source. It\u0027ll just work the maintainers into the ground",
-    "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
-    "source": "register",
-    "publishedAt": "2026-12-01T10:15:00+00:00",
-    "summary": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "c8e37795b089344a58db76936634930e3dfc9abec1be693d874a202ef97705ce",
-    "title": "AWS gives itself kick in the PaaS by adding agents for easier deployments",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
-    "source": "register",
-    "publishedAt": "2026-12-01T05:51:17+00:00",
-    "summary": "Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "782fd4d1d92bae8063c1908d6fb364ec085f2e5a763514d36c944b3158845c05",
-    "title": "Phew! AI hasn\u2019t broken encryption and thrown the world into chaos",
-    "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
-    "source": "register",
-    "publishedAt": "2026-12-01T04:19:46+00:00",
-    "summary": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST\u2019s post-quantum standards",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "3d457a058c90cbe444b029af59b5bd1c443c42bb6fe9f7264b713ff144a13605",
-    "title": "Enterprise Live Migrations is now generally available",
-    "url": "https://devblogs.microsoft.com/devops/elm/",
-    "source": "devops",
-    "publishedAt": "2026-12-01T02:01:57+00:00",
-    "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We\u2019re excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we\u2019ve encouraged customers to move their repositories from Azure Repos to GitHub to take advantage of the latest AI-powered and agentic development [\u2026] The post Enterprise Live Migrations is now generally available appeared first on Azure DevOps Blog .",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "devops-iac"
-    ]
-  },
-  {
-    "id": "177a6845ac822d606ccafefb02574623e6edd81ece06b73d62bb41ca25c609b9",
-    "title": "Azure.Search.Documents_12.2.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.2.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-12-01T01:18:35+00:00",
-    "summary": "## 12.2.0-beta.1 (2026-11-20) ### Features Added - Added support for \u00602026-11-01-preview\u0060, now the default service version. Older supported GA service versions remain available. - Added graph queries with typed results, diagnostics, statistics, explain plans, and provenance, along with graph knowledge source extraction, grounding, and retrieval models. Graph retrieval options use \u0060KnowledgeSourceGraphParams\u0060, \u0060KnowledgeSourceGraphProvenanceParams\u0060, and \u0060KnowledgeSourceGraphHydrateDocumentsParams\u0060. - Added topic-graph vector search profiles and discriminated \u0060NoneVectorQueryTopicGraph\u0060, \u0060DiverseVectorQueryTopicGraph\u0060, and \u0060BalancedVectorQueryTopicGraph\u0060 query options. - Added facet-based filter-hint \u0060AutoConfiguration\u0060, knowledge source enrichment caching, and the \u0060Gpt6Astra\u0060, \u0060Gpt6Sol\u0060, \u0060Gpt6Luna\u0060, and \u0060Gpt61Sol\u0060 model names. - Added random scoring profiles with optional query-time seeds and agentic search options. - Restored preview indexer cache, query, and knowledge retrieval capabi",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "bfa13762078173a4588f6c3b9c2379ce3cd3e72ac91c911eaafeedaa321b79c7",
-    "title": "Everything released in November 2026 for Azure Developer CLI",
-    "url": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/",
-    "source": "azure-sdk",
-    "publishedAt": "2026-12-01T00:44:52+00:00",
-    "summary": "The November recap for the Azure Developer CLI (\u0060azd\u0060) . The Microsoft Foundry extension is generally available, and a new Azure Logic Apps Standard extension (preview) packages Logic Apps projects. Extension authors can use infrastructure layers and stable deployment-hook messages. \u0060azd update\u0060 adds support for machine-wide Windows installations, and fixes improve command output, workflow directories, and cancellation. The post Everything released in November 2026 for Azure Developer CLI appeared first on Azure SDK Blog .",
-    "categories": [
-      "ai-agents",
-      "azure"
     ]
   }
 ]

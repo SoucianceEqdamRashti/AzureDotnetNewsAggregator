@@ -1,5 +1,29 @@
 [
   {
+    "id": "d08a695ee97c84cb5a98c4a3acbf888ff8f94b63db2e04f09de67f7130a9e2ef",
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "source": "security",
+    "publishedAt": "2026-12-30T21:00:00+00:00",
+    "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks appeared first on Microsoft Security Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "15d0de84236a8e3f39a19f489052687ced6ef7106bccf9548252e2cd9dbb26ef",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "source": "github-blog",
+    "publishedAt": "2026-12-30T16:00:00+00:00",
+    "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+    "categories": [
+      "ai-agents",
+      "devops-iac"
+    ]
+  },
+  {
     "id": "541773837b2d64b6493e4beda99479c8adc9b2b96d87f5b2b76d2820b6ab810c",
     "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
     "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
@@ -4247,219 +4271,6 @@
     "categories": [
       "ai-agents",
       "azure"
-    ]
-  },
-  {
-    "id": "9038df1db5503dc0a0af75f1ee233c1fb46c46a45f4058c2576bef87ddf2b8b2",
-    "title": "Optimizing AI Infrastructure for Token Economics",
-    "url": "https://intelligence.theregister.com/paper/view/21392",
-    "source": "register",
-    "publishedAt": "2026-12-01T00:00:00+00:00",
-    "summary": "This Analyst Brief shows how tech leaders can use token economics to evaluate AI infrastructure design choices and costs for optimal cost performance.",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "70e28e4e922e8e46ec6626a2521ea5e9e7dd76c98efb521f30e6d9ddc5ade8cc",
-    "title": "[In preview] Public Preview: PITR Immutability",
-    "url": "https://azure.microsoft.com/updates?id=582185",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-30T22:16:45+00:00",
-    "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "515cd2c0743e989e087fa0e02a174909714535d7b467bb52bc698747d55844d2",
-    "title": "ARTEX may be dangerous, but it\u0027s also dumb enough to hack itself",
-    "url": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
-    "source": "register",
-    "publishedAt": "2026-11-30T21:28:18+00:00",
-    "summary": "AI-powered pentesting tool can\u0027t tell its 127.0.0.1 from a hole in the ground",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "d9fddb31f3d3f86f2ebbacb7a4ac7028687cac1a7275974c9ff2eaca76cbd712",
-    "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
-    "url": "https://azure.microsoft.com/updates?id=582195",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-30T21:03:47+00:00",
-    "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "f23c43054290f8f5e9173b19d415035c572855aa2ee4c4717d10bf095a5dc59f",
-    "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-    "url": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
-    "source": "register",
-    "publishedAt": "2026-11-30T20:32:07+00:00",
-    "summary": "Suspected banking malware masquerades as a security product, too",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "032534792d06e5c5ef5e257bf0e4047a410b3d3d7c8fe50895aaee9d520d52ac",
-    "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 \u2013 Azure Database for MySQL",
-    "url": "https://azure.microsoft.com/updates?id=582067",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-30T19:59:11+00:00",
-    "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "099bb6f7adffe1a8b24d13b5d1383d7300e666f0b84c854507de856909014275",
-    "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
-    "url": "https://azure.microsoft.com/updates?id=582247",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-30T19:57:41+00:00",
-    "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "465ce2dd0948b90e6da9ca6832d2baa164e1cfbfa0633e356f3953592ba6a17e",
-    "title": "Token seller proposes encrypting your AI prompts so nobody can read them",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448",
-    "source": "register",
-    "publishedAt": "2026-11-30T19:28:00+00:00",
-    "summary": "New York Token Exchange champions confidential computing to protect sensitive business data",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "a165d6d2148b6b44a6db1e9957c8db5a26c1ff5b3b79cd323b7815735213e393",
-    "title": "Siri AI will start regurgitating news articles from major publishers",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439",
-    "source": "register",
-    "publishedAt": "2026-11-30T18:31:48+00:00",
-    "summary": "What 2024 AI headline summary disaster?",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "75e689c90696d2aea6cd7fdb144f803b1c600f50cdece0a3817d711e0264e25d",
-    "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
-    "url": "https://azure.microsoft.com/updates?id=582307",
-    "source": "azure-updates",
-    "publishedAt": "2026-11-30T17:41:29+00:00",
-    "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "38e7f0747aa5534c86ffa55726a7a6f78662a68f8233782af88032039c652f73",
-    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "source": "github-blog",
-    "publishedAt": "2026-11-30T17:30:00+00:00",
-    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-    "categories": [
-      "ai-agents",
-      "devops-iac"
-    ]
-  },
-  {
-    "id": "b972b6e5c46914ab28ab54035aacf0e89412232439c6da02803a36586bba6ade",
-    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "source": "github-blog",
-    "publishedAt": "2026-11-30T17:30:00+00:00",
-    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-    "categories": [
-      "ai-agents",
-      "devops-iac"
-    ]
-  },
-  {
-    "id": "4f461b9672bd49749cbce58effdea917ffe11504ffa94df05c0d7eb08a1b2d9d",
-    "title": "US tells network operator RETN to pack its bags",
-    "url": "https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402",
-    "source": "register",
-    "publishedAt": "2026-11-30T17:00:00+00:00",
-    "summary": "UK-headquartered firm must end covered services by January 1 over undisclosed security concerns",
-    "categories": [
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "7c01f4467a86de8f00a20d5be45cae58b22cc6823eaf18d624df51cc26e66e02",
-    "title": "New ransomware recovery guidance for Azure Cosmos DB",
-    "url": "https://devblogs.microsoft.com/cosmosdb/new-ransomware-recovery-guidance-for-azure-cosmos-db/",
-    "source": "cosmosdb",
-    "publishedAt": "2026-11-30T16:13:37+00:00",
-    "summary": "Practical guidance for preparing for a cyberattack and recovering a trusted environment. New ransomware recovery guidance for Azure Cosmos DB is now available on Microsoft Learn. It walks through preparing your accounts, responding to unauthorized access, selecting a clean recovery point, and restoring data. It also covers the checks needed before applications reconnect and the [\u2026] The post New ransomware recovery guidance for Azure Cosmos DB appeared first on Azure Cosmos DB Blog .",
-    "categories": [
-      "azure",
-      "ef-data"
-    ]
-  },
-  {
-    "id": "57fee625c27b147ed5fdcd40a9ed03f4ded46fb2759a8639c66a892616e1f6a1",
-    "title": "Build for What\u2019s Next: A New Compatibility Model for Visual Studio Extensions",
-    "url": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
-    "source": "visualstudio",
-    "publishedAt": "2026-11-30T16:00:00+00:00",
-    "summary": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio installs the right one automatically, so you can adopt new APIs without leaving earlier versions behind. The post Build for What\u2019s Next: A New Compatibility Model for Visual Studio Extensions appeared first on Visual Studio Blog .",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "bf01440d21fc771b4055f1a0fd8302829469fa485c2ecf201fcc58564d1bc184",
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-    "source": "github-blog",
-    "publishedAt": "2026-11-30T16:00:00+00:00",
-    "summary": "More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
-    "categories": [
-      "devops-iac",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "dd4f35e3c7e9d2fd1d8ee2e2c5086327f23e279b8e2ca8a1a4d91fcba45cb56a",
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-    "source": "github-blog",
-    "publishedAt": "2026-11-30T16:00:00+00:00",
-    "summary": "More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
-    "categories": [
-      "devops-iac",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "6275252d14ee9c9108f2c0a10ee9636fde966ab48a6f9bcd013e6c0ebd1aa1c0",
-    "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
-    "url": "https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
-    "source": "register",
-    "publishedAt": "2026-11-30T15:30:00+00:00",
-    "summary": "Generative apps\u0027 share grew fivefold on one network over 18 months, with uploads accounting for 30%",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

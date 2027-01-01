@@ -1,5 +1,42 @@
 [
   {
+    "id": "b3539e622f7b96aaaed51db57bb0632516abf4848dd8dd0fedabb791a2ffce57",
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "source": "security",
+    "publishedAt": "2026-12-31T20:00:00+00:00",
+    "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+    "categories": [
+      "ai-agents",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "618540b21fc58be432faf6e29d290c036e4c763d6b3247366f537f551cffd7f5",
+    "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+    "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+    "source": "register",
+    "publishedAt": "2026-12-31T17:17:01+00:00",
+    "summary": "Sorry, security teams: You\u0027ve got a lot of work to do",
+    "categories": [
+      "ai-agents",
+      "general-technology",
+      "security-identity"
+    ]
+  },
+  {
+    "id": "2aafee89fa1f8f39485f0c317ec25c87d076cef110c974dcd85505517529b71d",
+    "title": "ManxOS steps onto the stage to honor the Isle of Man",
+    "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+    "source": "register",
+    "publishedAt": "2026-12-31T16:30:00+00:00",
+    "summary": "Whole new digital sovereignty-focused remix of Kubuntu with added AI",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "a050887933fa71f0ccaeb7ef08bda9daee8e1031e914e07107ca65f0a46b1453",
     "title": "Azure.Template_1.0.3-beta.7232968",
     "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7232968",
@@ -3987,176 +4024,6 @@
     "source": "register",
     "publishedAt": "2026-12-02T09:31:00+00:00",
     "summary": "AI-generated propaganda joins brain rot and rage bait in the linguistic hall of shame",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "efa9a614e151ba7254f41e0bf3bab09586c59f70f2e9afc800f53935c2c2e0c8",
-    "title": "Azure.ResourceManager.Search_1.4.0",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Search_1.4.0",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-12-01T23:57:42+00:00",
-    "summary": "## 1.4.0 (2026-11-01) ### Features Added - Upgraded the default API version to \u00602026-11-01\u0060. Compared with the previous GA SDK release (\u00601.3.0\u0060, API version \u00602025-05-01\u0060), this release includes the following capabilities introduced in the \u00601.4.0\u0060 previews: - Create serverless search services with \u0060SearchServiceSkuName.Serverless\u0060. - Configure knowledge-retrieval billing through \u0060SearchServiceData.KnowledgeRetrieval\u0060 and \u0060SearchServicePatch.KnowledgeRetrieval\u0060, using \u0060SearchKnowledgeRetrieval.Free\u0060 or \u0060SearchKnowledgeRetrieval.Standard\u0060. - Read stopped services and future service statuses through \u0060ServiceStatus\u0060 on \u0060SearchServiceData\u0060 and \u0060SearchServicePatch\u0060, using the extensible \u0060SearchServiceState\u0060 type. The legacy \u0060Status\u0060 properties retain the existing \u0060SearchServiceStatus\u0060 enum and return \u0060null\u0060 for statuses it cannot represent. ### Bugs Fixed - Fixed the legacy \u0060SkuName\u0060 getters on \u0060SearchServiceData\u0060 and \u0060SearchServicePatch\u0060 to return \u0060null\u0060 instead of throwing for Serverless an",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "6ce36aa5ca425ee06e581414d47abc10aeed7948219b4d2ea22d280a5919089a",
-    "title": "OpenAI\u0027s latest models compromised a network simulation without human help or a built-in flaw",
-    "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-    "source": "register",
-    "publishedAt": "2026-12-01T23:38:28+00:00",
-    "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
-    "categories": [
-      "ai-agents",
-      "general-technology",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "6e34c53e954ceae55f78bc01c4bdf26ddb8025adc1c87e3970877bf792923ab6",
-    "title": "Threat actors use AI-assisted framework to target Linux systems",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-    "source": "security",
-    "publishedAt": "2026-12-01T22:34:57+00:00",
-    "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
-    "categories": [
-      "ai-agents",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "958169e0089f1d502b45e9f1688f121db6d2140b1823f5527de721d97c90a2e4",
-    "title": "Azure SDK Release (November 2026)",
-    "url": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
-    "source": "azure-sdk",
-    "publishedAt": "2026-12-01T21:55:37+00:00",
-    "summary": "November\u0027s Azure SDK highlights include AKS identity binding, workload identity improvements, and new voice and hosted agent capabilities in AI Projects. The post Azure SDK Release (November 2026) appeared first on Azure SDK Blog .",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "security-identity"
-    ]
-  },
-  {
-    "id": "7ac410666a78bd0d90465d8806c5829dae4a79d09554c6a6beb3b59887bf9d41",
-    "title": "CrowdGPT invites everyone to pitch in GPU cycles for its AI barn-raising project",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783",
-    "source": "register",
-    "publishedAt": "2026-12-01T20:17:55+00:00",
-    "summary": "Why rely on dedicated GPU clusters when volunteers have a whole bunch of home computers?",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "c776b7e687ee7823030e04450f4a83c2db59d2245273960d14cd2ff298c1eaaf",
-    "title": "CISA warns of \u0027numerous\u0027 AI attacks on US government, critical infrastructure systems",
-    "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-    "source": "register",
-    "publishedAt": "2026-12-01T19:15:38+00:00",
-    "summary": "Uncle Sam\u0027s alert follows similar disclosures from the UK and Canada",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "8b8e68522c19dd96021c35817431305b25ec5b829130dbf98d6e530f1a4e770e",
-    "title": "Faced with AI agent quack-up, AWS embraces Duck",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
-    "source": "register",
-    "publishedAt": "2026-12-01T18:03:35+00:00",
-    "summary": "Cloud biz picks DuckDB as its universal analytics SQL engine",
-    "categories": [
-      "ai-agents",
-      "ef-data",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "832e1784a7f8e737e2c0b1d23272dc24c1f64b97d8598abb3df890031fe38b59",
-    "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
-    "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
-    "source": "dotnet-blog",
-    "publishedAt": "2026-12-01T18:00:00+00:00",
-    "summary": "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model. The post Build a .NET decision agent with Microsoft Agent Framework and Foundry appeared first on .NET Blog .",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "17d2cbd634d0f16fcbeaefd1846c13020c13a5a3d6323a78cca589c9409ec24d",
-    "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
-    "url": "https://azure.microsoft.com/updates?id=582081",
-    "source": "azure-updates",
-    "publishedAt": "2026-12-01T17:26:20+00:00",
-    "summary": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
-    "categories": [
-      "azure"
-    ]
-  },
-  {
-    "id": "801123337cfcf754f912dc28f02be3b2ea2a1a2995c28d2145f7f520965e61cb",
-    "title": "Canada joins UK, European Commission, \u0027fesses up to being pwned by AI-enabled attackers",
-    "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-    "source": "register",
-    "publishedAt": "2026-12-01T17:23:00+00:00",
-    "summary": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "6a9727a79b9def328dc72f38dada46f2e2d7f103022ebb13331b2e905cc66599",
-    "title": "Microsoft named a Leader in the first-ever Gartner\u00AE Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-    "source": "security",
-    "publishedAt": "2026-12-01T17:00:00+00:00",
-    "summary": "\u200BWe\u2019re honored that Microsoft has been named a Leader in the inaugural Gartner\u00AE Magic Quadrant\u2122 for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner\u00AE Magic Quadrant\u2122 for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog .",
-    "categories": [
-      "security-identity"
-    ]
-  },
-  {
-    "id": "13eaa21799a21ea584e87b7db4ff8ff488d0c94d676c7529a37f23ff465294be",
-    "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
-    "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
-    "source": "agent-framework-blog",
-    "publishedAt": "2026-12-01T16:49:06+00:00",
-    "summary": "Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Dashboard observability. The post Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework appeared first on Microsoft Agent Framework .",
-    "categories": [
-      "ai-agents",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "e4af292bd0361bce7ccac7291d204ef07a31523f5cb749ae869c0bf8a1e05930",
-    "title": "AWS presents a new way to rein in rogue agents",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-    "source": "register",
-    "publishedAt": "2026-12-01T16:30:00+00:00",
-    "summary": "\u0027Greenlight\u0027 uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
-    "categories": [
-      "ai-agents",
-      "general-technology"
-    ]
-  },
-  {
-    "id": "c47771dfbfbd249ed71b93d2e6ee0f1aaff4f2af213286530591eb0d125de2de",
-    "title": "HPE gives private AI agents tighter reins and a spending limit",
-    "url": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
-    "source": "register",
-    "publishedAt": "2026-12-01T15:45:00+00:00",
-    "summary": "Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution",
     "categories": [
       "ai-agents",
       "general-technology"

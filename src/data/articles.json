@@ -1,5 +1,17 @@
 [
   {
+    "id": "79fc99a7d0f1efddd723ca2b8a9aeb43004e4c90fa4fc39c701cee47a71401d7",
+    "title": "The rise of the alt AI accelerators",
+    "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+    "source": "register",
+    "publishedAt": "2027-01-01T09:14:00+00:00",
+    "summary": "Nothing like a GPU shortage to focus minds and open pockets",
+    "categories": [
+      "ai-agents",
+      "general-technology"
+    ]
+  },
+  {
     "id": "b3539e622f7b96aaaed51db57bb0632516abf4848dd8dd0fedabb791a2ffce57",
     "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
@@ -3980,53 +3992,6 @@
     "categories": [
       "ai-agents",
       "azure"
-    ]
-  },
-  {
-    "id": "4d2c98b58ffc735156fcbdd6c26f17e8cfa7235a5461f6676e5859b69c99e0fe",
-    "title": "Customize Visual Studio with our latest settings updates!",
-    "url": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
-    "source": "visualstudio",
-    "publishedAt": "2026-12-02T13:00:40+00:00",
-    "summary": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we\u2019ve continued building on it, and we\u2019re excited to share some of the biggest customization updates yet. Fonts \u0026 Colors is the first big [\u2026] The post Customize Visual Studio with our latest settings updates! appeared first on Visual Studio Blog .",
-    "categories": [
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "5509991b583483c1877086a9f9379b2d68706c790e52d3104203a066ddd3817e",
-    "title": "Drawing shapes and text on images",
-    "url": "https://www.meziantou.net/exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm",
-    "source": "meziantou",
-    "publishedAt": "2026-12-02T12:00:00+00:00",
-    "summary": "In this post, we\u0027ll explore Meziantou.Framework.Imaging and Meziantou.Framework.Fonts. These packages, under MIT license, allow you to draw shapes, paths, gradients, and text on images, to read font files and shape text in any script, and to convert colors between ICC profiles. The overview of Meziantou.Framework.Imaging showed what the package can do, and the previous post covered loading, converting,\u2026",
-    "categories": [
-      "dotnet-ecosystem"
-    ]
-  },
-  {
-    "id": "9b4f62c062648e9446556a8bf923864afa16d1539882fce1d1c69867afb6188f",
-    "title": "Azure.Communication.PhoneNumbers_1.6.0-beta.1",
-    "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Communication.PhoneNumbers_1.6.0-beta.1",
-    "source": "azure-sdk-net",
-    "publishedAt": "2026-12-02T11:12:37+00:00",
-    "summary": "## 1.6.0-beta.1 (2026-12-01) ### Bugs Fixed - Validate the destination of token-authenticated requests against the configured endpoint before authentication.",
-    "categories": [
-      "ai-agents",
-      "azure",
-      "dotnet-csharp"
-    ]
-  },
-  {
-    "id": "4b81effc16c6237937a7b8d6af3d6b1b5bd78f9fb584d2d779c8c6b85804c1e6",
-    "title": "Oxford University Press crowns \u0027slopaganda\u0027 its 2026 Word of the Year",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/02/oxford-university-press-crowns-slopaganda-its-2026-word-of-the-year/5313688",
-    "source": "register",
-    "publishedAt": "2026-12-02T09:31:00+00:00",
-    "summary": "AI-generated propaganda joins brain rot and rage bait in the linguistic hall of shame",
-    "categories": [
-      "ai-agents",
-      "general-technology"
     ]
   }
 ]

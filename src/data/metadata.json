@@ -1,6 +1,8 @@
 {
-  "lastSuccessfulIngestion": "2027-01-02T00:30:30.7638427+00:00",
-  "articleCount": 320,
-  "successfulSources": 28,
-  "failedSources": []
+  "lastSuccessfulIngestion": "2027-01-02T14:17:47.9029041+00:00",
+  "articleCount": 311,
+  "successfulSources": 27,
+  "failedSources": [
+    "register"
+  ]
 }
